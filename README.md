@@ -1,4 +1,5 @@
-# FrontAnchor
+ <img width="1448" height="483" alt="AppBanner" src="https://github.com/user-attachments/assets/5a4a572f-1f9c-461a-afc7-e9889978b33a" />
+
 
 FrontAnchor is an agent skill in development for reference-driven frontend design. It is intended for developers who can describe what an application should do but may not have the design vocabulary or experience to specify how it should look.
 
