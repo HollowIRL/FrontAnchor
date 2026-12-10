@@ -1,69 +1,82 @@
-# Escrita e conteúdo de interface
+# Interface writing and content
 
-## Objetivo
+## Objective
 
-Produzir textos que pertençam ao produto e ajudem o usuário a entender, decidir ou agir. Evitar a escrita genérica associada a conteúdo produzido por IA, sem transformar a regra em uma lista mecânica de palavras proibidas.
+Produce text that belongs to the product and helps users understand, decide, or act. Avoid generic writing associated with AI-generated content without turning this rule into a mechanical list of prohibited words.
 
-## Aplicabilidade
+## Applicability
 
-Todo texto visível ou acessível: títulos, navegação, botões, formulários, cards, mensagens de erro, estados vazios, notificações, textos alternativos e metadados. Preserve o idioma, o registro e os termos do projeto.
+All visible or accessible text: headings, navigation, buttons, forms, cards, error messages, empty states, notifications, alternative text, and metadata. Preserve the project's language, register, and terminology.
 
-## Procedimento
+## Procedure
 
-1. Identifique o que o produto faz, para quem, qual tarefa a página atende e quais fatos estão disponíveis.
-2. Inspecione o vocabulário existente, materiais de marca e referências relevantes. Use os mesmos nomes para as mesmas entidades e ações.
-3. Escreva a informação necessária no lugar em que ela é útil. Dê preferência a verbos concretos para ações e nomes claros para destinos.
-4. Revise cada texto em seu contexto visual: não escreva parágrafos explicativos para compensar navegação, rótulos ou controles mal definidos.
+1. Identify what the product does, who it serves, which task the page supports, and which facts are available.
+2. Inspect existing terminology, brand materials, and relevant references. Use the same names for the same entities and actions.
+3. Write the necessary information where it is useful. Prefer concrete verbs for actions and clear nouns for destinations.
+4. Review each piece of text in its visual context: do not write explanatory paragraphs to compensate for poorly defined navigation, labels, or controls.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Não invente funcionalidades, números, depoimentos, clientes, avaliações, certificações, prêmios ou garantias. Quando um dado essencial faltar, solicite-o ou utilize um marcador explícito de pendência em protótipos, informando o usuário. Nunca publique marcadores como conteúdo real.
-- Não atribua afirmações a fontes vagas, como “especialistas afirmam” ou “estudos mostram”.
-- Não reescreva texto fornecido pelo usuário sem autorização. Se houver problema, indique-o e sugira uma alternativa.
-- Rótulos de ação devem indicar o que ocorre: “Salvar alterações”, “Criar conta”, “Exportar CSV”. Não prometa um resultado que o sistema não executa.
-- Em mensagens de erro, explique o problema conhecido e a próxima ação possível. Não atribua causas desconhecidas nem exponha dados sensíveis ou detalhes internos desnecessários.
-- Escreva textos alternativos conforme a finalidade da imagem; consulte `imagery.md`. Não use o mesmo texto como legenda e descrição acessível sem necessidade.
+- Do not invent features, numbers, testimonials, customers, ratings, certifications, awards, or guarantees. When essential information is missing, request it or use an explicitly marked placeholder in prototypes and inform the user. Never publish placeholders as real content.
+- Do not attribute claims to vague sources such as “experts say” or “studies show.”
+- Do not rewrite user-supplied text without authorization. If there is a problem, identify it and suggest an alternative.
+- Action labels must describe what happens: “Save changes,” “Create account,” “Export CSV.” Do not promise an outcome the system cannot deliver.
+- In error messages, explain the known problem and the next available action. Do not attribute unknown causes or expose sensitive data or unnecessary internal details.
+- Write alternative text according to the purpose of the image; see `imagery.md`. Do not unnecessarily use identical text as both a caption and an accessible description.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Evite inflar a importância de fatos (“um marco”, “papel crucial”, “cenário em constante evolução”), propaganda vazia (“solução inovadora”, “experiência única”, “revolucionário”) e fórmulas retóricas repetidas:
+Avoid inflating the significance of facts (“a milestone,” “a crucial role,” “an ever-evolving landscape”), empty promotion (“innovative solution,” “unique experience,” “revolutionary”), and repeated rhetorical formulas:
 
-- “Não é apenas X, é Y”; “X em vez de Y” quando usados apenas como efeito retórico.
-- “Sem X. Sem Y. Só Z.”; perguntas retóricas seguidas da própria resposta.
-- Grupos de três por reflexo; gerúndios que acrescentam uma interpretação genérica (“..., garantindo mais eficiência”).
-- “Serve como”, “se destaca como” e “conta com” quando “é” ou “tem” são mais claros.
-- Travessões em série, emojis decorativos em seções, negrito indiscriminado e listas de termos em negrito quando um parágrafo resolveria.
-- Títulos Com Todas As Iniciais Maiúsculas em português, salvo convenção explícita da marca.
+- “It's not just X, it's Y”; “X instead of Y” when used merely for rhetorical effect.
+- “No X. No Y. Just Z.”; rhetorical questions followed by their own answers.
+- Groups of three by reflex; participial phrases that add a generic interpretation (“..., ensuring greater efficiency”).
+- “Serves as,” “stands out as,” and “features” when “is” or “has” is clearer.
+- Repeated em dashes, decorative emojis in sections, indiscriminate bolding, and lists of bold terms when a paragraph would suffice.
+- Title Case in Portuguese headings, unless explicitly required by the brand's conventions.
 
-Palavras que merecem revisão, não proibição absoluta:
+Words that warrant review, rather than an absolute ban:
 
-- Português: além disso (abrindo frase por reflexo), crucial, fundamental, robusto, potencialize, impulsione, eleve, desbloqueie, transforme, jornada, ecossistema, mergulhe, descubra o poder de, no mundo atual.
-- Inglês: delve, crucial, pivotal, testament, tapestry, landscape, foster, enhance, underscore, showcase, boasts, seamless, elevate, unlock, empower.
+- Portuguese: além disso (when used reflexively at the start of a sentence), crucial, fundamental, robusto, potencialize, impulsione, eleve, desbloqueie, transforme, jornada, ecossistema, mergulhe, descubra o poder de, no mundo atual.
+- English: delve, crucial, pivotal, testament, tapestry, landscape, foster, enhance, underscore, showcase, boasts, seamless, elevate, unlock, empower.
 
-Uma palavra técnica ou de marca legítima pode ser mantida. O problema é a falta de conteúdo, não a ocorrência isolada.
+A legitimate technical or brand term may be retained. The issue is a lack of substance, not an isolated occurrence of a word.
 
-## Exemplos
+### Slogans and catchphrases
 
-| Evite | Prefira, se verdadeiro |
+Do not automatically turn a project's purpose into a slogan.
+
+Avoid phrases built around artificial contrasts, parallel structures, wordplay, or overly memorable statements when the context does not call for advertising language.
+
+In technical documentation, prefer direct descriptions of the project's purpose.
+
+A sentence does not need to be memorable to communicate an idea effectively.
+
+Slogans are permitted when requested by the user or when they are part of the project's established communication identity.
+
+## Examples
+
+| Avoid | Prefer, if true |
 | --- | --- |
-| Eleve sua gestão a um novo patamar | Agende consultas e envie lembretes aos pacientes |
-| Solução robusta e inovadora | Funciona no navegador, sem instalação |
-| Comece sua jornada | Criar conta |
-| Algo deu errado! | Não foi possível salvar. Tente novamente. |
-| Nada por aqui ainda! | Nenhum chamado encontrado para estes filtros. |
+| Take your management to the next level | Schedule appointments and send reminders to patients |
+| Robust and innovative solution | Runs in the browser, without installation |
+| Start your journey | Create account |
+| Something went wrong! | Could not save. Try again. |
+| Nothing here yet! | No tickets match these filters. |
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Interfaces promocionais podem ter voz expressiva quando sustentada por uma identidade e fatos. Interfaces operacionais favorecem concisão e termos recorrentes; as técnicas preservam nomenclatura e unidades. Conteúdo legal, citações e textos de marca não devem ser alterados sem pedido.
+Promotional interfaces may have an expressive voice when supported by an identity and facts. Operational interfaces favor concision and consistent terminology; technical interfaces preserve nomenclature and units. Legal content, quotations, and brand copy must not be altered without a request.
 
-## Validação
+## Validation
 
-- [ ] O texto é específico do produto e da tarefa, ou poderia aparecer em qualquer concorrente?
-- [ ] Cada afirmação factual tem fundamento? Pendências estão identificadas?
-- [ ] Botões, erros e estados vazios comunicam a ação ou condição real?
-- [ ] Idioma, nomes e registro são consistentes? O texto cabe sem truncamento indevido?
-- [ ] A revisão removeu clichês, em vez de apenas trocar seus sinônimos?
+- [ ] Is the text specific to the product and task, or could it appear in any competing product?
+- [ ] Is every factual claim supported? Are missing details identified?
+- [ ] Do buttons, errors, and empty states communicate the actual action or condition?
+- [ ] Are language, names, and register consistent? Does the text fit without inappropriate truncation?
+- [ ] Did the review remove clichés rather than merely replace them with synonyms?
+- [ ] Were slogans and catchphrases used only when requested or consistent with the project's communication identity?
 
-## Referência
+## Reference
 
-- [Wikipedia — Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), referência da regra original; use como repertório de revisão, não como detector de autoria.
+- [Wikipedia — Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), a reference from the original rule; use it as a resource for reviewing writing, not as an authorship detector.

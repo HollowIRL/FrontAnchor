@@ -1,43 +1,43 @@
-# Responsividade e adaptação
+# Responsive design and adaptation
 
-## Objetivo
+## Objective
 
-Preservar conteúdo e funcionalidades relevantes em diferentes tamanhos de tela e formas de interação, sem impor a mesma composição a todos os dispositivos.
+Preserve relevant content and functionality across different screen sizes and interaction methods without imposing the same composition on all devices.
 
-## Aplicabilidade
+## Applicability
 
-Páginas, aplicações web, navegação, tabelas, formulários, painéis, conteúdo visual e componentes que variam com tamanho de viewport, contêiner ou ampliação.
+Pages, web applications, navigation, tables, forms, dashboards, visual content, and components that vary with viewport size, container size, or zoom.
 
-## Procedimento
+## Procedure
 
-1. Identifique dispositivos, tarefas e restrições conhecidas. Em projetos existentes, inspecione breakpoints e padrões antes de alterá-los.
-2. Estabeleça a ordem de conteúdo e ações que precisam permanecer disponíveis. Determine onde a composição deixa de funcionar e precisa mudar.
-3. Use layouts fluidos, dimensões flexíveis e breakpoints motivados pelo conteúdo. Adapte controles e navegação conforme a modalidade de interação.
-4. Renderize em tamanhos representativos, incluindo limites em que o layout muda e conteúdo longo. Se o ambiente não permitir, faça revisão estática e registre a limitação.
+1. Identify known devices, tasks, and restrictions. In existing projects, inspect breakpoints and patterns before changing them.
+2. Establish the order of content and actions that must remain available. Determine where the composition stops working and needs to change.
+3. Use fluid layouts, flexible dimensions, and content-driven breakpoints. Adapt controls and navigation to the interaction method.
+4. Render at representative sizes, including thresholds where the layout changes, and with long content. If the environment does not permit rendering, perform a static review and record the limitation.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Preserve a tarefa principal e as ações essenciais. Não esconda funcionalidades em telas menores sem alternativa utilizável e justificativa.
-- Evite rolagem horizontal da página, cortes e sobreposições involuntárias. Permita rolagem local quando conteúdo bidimensional realmente exigir, como tabelas e visualizações, sem comprometer o restante.
-- Não trate a versão mobile como uma miniatura do desktop. Reorganize grupos, navegação, colunas e ações conforme as necessidades da tarefa.
-- Não use largura ou altura fixa quando o conteúdo precisa adaptar-se a texto longo, tradução, zoom ou janela redimensionável.
-- Garanta que menus, diálogos, cabeçalhos fixos e barras de ação não impeçam leitura, foco ou acesso aos controles. Considere teclado virtual em formulários móveis.
-- Não dependa apenas de hover. Considere ponteiro, toque e teclado. Consulte `accessibility.md` para reflow e alvos.
-- Preserve identidade, hierarquia e significado durante mudanças de layout; não altere a ordem de foco de forma incoerente com a composição.
-- Teste os tamanhos exigidos pelo projeto. Sem especificação, selecione uma amostra de telas estreitas, intermediárias e largas (por exemplo, 360, 768 e 1440 CSS px), e verifique transições entre elas. São amostras de teste, não breakpoints prescritos.
+- Preserve the primary task and essential actions. Do not hide functionality on smaller screens without a usable alternative and justification.
+- Avoid page-level horizontal scrolling, clipping, and unintended overlaps. Allow local scrolling when two-dimensional content genuinely requires it, such as tables and visualizations, without compromising the rest of the page.
+- Do not treat the mobile version as a miniature desktop version. Reorganize groups, navigation, columns, and actions according to task requirements.
+- Do not use fixed widths or heights when content needs to accommodate long text, translations, zoom, or resizable windows.
+- Ensure menus, dialogs, fixed headers, and action bars do not obstruct reading, focus, or access to controls. Account for virtual keyboards in mobile forms.
+- Do not rely on hover alone. Consider pointer, touch, and keyboard interaction. Consult `accessibility.md` for reflow and target criteria.
+- Preserve identity, hierarchy, and meaning during layout changes; do not change focus order in a way that conflicts with the composition.
+- Test sizes required by the project. When unspecified, select a sample of narrow, intermediate, and wide screens (for example, 360, 768, and 1440 CSS px), and check transitions between them. These are test samples, not prescribed breakpoints.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Tudo empilhado sem hierarquia; navegação móvel inexistente; tabelas espremidas até perder legibilidade; textos e botões cortados; layout que só funciona no viewport da referência; componentes duplicados sem preservar estado e semântica.
+Stacking everything without hierarchy; missing mobile navigation; tables compressed until illegible; clipped text and buttons; layouts that work only at the reference viewport; duplicated components that do not preserve state and semantics.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Uma ferramenta explicitamente desktop-only pode priorizar seu ambiente e declarar os limites de suporte, sem ignorar ampliação, redimensionamento e requisitos aplicáveis de acessibilidade. Uma interface técnica complexa pode preservar uma área de trabalho bidimensional enquanto controles e informações periféricas se adaptam.
+An explicitly desktop-only tool may prioritize its target environment and declare its support limits without disregarding zoom, resizing, and applicable accessibility requirements. A complex technical interface may preserve a two-dimensional workspace while surrounding controls and information adapt.
 
-## Validação
+## Validation
 
-- [ ] A tarefa principal funciona nos tamanhos e dispositivos definidos?
-- [ ] Não há overflow, cortes ou sobreposição indevida?
-- [ ] Conteúdo longo, zoom, navegação e foco foram verificados?
-- [ ] Ações essenciais permanecem disponíveis por toque, teclado e ponteiro conforme aplicável?
-- [ ] Os tamanhos testados e limitações foram registrados?
+- [ ] Does the primary task work at the specified sizes and on the specified devices?
+- [ ] Is the interface free from unintended overflow, clipping, or overlap?
+- [ ] Were long content, zoom, navigation, and focus checked?
+- [ ] Do essential actions remain available through touch, keyboard, and pointer interaction as applicable?
+- [ ] Were tested sizes and limitations recorded?

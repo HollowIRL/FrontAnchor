@@ -1,41 +1,41 @@
-# Movimento e transições
+# Motion and transitions
 
-## Objetivo
+## Objective
 
-Usar movimento para explicar mudanças, fornecer feedback e preservar orientação espacial, sem criar atrasos ou distrações desnecessárias.
+Use motion to explain changes, provide feedback, and preserve spatial orientation without creating unnecessary delays or distractions.
 
-## Aplicabilidade
+## Applicability
 
-Transições CSS, animações de entrada e saída, mudanças de estado, carregamento, navegação, efeitos de rolagem e interações animadas.
+CSS transitions, entrance and exit animations, state changes, loading, navigation, scroll effects, and animated interactions.
 
-## Procedimento
+## Procedure
 
-1. Identifique o objetivo de cada movimento: feedback, continuidade espacial, progressão, narrativa ou expressão visual autorizada.
-2. Reutilize padrões e tokens de movimento existentes. Se delegados, observe o comportamento das referências quando houver acesso a uma interface navegável.
-3. Selecione duração e intensidade proporcionais à mudança, frequência e contexto de uso. Não invente uma escala obrigatória para todos os projetos.
-4. Teste interação durante a transição, repetição, interrupção, preferência por movimento reduzido e desempenho.
+1. Identify the purpose of each instance of motion: feedback, spatial continuity, progression, narrative, or authorized visual expression.
+2. Reuse existing motion patterns and tokens. When decisions are delegated, observe reference behavior if a navigable interface is accessible.
+3. Choose duration and intensity in proportion to the change, frequency, and context of use. Do not invent a mandatory scale for every project.
+4. Test interaction during transitions, repetition, interruption, reduced-motion preferences, and performance.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Não acrescente animações a todos os elementos apenas para transmitir modernidade. Toda animação deve ter motivo contextual.
-- Feedback de interação deve ser perceptível e não impedir a ação seguinte sem necessidade. Não use atraso decorativo para simular processamento.
-- Respeite `prefers-reduced-motion`. Reduza ou elimine movimento não essencial sem remover informação, feedback ou funcionalidade.
-- Evite movimento contínuo, paralaxe intensa, flashes e mudanças inesperadas de posição. Conteúdo que se move automaticamente deve atender aos requisitos de controle e segurança aplicáveis de `accessibility.md`.
-- Não exiba porcentagens, barras de progresso ou conclusões fictícias. Se a duração real for desconhecida, utilize estado indeterminado adequado.
-- Não introduza bibliotecas de animação sem necessidade ou contra a arquitetura existente. Prefira técnicas compatíveis com desempenho e manutenção do projeto.
-- Preserve foco e semântica durante abertura, fechamento e mudanças de estado de componentes. Transições não podem ocultar a única forma de acessar uma ação.
+- Do not add animations to every element merely to convey modernity. Every animation must have a contextual reason.
+- Interaction feedback must be perceptible and must not unnecessarily prevent the next action. Do not use decorative delays to simulate processing.
+- Respect `prefers-reduced-motion`. Reduce or eliminate nonessential motion without removing information, feedback, or functionality.
+- Avoid continuous motion, intense parallax, flashes, and unexpected position changes. Automatically moving content must meet the applicable control and safety requirements in `accessibility.md`.
+- Do not display fictitious percentages, progress bars, or completion states. If the actual duration is unknown, use an appropriate indeterminate state.
+- Do not introduce animation libraries unnecessarily or contrary to the existing architecture. Prefer techniques compatible with the project's performance and maintainability.
+- Preserve focus and semantics when components open, close, or change state. Transitions must not conceal the only way to access an action.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Animação escalonada em todos os cards, fade-in obrigatório a cada visita, elementos flutuantes sem finalidade, hover que desloca conteúdo adjacente, animações demoradas em tarefas repetitivas e carregamento artificial para parecer sofisticado.
+Staggered animation on every card, mandatory fade-ins on every visit, floating elements without purpose, hover effects that shift adjacent content, slow animations in repetitive tasks, and artificial loading to appear sophisticated.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Uma experiência comercial, editorial ou de entretenimento pode usar movimento expressivo quando fizer parte da narrativa. Em interfaces operacionais e técnicas, feedback imediato e estabilidade normalmente têm maior prioridade. Movimento essencial à compreensão deve ter alternativa adequada quando possível.
+Commercial, editorial, or entertainment experiences may use expressive motion when it is part of the narrative. In operational and technical interfaces, immediate feedback and stability generally take priority. Motion essential to understanding should have an appropriate alternative when possible.
 
-## Validação
+## Validation
 
-- [ ] Cada movimento tem finalidade clara e intensidade proporcional?
-- [ ] A tarefa permanece acessível com movimento reduzido?
-- [ ] Interações rápidas ou repetidas não ficam bloqueadas?
-- [ ] O movimento não inventa progresso nem prejudica foco, leitura ou desempenho?
+- [ ] Does each instance of motion have a clear purpose and proportionate intensity?
+- [ ] Does the task remain accessible with reduced motion?
+- [ ] Are rapid or repeated interactions free from unnecessary blocking?
+- [ ] Does motion avoid inventing progress or impairing focus, readability, or performance?

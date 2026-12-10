@@ -1,43 +1,43 @@
-# Cores e papéis semânticos
+# Colors and semantic roles
 
-## Objetivo
+## Objective
 
-Construir uma paleta coerente com a identidade, o contexto e a função da interface, sem recorrer automaticamente às cores mais frequentes nas gerações de IA.
+Build a palette consistent with the interface's identity, context, and function, without automatically defaulting to the colors most frequently used in AI-generated designs.
 
-## Aplicabilidade
+## Applicability
 
-Criação e revisão de temas, tokens, fundos, textos, ações, estados, gráficos e elementos decorativos.
+Creating and reviewing themes, tokens, backgrounds, text, actions, states, charts, and decorative elements.
 
-## Procedimento
+## Procedure
 
-1. Identifique cores explicitamente pedidas, ativos de marca, tema e tokens existentes. Determine se o pedido é uma mudança local ou uma nova identidade.
-2. Na ausência de direção suficiente, consulte `../workflow/research.md`. Extraia relações de contraste, temperatura, saturação, proporção e uso de destaque, não uma paleta alheia inteira.
-3. Defina os papéis necessários: fundo, superfície, texto principal e secundário, borda, ação principal, foco e estados funcionais. Use somente os papéis aplicáveis.
-4. Verifique combinações reais, inclusive interações, temas e sobreposições. Documente alterações na paleta ou tokens.
+1. Identify explicitly requested colors, brand assets, the existing theme, and tokens. Determine whether the request is a local change or a new identity.
+2. In the absence of sufficient direction, consult `../workflow/research.md`. Extract relationships in contrast, color temperature, saturation, proportion, and accent use, rather than another product's entire palette.
+3. Define the necessary roles: background, surface, primary and secondary text, border, primary action, focus, and functional states. Use only applicable roles.
+4. Verify actual combinations, including interactions, themes, and overlays. Document changes to the palette or tokens.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Preserve os códigos, a marca e as restrições de paleta fornecidos pelo usuário. Não introduza uma cor de destaque por preferência própria.
-- Se faltarem cores indispensáveis e a paleta não for fechada, complete com neutros compatíveis e informe a decisão. Se o usuário exigir somente cores específicas, tente recombiná-las; não amplie a paleta silenciosamente.
-- Em caso de conflito de legibilidade, tente ajustar a aplicação das cores dentro das restrições. Se não houver solução, indique a combinação problemática e proponha um ajuste, sem afirmar conformidade inexistente.
-- Sem especificação, fundamente a escolha no contexto e na pesquisa; não escolha azul ou roxo por serem considerados “profissionais”. Não deduza uma paleta de um setor apenas por estereótipos.
-- Use a mesma cor semântica para o mesmo significado, salvo contexto explicitamente diferente. Não comunique estado, erro ou seleção apenas pela cor.
-- Use tokens semânticos quando a arquitetura permitir; mantenha a fonte de verdade existente. Evite valores arbitrários espalhados pelos componentes.
-- Aplique os critérios de contraste de `accessibility.md`. Verifique o contraste sobre o fundo efetivo, inclusive gradientes e transparências.
-- Informe brevemente a direção da paleta quando tiver sido delegada ao agente, e o motivo da escolha.
+- Preserve color codes, branding, and palette restrictions supplied by the user. Do not introduce an accent color based on personal preference.
+- If essential colors are missing and the palette is not exclusive, supplement it with compatible neutrals and disclose the decision. If the user requires only specific colors, try recombining them; do not silently expand the palette.
+- If legibility is compromised, try adjusting how colors are applied within the restrictions. If no solution exists, identify the problematic combination and propose an adjustment without claiming compliance that has not been achieved.
+- When no specification exists, ground the choice in context and research; do not choose blue or purple because they are considered “professional.” Do not derive a palette from industry stereotypes alone.
+- Use the same semantic color for the same meaning, unless the context explicitly differs. Do not communicate status, errors, or selection through color alone.
+- Use semantic tokens when the architecture permits; retain the existing source of truth. Avoid arbitrary values scattered across components.
+- Apply the contrast criteria in `accessibility.md`. Verify contrast against the effective background, including gradients and transparency.
+- Briefly explain the palette direction and its rationale when the decision was delegated to the agent.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Gradientes azul-roxo automáticos, cores de destaque em toda superfície, texto secundário excessivamente claro, sombras coloridas sem função, modo escuro imposto sem pedido e cores de marca usadas indiscriminadamente como texto ou fundo.
+Automatic blue-purple gradients, accent colors on every surface, excessively faint secondary text, colored shadows without purpose, dark mode imposed without a request, and indiscriminate use of brand colors as text or backgrounds.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Uma padaria pode empregar creme e terracota se a identidade e as referências sustentarem essa escolha; não é uma receita para todas as padarias. Um produto técnico pode precisar de uma paleta de estados mais ampla; um editorial pode utilizar uma paleta quase monocromática. Gradientes, cores vibrantes e paletas restritas são válidos quando intencionais e compatíveis com a tarefa.
+A bakery may use cream and terracotta if its identity and references support that choice; this is not a formula for every bakery. A technical product may need a wider palette of status colors; an editorial product may use a nearly monochromatic palette. Gradients, vibrant colors, and restricted palettes are valid when intentional and compatible with the task.
 
-## Validação
+## Validation
 
-- [ ] Cores explícitas e identidade existente foram respeitadas?
-- [ ] As cores delegadas têm motivo observável e papéis coerentes?
-- [ ] Os estados são compreensíveis sem depender somente da cor?
-- [ ] Contraste e foco foram verificados ou identificados como não verificados?
-- [ ] Não há cor adicional introduzida sem necessidade?
+- [ ] Were explicit colors and the existing identity respected?
+- [ ] Do delegated color choices have an observable rationale and coherent roles?
+- [ ] Are states understandable without relying on color alone?
+- [ ] Were contrast and focus verified or identified as unverified?
+- [ ] Were unnecessary additional colors avoided?

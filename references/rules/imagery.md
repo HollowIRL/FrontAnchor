@@ -1,42 +1,42 @@
-# Imagens e ilustrações
+# Images and illustrations
 
-## Objetivo
+## Objective
 
-Utilizar recursos visuais com finalidade reconhecível, preservar a identidade e evitar a introdução de imagens artificiais, decorativas ou não autorizadas.
+Use visual assets with an identifiable purpose, preserve identity, and avoid introducing artificial, decorative, or unauthorized images.
 
-## Aplicabilidade
+## Applicability
 
-Fotografias, imagens geradas por IA, ilustrações SVG ou CSS, imagens de banco, fundos ilustrados, mockups, screenshots de produto e conteúdo visual incorporado.
+Photographs, AI-generated images, SVG or CSS illustrations, stock images, illustrated backgrounds, mockups, product screenshots, and embedded visual content.
 
-## Procedimento
+## Procedure
 
-1. Inspecione os ativos fornecidos e existentes. Determine a finalidade de cada imagem e se o usuário autorizou novos recursos visuais.
-2. Diferencie a inspeção de imagens para pesquisa da incorporação dessas imagens no produto. Pesquisar uma referência não autoriza reutilizar seus ativos.
-3. Quando uma imagem necessária não estiver disponível, identifique o material que falta e reserve seu espaço sem comprometer o layout.
-4. Quando autorizado a incorporar um ativo, confirme origem, licença ou autorização aplicável e escolha formato, proporção e tratamento adequados ao uso.
+1. Inspect supplied and existing assets. Determine the purpose of each image and whether the user has authorized new visual assets.
+2. Distinguish inspecting images for research from incorporating those images into the product. Researching a reference does not authorize reuse of its assets.
+3. When a required image is unavailable, identify the missing material and reserve its space without compromising the layout.
+4. When authorized to incorporate an asset, confirm its source, applicable license or permission, and choose a format, aspect ratio, and treatment suited to its use.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Não gere, desenhe, busque para incorporação ou adicione novas imagens ao site sem pedido ou autorização do usuário. Esta regra original abrange IA, ilustrações SVG/CSS, mockups, fotografias da web e bancos de imagens.
-- É permitido utilizar ativos que o usuário forneceu para o propósito indicado e preservar imagens existentes em seu contexto original. Não mude o significado de um ativo nem o substitua sem necessidade.
-- Se o design depende de uma imagem ausente, solicite material apropriado ou autorização. Prossiga com as partes independentes e use um espaço explicitamente marcado em protótipos, como `[foto do produto]`. Não apresente um marcador como imagem final.
-- Não copie fotografias, ilustrações, logotipos ou screenshots de terceiros para o produto apenas porque serviram como referência. Consulte `../workflow/research.md`.
-- Preserve proporção e aspectos essenciais do assunto; recorte somente quando o contexto permitir. Não use imagens que induzam a conclusões falsas sobre o produto, pessoas, clientes ou instalações.
-- Forneça texto alternativo apropriado para imagens informativas; imagens puramente decorativas devem ser ignoráveis por tecnologias assistivas. Gráficos complexos precisam de alternativa informativa equivalente quando relevante.
-- Otimize dimensões e formatos para o uso real, evite carregamento excessivo e reserve dimensões para reduzir deslocamentos inesperados do layout.
+- Do not generate, draw, search for incorporation, or add new images to the site without a user request or authorization. This original rule covers AI-generated images, SVG/CSS illustrations, mockups, web photographs, and stock imagery.
+- Assets supplied by the user may be used for the indicated purpose, and existing images may be preserved in their original context. Do not change an asset's meaning or replace it without need.
+- If the design depends on a missing image, request appropriate material or authorization. Proceed with independent parts and use an explicitly marked space in prototypes, such as `[product photo]`. Do not present a placeholder as a final image.
+- Do not copy third-party photographs, illustrations, logos, or screenshots into the product merely because they served as references. Consult `../workflow/research.md`.
+- Preserve proportions and essential aspects of the subject; crop only when the context permits. Do not use images that imply false claims about the product, people, customers, or facilities.
+- Provide appropriate alternative text for informative images; purely decorative images must be ignorable by assistive technologies. Complex charts need an equivalent informative alternative where relevant.
+- Optimize dimensions and formats for actual use, avoid excessive loading, and reserve dimensions to reduce unexpected layout shifts.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Imagens genéricas de pessoas trabalhando, ilustrações abstratas sem relação com a tarefa, mockups de funcionalidades inexistentes, fundos com detalhes que prejudicam a leitura e screenshots alheios tratados como ativos próprios.
+Generic images of people working, abstract illustrations unrelated to the task, mockups of nonexistent features, backgrounds with details that impair readability, and third-party screenshots treated as the project's own assets.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Ícones funcionais e gráficos de dados reais não são considerados novas imagens para a restrição de autorização acima. Eles continuam sujeitos a `iconography.md`, `accessibility.md` e à veracidade dos dados. Diagramas informativos necessários e não solicitados devem ser propostos quando constituírem uma nova ilustração. A pesquisa visual pode inspecionar imagens externas sem incorporá-las ao projeto.
+Functional icons and charts based on real data are not considered new images under the authorization restriction above. They remain subject to `iconography.md`, `accessibility.md`, and data accuracy. Necessary, unrequested informational diagrams should be proposed when they constitute a new illustration. Visual research may inspect external images without incorporating them into the project.
 
-## Validação
+## Validation
 
-- [ ] Cada novo ativo foi autorizado? Sua origem e uso são adequados?
-- [ ] Cada imagem cumpre uma finalidade? Não transmite fatos fictícios?
-- [ ] Texto alternativo, recorte e tamanho são apropriados?
-- [ ] O layout permanece utilizável sem imagens indisponíveis?
-- [ ] A pesquisa visual não foi confundida com licença de reutilização?
+- [ ] Was each new asset authorized? Are its source and use appropriate?
+- [ ] Does each image serve a purpose and avoid conveying fictitious facts?
+- [ ] Are alternative text, cropping, and size appropriate?
+- [ ] Does the layout remain usable without unavailable images?
+- [ ] Was visual research kept distinct from permission to reuse assets?

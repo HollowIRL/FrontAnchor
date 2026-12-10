@@ -1,57 +1,57 @@
-# Acessibilidade e inclusão
+# Accessibility and inclusion
 
-## Objetivo
+## Objective
 
-Manter a interface perceptível, operável e compreensível para diferentes usuários e formas de interação. Acessibilidade é requisito transversal, não estilo estético.
+Keep the interface perceivable, operable, and understandable for different users and interaction methods. Accessibility is a cross-cutting requirement, not an aesthetic style.
 
-## Aplicabilidade
+## Applicability
 
-Todas as interfaces web, componentes e alterações visuais. Adote WCAG 2.2 nível AA como referência técnica geral, salvo requisitos adicionais aplicáveis ao projeto. Esta regra não é uma certificação nem substitui auditoria completa de conformidade.
+All web interfaces, components, and visual changes. Adopt WCAG 2.2 Level AA as a general technical reference, subject to additional applicable project requirements. This rule is not a certification and does not replace a full conformance audit.
 
-## Procedimento
+## Procedure
 
-1. Identifique o conteúdo, as formas de interação e as exigências de acessibilidade do projeto. Preserve comportamentos acessíveis existentes.
-2. Implemente semântica, teclado, foco, contraste, rótulos e estados juntamente com o design, não apenas no final.
-3. Verifique os critérios aplicáveis com testes manuais e ferramentas disponíveis. Testes automáticos não cobrem todos os problemas.
-4. Registre limitações e conflitos. Não declare conformidade integral quando apenas uma parte dos critérios foi examinada.
+1. Identify the content, interaction methods, and project accessibility requirements. Preserve existing accessible behavior.
+2. Implement semantics, keyboard interaction, focus, contrast, labels, and states alongside the design, not just at the end.
+3. Verify applicable criteria with manual tests and available tools. Automated tests do not cover every issue.
+4. Record limitations and conflicts. Do not claim full conformance when only a subset of criteria has been examined.
 
-## Regras obrigatórias
+## Mandatory rules
 
-### Percepção e leitura
+### Perception and readability
 
-- Para texto comum, contraste mínimo de 4,5:1; para texto grande conforme definição WCAG, 3:1 (critério 1.4.3, com as exceções previstas pelo padrão).
-- Informações visuais necessárias para identificar controles, estados e objetos gráficos devem alcançar 3:1 contra cores adjacentes quando o critério 1.4.11 se aplicar. Verifique as exceções do padrão.
-- Não dependa somente da cor para comunicar significado. Forneça alternativas textuais adequadas a imagens informativas e ignore imagens meramente decorativas na experiência assistiva.
-- Permita ampliação de texto a 200% sem perda de conteúdo ou função quando aplicável (1.4.4). Considere reflow a 320 CSS px de largura para conteúdo com rolagem vertical, com as exceções de layout bidimensional essencial (1.4.10).
+- For normal text, use a minimum contrast ratio of 4.5:1; for large text as defined by WCAG, 3:1 (criterion 1.4.3, subject to the standard's exceptions).
+- Visual information necessary to identify controls, states, and graphical objects must achieve 3:1 against adjacent colors when criterion 1.4.11 applies. Check the standard's exceptions.
+- Do not rely solely on color to convey meaning. Provide suitable text alternatives for informative images and exclude purely decorative images from the assistive technology experience.
+- Allow text enlargement to 200% without loss of content or functionality where applicable (1.4.4). Consider reflow at a width of 320 CSS px for vertically scrolling content, with exceptions for essential two-dimensional layouts (1.4.10).
 
-### Interação e semântica
+### Interaction and semantics
 
-- Utilize HTML semântico e controles nativos quando adequados. Implemente nome, função e estado acessíveis; ARIA não substitui comportamento de teclado.
-- Permita operar funcionalidades por teclado, com ordem de foco lógica, foco visível e foco não inteiramente oculto por conteúdo criado pelo autor (2.1.1, 2.4.3, 2.4.7, 2.4.11). Evite armadilhas de foco.
-- Gerencie foco em diálogos e mudanças relevantes. Use os padrões de teclado adequados para componentes complexos e restaure foco quando apropriado.
-- Garanta alvos de ponteiro de pelo menos 24 × 24 CSS px ou alternativa de espaçamento/exceção válida do critério 2.5.8. Alvos maiores podem ser necessários conforme o contexto.
-- Forneça rótulos, instruções e erros compreensíveis associados aos campos. Anuncie mensagens de estado relevantes por mecanismos adequados quando não houver mudança de foco.
-- Respeite movimento reduzido e os critérios aplicáveis a flashes, conteúdo que se move automaticamente e controle de reprodução. Evite conteúdo que possa provocar desconforto ou risco.
+- Use semantic HTML and native controls where appropriate. Implement accessible names, roles, and states; ARIA does not replace keyboard behavior.
+- Make functionality operable by keyboard, with logical focus order, visible focus, and focus not entirely obscured by author-created content (2.1.1, 2.4.3, 2.4.7, 2.4.11). Avoid keyboard traps.
+- Manage focus in dialogs and relevant changes. Use appropriate keyboard patterns for complex components and restore focus when appropriate.
+- Ensure pointer targets are at least 24 × 24 CSS px or meet a valid spacing alternative or exception under criterion 2.5.8. Larger targets may be necessary depending on context.
+- Provide understandable labels, instructions, and errors associated with fields. Announce relevant status messages through appropriate mechanisms when focus does not change.
+- Respect reduced-motion preferences and applicable criteria for flashes, automatically moving content, and playback control. Avoid content that may cause discomfort or risk.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Remover outline sem substituição visível; campos identificados apenas por placeholder; texto de baixo contraste para parecer sofisticado; controles exclusivos de hover; divs clicáveis sem semântica e teclado; diálogos com foco perdido; estados diferenciados apenas por vermelho/verde.
+Removing outlines without a visible replacement; fields identified only by placeholders; low-contrast text intended to appear sophisticated; hover-only controls; clickable divs without semantics or keyboard support; dialogs that lose focus; states distinguished only by red and green.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Layouts técnicos podem precisar de tabelas, mapas ou visualizações bidimensionais com rolagem própria. Isso não dispensa a acessibilidade dos demais elementos. Logotipos e conteúdo incidental têm exceções específicas de contraste, não uma isenção geral para toda a identidade. Se uma preferência explícita conflitar com acessibilidade, tente resolver dentro das restrições e comunique o conflito sem afirmar conformidade.
+Technical layouts may require tables, maps, or two-dimensional visualizations with their own scrolling. This does not exempt other elements from accessibility requirements. Logos and incidental content have specific contrast exceptions, not a general exemption for the entire identity. If an explicit preference conflicts with accessibility, try resolving it within the restrictions and communicate the conflict without claiming conformance.
 
-## Validação
+## Validation
 
-- [ ] Contraste verificado nos pares e estados relevantes?
-- [ ] Teclado, ordem de foco, foco visível e diálogos testados?
-- [ ] Nomes, rótulos, semântica, erros e estados acessíveis?
-- [ ] Zoom, reflow, alvos e movimento reduzido avaliados?
-- [ ] Conteúdo não depende exclusivamente de cor, imagem ou hover?
-- [ ] Limites dos testes foram registrados sem alegar conformidade não comprovada?
+- [ ] Was contrast verified for relevant pairs and states?
+- [ ] Were keyboard interaction, focus order, visible focus, and dialogs tested?
+- [ ] Are names, labels, semantics, errors, and states accessible?
+- [ ] Were zoom, reflow, targets, and reduced motion evaluated?
+- [ ] Does content avoid relying exclusively on color, images, or hover?
+- [ ] Were testing limitations recorded without claiming unverified conformance?
 
-## Referências técnicas
+## Technical references
 
 - [WCAG 2.2 — W3C](https://www.w3.org/TR/WCAG22/)
-- [ARIA Authoring Practices Guide — padrões de componentes](https://www.w3.org/WAI/ARIA/apg/patterns/)
-- [ARIA Authoring Practices Guide — teclado](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/)
+- [ARIA Authoring Practices Guide — component patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
+- [ARIA Authoring Practices Guide — keyboard interface](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/)

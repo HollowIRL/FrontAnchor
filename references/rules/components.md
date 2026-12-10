@@ -1,43 +1,43 @@
-# Componentes e agrupamentos
+# Components and grouping
 
-## Objetivo
+## Objective
 
-Escolher componentes pela função, evitar fragmentação visual e garantir consistência entre controles equivalentes.
+Choose components by function, avoid visual fragmentation, and ensure consistency between equivalent controls.
 
-## Aplicabilidade
+## Applicability
 
-Cards, tabelas, listas, botões, links, formulários, badges, diálogos, menus, abas, painéis e estados de interação.
+Cards, tables, lists, buttons, links, forms, badges, dialogs, menus, tabs, panels, and interaction states.
 
-## Procedimento
+## Procedure
 
-1. Identifique a função do elemento: informar, navegar, executar ação, coletar dados, selecionar ou agrupar.
-2. Procure um componente equivalente no projeto. Reutilize-o antes de criar uma variação.
-3. Selecione o componente mais simples que atende à função. Defina os estados relevantes e a semântica antes de estilizar.
-4. Valide a interação com conteúdo realista e dispositivos pertinentes.
+1. Identify the element's function: informing, navigating, performing an action, collecting data, selecting, or grouping.
+2. Look for an equivalent component in the project. Reuse it before creating a variation.
+3. Select the simplest component that fulfills the function. Define relevant states and semantics before styling it.
+4. Validate the interaction with realistic content and relevant devices.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Separe conteúdo primeiro por espaço e alinhamento. Use cards quando representarem itens independentes (por exemplo, comparáveis, clicáveis ou removíveis) ou quando uma superfície delimitada ajudar concretamente a tarefa.
-- Evite card dentro de card. Aninhamento só é aceitável se representar uma relação funcional clara e não criar bordas, sombras ou preenchimentos redundantes.
-- Use botão para ações e link para navegação. Prefira elementos HTML nativos e bibliotecas já adotadas; não recrie controles padrão sem motivo.
-- Defina uma ação primária por região ou tarefa quando houver uma hierarquia clara. Diferencie ações secundárias e destrutivas conforme seus efeitos reais, não por ornamentação.
-- Use rótulos visíveis para campos, instruções próximas e mensagens de erro associadas. Placeholder não substitui rótulo.
-- Não introduza controles que pareçam funcionais mas não tenham comportamento. Em protótipos, identifique explicitamente as interações simuladas ou não implementadas.
-- Preveja estados aplicáveis: repouso, hover, foco, pressionado, seleção, desabilitado, carregamento, sucesso, erro e ausência de dados. Não crie estados fictícios nem prometa ações concluídas antes de sua confirmação.
-- Badges devem transmitir uma categoria ou estado útil. Não transforme informação comum em pílulas sem necessidade. Siga `iconography.md` para ícones e `accessibility.md` para semântica e teclado.
+- Separate content first through spacing and alignment. Use cards when they represent independent items (for example, comparable, clickable, or removable items) or when a bounded surface concretely helps the task.
+- Avoid cards within cards. Nesting is acceptable only when it represents a clear functional relationship and does not create redundant borders, shadows, or fills.
+- Use buttons for actions and links for navigation. Prefer native HTML elements and libraries already adopted by the project; do not recreate standard controls without reason.
+- Define one primary action per region or task when there is a clear hierarchy. Differentiate secondary and destructive actions according to their actual effects, not decoration.
+- Use visible field labels, nearby instructions, and associated error messages. A placeholder does not replace a label.
+- Do not introduce controls that appear functional but have no behavior. In prototypes, explicitly identify simulated or unimplemented interactions.
+- Account for applicable states: default, hover, focus, pressed, selected, disabled, loading, success, error, and empty. Do not create fictitious states or promise completed actions before confirmation.
+- Badges must communicate a useful category or state. Do not turn ordinary information into pills unnecessarily. Follow `iconography.md` for icons and `accessibility.md` for semantics and keyboard interaction.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Cards para qualquer frase, caixas dentro de caixas, sombras em todos os componentes, botões idênticos com importâncias diferentes, múltiplos estilos para a mesma ação, excesso de badges, diálogos para tarefas simples e ícones decorativos que não ajudam a decisão.
+Cards for every sentence, boxes within boxes, shadows on every component, identical buttons with different levels of importance, multiple styles for the same action, excessive badges, dialogs for simple tasks, and decorative icons that do not help decisions.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Cards podem ser apropriados para produtos, projetos ou conteúdos independentes. Em um painel, indicadores podem ficar diretamente em uma faixa e gráficos abaixo, separados por títulos e espaço. Tabelas densas e controles compactos podem ser adequados a tarefas repetitivas, desde que continuem legíveis e acessíveis.
+Cards may be appropriate for products, projects, or independent content. In a dashboard, metrics may sit directly in a horizontal band, with charts below separated by headings and space. Dense tables and compact controls may suit repetitive tasks, provided they remain legible and accessible.
 
-## Validação
+## Validation
 
-- [ ] Cada componente tem função identificável e comportamento coerente?
-- [ ] O conteúdo requer realmente uma superfície independente?
-- [ ] Ações equivalentes têm aparência e semântica equivalentes?
-- [ ] Estados relevantes são apresentados e testados?
-- [ ] Não há controle enganoso, duplicação visual ou agrupamento gratuito?
+- [ ] Does each component have an identifiable function and consistent behavior?
+- [ ] Does the content genuinely require an independent surface?
+- [ ] Do equivalent actions have equivalent appearance and semantics?
+- [ ] Are relevant states presented and tested?
+- [ ] Are misleading controls, visual duplication, and gratuitous grouping absent?

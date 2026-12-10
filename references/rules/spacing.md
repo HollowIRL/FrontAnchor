@@ -1,41 +1,41 @@
-# Espaçamento e densidade
+# Spacing and density
 
-## Objetivo
+## Objective
 
-Usar espaço para expressar relações, orientar leitura e acomodar interações, sem impor densidade ou escala fixa a todos os projetos.
+Use space to express relationships, guide reading, and accommodate interactions, without imposing a fixed density or scale on every project.
 
-## Aplicabilidade
+## Applicability
 
-Margens, preenchimentos, gaps, ritmo vertical, alinhamentos, altura de linhas e controles, áreas de toque e largura de regiões.
+Margins, padding, gaps, vertical rhythm, alignment, line and control heights, touch targets, and region widths.
 
-## Procedimento
+## Procedure
 
-1. Identifique a densidade atual ou desejada, frequência de uso, quantidade de conteúdo, dispositivos e exigências de interação.
-2. Observe nas referências relações de proximidade e proporções, não apenas valores de pixels.
-3. Reutilize uma escala existente; caso não exista, defina poucos valores reutilizáveis para relações recorrentes.
-4. Revise o conjunto em diferentes resoluções e estados de conteúdo.
+1. Identify current or desired density, frequency of use, amount of content, devices, and interaction requirements.
+2. Observe proximity relationships and proportions in references, not just pixel values.
+3. Reuse an existing scale; if none exists, define a small set of reusable values for recurring relationships.
+4. Review the whole composition at different screen sizes and content states.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Use proximidade para indicar relação: itens do mesmo grupo geralmente ficam mais próximos entre si do que de outros grupos.
-- Mantenha espaçamento e alinhamento coerentes entre elementos equivalentes. Variações devem acompanhar mudanças de função ou hierarquia.
-- Use a escala como ferramenta de consistência, não como obrigação de aplicar múltiplos exatos a cada detalhe. Ajustes ópticos justificados são permitidos.
-- Evite somar padding de vários contêineres sem necessidade; examine o espaçamento resultante, não apenas os valores individuais.
-- Não reduza áreas interativas ou legibilidade para aumentar densidade. Consulte os alvos de interação em `accessibility.md`.
-- Não crie grandes espaços vazios para simular sofisticação quando isso afasta ações frequentes ou exige rolagem desnecessária.
-- Não comprima conteúdo para satisfazer uma altura fixa; permita que regiões cresçam, quebrem ou reorganizem o conteúdo de forma previsível.
+- Use proximity to indicate relationships: items in the same group are generally closer to each other than to items in other groups.
+- Maintain consistent spacing and alignment between equivalent elements. Variations should accompany changes in function or hierarchy.
+- Use the scale as a tool for consistency, not an obligation to apply exact multiples to every detail. Justified optical adjustments are permitted.
+- Avoid accumulating padding across multiple containers unnecessarily; examine the resulting spacing, not just individual values.
+- Do not reduce interactive target sizes or legibility to increase density. Consult the target criteria in `accessibility.md`.
+- Do not create large empty areas to simulate sophistication when they push frequent actions away or require unnecessary scrolling.
+- Do not compress content to satisfy a fixed height; allow regions to grow, wrap, or reorganize content predictably.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Gaps aleatórios, todos os elementos separados pela mesma distância independentemente da relação, áreas vazias enormes em sistemas operacionais, linhas excessivamente apertadas, padding duplicado em cards e alturas fixas incompatíveis com textos longos.
+Random gaps, equal spacing between all elements regardless of their relationship, enormous empty areas in operational systems, excessively cramped rows, duplicated padding in cards, and fixed heights incompatible with long text.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Uma composição editorial pode ter ritmo amplo e variável. Uma tabela operacional pode usar densidade alta para comparação. Uma interface tátil pode exigir alvos maiores e espaçamento diferente. Espaço negativo pode ter finalidade estética legítima se não prejudicar a tarefa.
+An editorial composition may have a spacious and variable rhythm. An operational table may use high density for comparison. A touch interface may require larger targets and different spacing. Negative space can serve a legitimate aesthetic purpose if it does not impair the task.
 
-## Validação
+## Validation
 
-- [ ] Os agrupamentos são perceptíveis sem bordas adicionais?
-- [ ] Elementos equivalentes mantêm ritmo e alinhamento consistentes?
-- [ ] A densidade é compatível com a tarefa e os dispositivos?
-- [ ] Alvos interativos e textos permanecem utilizáveis?
+- [ ] Are groupings perceptible without additional borders?
+- [ ] Do equivalent elements maintain consistent rhythm and alignment?
+- [ ] Is density appropriate for the task and devices?
+- [ ] Do interactive targets and text remain usable?

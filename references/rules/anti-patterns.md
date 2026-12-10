@@ -1,49 +1,49 @@
-# Padrões genéricos e revisão anti-slop
+# Generic patterns and anti-slop review
 
-## Objetivo
+## Objective
 
-Detectar decisões repetitivas e sem fundamento que tornam interfaces indistintas. O objetivo não é determinar se uma página foi criada por IA, impor minimalismo ou proibir recursos visuais legítimos.
+Detect repetitive, ungrounded decisions that make interfaces indistinguishable. The goal is not to determine whether a page was created by AI, impose minimalism, or prohibit legitimate visual techniques.
 
-## Aplicabilidade
+## Applicability
 
-Revisão de direção visual, implementação e resultado renderizado. Este arquivo é um índice transversal de alertas; as regras específicas pertencem aos respectivos módulos.
+Review of visual direction, implementation, and rendered results. This file is a cross-cutting index of warning signs; specific rules belong in their respective modules.
 
-## Procedimento
+## Procedure
 
-1. Identifique os elementos que dominam a composição e os padrões repetidos. Examine a página completa, não componentes isolados.
-2. Pergunte qual finalidade funcional, comunicativa ou estética cada padrão atende, e em qual evidência do projeto essa escolha se baseia.
-3. Quando houver suspeita, consulte a regra correspondente e procure uma solução mais adequada ao contexto. Não substitua automaticamente um clichê por outro.
-4. Compare o resultado revisado com a direção visual e, quando disponível, a interface renderizada. Preserve decisões explícitas e padrões existentes fora do escopo.
+1. Identify the elements that dominate the composition and recurring patterns. Examine the entire page, not isolated components.
+2. Ask what functional, communicative, or aesthetic purpose each pattern serves and what project evidence supports that choice.
+3. When a pattern raises concerns, consult the corresponding rule and seek a solution better suited to the context. Do not automatically replace one cliché with another.
+4. Compare the revised result against the visual direction and, when available, the rendered interface. Preserve explicit decisions and existing patterns outside the scope.
 
-## Catálogo de alertas
+## Catalog of warning signs
 
-| Sinal | Pergunta de revisão | Regra responsável |
+| Sign | Review question | Responsible rule |
 | --- | --- | --- |
-| Gradiente azul/roxo, glow ou modo escuro automático | Há identidade ou referência que sustenta a escolha? | [Cores](colors.md) |
-| Glassmorphism, sombras ou bordas em toda superfície | A separação melhora leitura, profundidade ou interação? | [Componentes](components.md) |
-| Cards para qualquer informação, cards aninhados | Existe independência funcional ou necessidade real de agrupamento? | [Componentes](components.md) |
-| Três cards, três benefícios e três ícones em toda seção | A quantidade decorre do conteúdo ou de uma fórmula? | [Layout](layout.md), [Texto](copywriting.md) |
-| Hero, slogan e subtítulo em caixa alta numa ferramenta operacional | A composição favorece a tarefa principal? | [Layout](layout.md), [Tipografia](typography.md) |
-| Títulos enormes, fonte da moda e texto auxiliar minúsculo | A hierarquia é legível e adequada à tarefa? | [Tipografia](typography.md) |
-| Pílulas e badges em toda informação | Há estado ou categoria relevante a comunicar? | [Componentes](components.md) |
-| Ícones dentro de quadrados coloridos repetidos | O símbolo auxilia reconhecimento ou somente ocupa espaço? | [Iconografia](iconography.md) |
-| Espaços vazios enormes ou caixas excessivamente preenchidas | A densidade atende à frequência de uso e ao conteúdo? | [Espaçamento](spacing.md) |
-| Ilustração genérica, mockup fictício ou imagem sem relação | O recurso é autorizado, verdadeiro e útil? | [Imagens](imagery.md) |
-| Fade, blur e animação escalonada em tudo | O movimento explica algo ou só atrasa a tarefa? | [Movimento](motion.md) |
-| Promessas vagas, depoimentos inventados e métricas falsas | O conteúdo tem base factual e propósito? | [Texto](copywriting.md) |
-| Desktop bonito, mobile cortado, foco invisível | A interface continua utilizável fora do cenário ideal? | [Responsividade](responsive.md), [Acessibilidade](accessibility.md) |
+| Automatic blue/purple gradient, glow, or dark mode | Does the identity or a reference support the choice? | [Colors](colors.md) |
+| Glassmorphism, shadows, or borders on every surface | Does the separation improve readability, depth, or interaction? | [Components](components.md) |
+| Cards for every piece of information, nested cards | Is there functional independence or a genuine grouping need? | [Components](components.md) |
+| Three cards, three benefits, and three icons in every section | Does the quantity follow from the content or from a formula? | [Layout](layout.md), [Copywriting](copywriting.md) |
+| Hero, slogan, and uppercase subheading in an operational tool | Does the composition support the primary task? | [Layout](layout.md), [Typography](typography.md) |
+| Oversized headings, trendy font, and tiny supporting text | Is the hierarchy legible and appropriate to the task? | [Typography](typography.md) |
+| Pills and badges on every piece of information | Is there a relevant state or category to communicate? | [Components](components.md) |
+| Repeated icons inside colored squares | Does the symbol aid recognition or merely occupy space? | [Iconography](iconography.md) |
+| Enormous empty areas or excessively padded boxes | Does the density suit the frequency of use and the content? | [Spacing](spacing.md) |
+| Generic illustration, fictitious mockup, or unrelated image | Is the asset authorized, truthful, and useful? | [Imagery](imagery.md) |
+| Fade, blur, and staggered animation everywhere | Does motion explain something or merely delay the task? | [Motion](motion.md) |
+| Vague promises, fabricated testimonials, and false metrics | Is the content factually grounded and purposeful? | [Copywriting](copywriting.md) |
+| Attractive desktop, clipped mobile layout, invisible focus | Does the interface remain usable outside the ideal scenario? | [Responsive design](responsive.md), [Accessibility](accessibility.md) |
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Não use este catálogo como lista de proibições absolutas. Uma escolha explicitamente solicitada ou sustentada pelo contexto pode ser válida; requisitos de funcionalidade, autorização de ativos e acessibilidade continuam aplicáveis.
-- Não crie uma estética “anti-slop” universal. Minimalismo monocromático, tipografia serifada, cantos retos e layouts editoriais também se tornam genéricos quando usados indiscriminadamente.
-- Não use contagens arbitrárias de cards, cores, raios ou animações como medida de qualidade. Julgue a função, coerência, evidência e resultado.
-- Não copie a identidade de uma referência para escapar de um padrão interno. Quando faltar fundamento visual, consulte `../workflow/research.md`.
-- Corrija problemas identificados dentro do escopo; informe conflitos ou limitações que impeçam uma solução.
+- Do not use this catalog as a list of absolute prohibitions. A choice explicitly requested or supported by context may be valid; functionality, asset authorization, and accessibility requirements still apply.
+- Do not create a universal “anti-slop” aesthetic. Monochromatic minimalism, serif typography, square corners, and editorial layouts also become generic when used indiscriminately.
+- Do not use arbitrary counts of cards, colors, radii, or animations as measures of quality. Judge function, coherence, evidence, and the result.
+- Do not copy a reference's identity to escape an internal model pattern. When visual grounding is missing, consult `../workflow/research.md`.
+- Correct identified issues within the scope; report conflicts or limitations that prevent a solution.
 
-## Validação
+## Validation
 
-- [ ] Decisões dominantes têm fundamento no projeto, na solicitação ou em referências observadas?
-- [ ] A composição não resulta de fórmulas repetidas sem função?
-- [ ] Alertas encontrados foram avaliados individualmente e corrigidos quando pertinentes?
-- [ ] A revisão não impôs um novo template estético?
+- [ ] Are dominant decisions grounded in the project, the request, or observed references?
+- [ ] Is the composition free from repeated formulas without purpose?
+- [ ] Were identified warning signs evaluated individually and corrected where appropriate?
+- [ ] Did the review avoid imposing a new aesthetic template?

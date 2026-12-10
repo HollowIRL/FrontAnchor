@@ -1,41 +1,41 @@
-# Tipografia
+# Typography
 
-## Objetivo
+## Objective
 
-Estabelecer uma hierarquia legível e uma voz tipográfica adequada à identidade e à tarefa, em vez de escolher fontes e tamanhos por hábito do modelo.
+Establish a legible hierarchy and a typographic voice appropriate to the identity and task, rather than selecting fonts and sizes out of model habit.
 
-## Aplicabilidade
+## Applicability
 
-Títulos, corpo de texto, rótulos, tabelas, navegação, dados numéricos, códigos e textos auxiliares.
+Headings, body text, labels, tables, navigation, numerical data, code, and supporting text.
 
-## Procedimento
+## Procedure
 
-1. Examine fontes, pesos e escalas existentes. Identifique idioma, caracteres necessários, extensão do conteúdo e contexto de leitura.
-2. Quando a escolha estiver delegada, examine as referências visuais: proporção entre títulos e corpo, famílias, pesos, largura de leitura e densidade.
-3. Defina poucos papéis tipográficos coerentes com o projeto (por exemplo: título de página, seção, corpo, rótulo, dado e texto auxiliar). Reutilize tokens.
-4. Teste com conteúdo realista, incluindo textos longos, acentos, números e mudanças de resolução.
+1. Examine existing fonts, weights, and scales. Identify the language, required characters, content length, and reading context.
+2. When the choice is delegated, examine visual references: proportions between headings and body text, type families, weights, reading width, and density.
+3. Define a small set of typographic roles consistent with the project (for example: page title, section heading, body, label, data, and supporting text). Reuse tokens.
+4. Test with realistic content, including long strings, accented characters, numbers, and changes in screen size.
 
-## Regras obrigatórias
+## Mandatory rules
 
-- Preserve a tipografia existente ou solicitada, salvo mudança autorizada. Não adicione fontes externas sem necessidade; verifique disponibilidade, licença e estratégia de carregamento quando usar uma nova família.
-- Escolha tamanho, peso, altura de linha e largura de leitura em conjunto. Não use um tamanho universal para todas as interfaces.
-- Faça a hierarquia visual acompanhar a hierarquia semântica do conteúdo. Não use cabeçalhos apenas como meio de obter um tamanho; preserve a estrutura HTML apropriada.
-- Diferencie níveis pela menor variação suficiente de tamanho, peso, posição ou espaçamento. Evite tornar toda informação importante simultaneamente.
-- Não reduza texto até ficar ilegível para manter uma caixa de tamanho fixo. Permita quebra, expansão ou truncamento com acesso ao valor completo quando necessário.
-- Para dados tabulares, considere alinhamento numérico e numerais tabulares quando favorecerem a comparação. Use fonte monoespaçada quando código, identificadores ou alinhamento realmente a exigirem.
-- Garanta fallback apropriado, caracteres do idioma e ampliação do texto sem perda de informação; consulte `accessibility.md` e `responsive.md`.
+- Preserve existing or requested typography unless a change is authorized. Do not add external fonts unnecessarily; verify availability, licensing, and loading strategy when using a new family.
+- Choose size, weight, line height, and reading width together. Do not use a universal size for every interface.
+- Align visual hierarchy with the semantic hierarchy of the content. Do not use headings merely to obtain a font size; preserve the appropriate HTML structure.
+- Distinguish levels through the smallest sufficient variation in size, weight, position, or spacing. Avoid making every piece of information equally prominent.
+- Do not shrink text until it is illegible to fit a fixed-size box. Allow wrapping, expansion, or truncation with access to the full value when necessary.
+- For tabular data, consider numeric alignment and tabular figures when they improve comparison. Use a monospaced font when code, identifiers, or alignment genuinely require it.
+- Ensure suitable fallbacks, language character coverage, and text enlargement without loss of information; consult `accessibility.md` and `responsive.md`.
 
-## Padrões a evitar
+## Patterns to avoid
 
-Títulos gigantes em ferramentas de trabalho, texto auxiliar sistematicamente minúsculo, subtítulos em caixa alta com espaçamento excessivo, mistura gratuita de famílias, pesos muito finos sobre fundos complexos, uso automático da mesma fonte em todos os projetos e negrito como substituto para hierarquia.
+Oversized headings in work tools, systematically tiny supporting text, uppercase subheadings with excessive letter spacing, gratuitous mixing of type families, very thin weights on complex backgrounds, automatic use of the same font in every project, and bolding as a substitute for hierarchy.
 
-## Adaptação e exceções
+## Adaptation and exceptions
 
-Em páginas comerciais ou editoriais, uma escala expressiva pode comunicar identidade. Em tabelas e ferramentas técnicas, priorize leitura recorrente e precisão. Não imponha Inter, fontes serifadas, monoespaçadas ou uma proporção matemática específica como padrão universal.
+In commercial or editorial pages, an expressive scale may communicate identity. In tables and technical tools, prioritize repeated reading and precision. Do not impose Inter, serif fonts, monospaced fonts, or a specific mathematical ratio as a universal default.
 
-## Validação
+## Validation
 
-- [ ] Os níveis tipográficos correspondem a funções diferentes?
-- [ ] A fonte atende ao idioma, à identidade e ao contexto?
-- [ ] Textos longos, números e zoom preservam a leitura e a tarefa?
-- [ ] A hierarquia funciona sem depender apenas de tamanho exagerado?
+- [ ] Do typographic levels correspond to different functions?
+- [ ] Does the font suit the language, identity, and context?
+- [ ] Do long text, numbers, and zoom preserve readability and task completion?
+- [ ] Does the hierarchy work without relying solely on exaggerated font sizes?
