@@ -26,7 +26,9 @@ Review of visual direction, implementation, and rendered results. This file is a
 | Hero, slogan, and uppercase subheading in an operational tool | Does the composition support the primary task? | [Layout](layout.md), [Typography](typography.md) |
 | Oversized headings, trendy font, and tiny supporting text | Is the hierarchy legible and appropriate to the task? | [Typography](typography.md) |
 | Pills and badges on every piece of information | Is there a relevant state or category to communicate? | [Components](components.md) |
-| Repeated icons inside colored squares | Does the symbol aid recognition or merely occupy space? | [Iconography](iconography.md) |
+| Icons attached to nearly every heading, label, button, or card | Does each icon improve recognition or interaction, and would the page remain equally clear without it? | [Iconography](iconography.md) |
+| Repeated glowing dots, accent markers, and icons inside colored squares | Do these markers communicate a real state or support the project identity, or are they a decorative formula? | [Iconography](iconography.md), [Colors](colors.md) |
+| Multiple visual cues repeating the same status | Can the state be communicated clearly and accessibly with fewer competing cues? | [Iconography](iconography.md), [Components](components.md) |
 | Enormous empty areas or excessively padded boxes | Does the density suit the frequency of use and the content? | [Spacing](spacing.md) |
 | Generic illustration, fictitious mockup, or unrelated image | Is the asset authorized, truthful, and useful? | [Imagery](imagery.md) |
 | Fade, blur, and staggered animation everywhere | Does motion explain something or merely delay the task? | [Motion](motion.md) |
