@@ -10,10 +10,7 @@ All web interfaces, components, and visual changes. Adopt WCAG 2.2 Level AA as a
 
 ## Procedure
 
-1. Identify the content, interaction methods, and project accessibility requirements. Preserve existing accessible behavior.
-2. Implement semantics, keyboard interaction, focus, contrast, labels, and states alongside the design, not just at the end.
-3. Verify applicable criteria with manual tests and available tools. Automated tests do not cover every issue.
-4. Record limitations and conflicts. Do not claim full conformance when only a subset of criteria has been examined.
+Identify applicable project requirements and interaction methods. Preserve existing accessible behavior and build the criteria below into the design. Verify them with manual checks and available tools. Limit conformance claims to what was verified.
 
 ## Mandatory rules
 
@@ -39,7 +36,7 @@ Removing outlines without a visible replacement; fields identified only by place
 
 ## Adaptation and exceptions
 
-Technical layouts may require tables, maps, or two-dimensional visualizations with their own scrolling. This does not exempt other elements from accessibility requirements. Logos and incidental content have specific contrast exceptions, not a general exemption for the entire identity. If an explicit preference conflicts with accessibility, try resolving it within the restrictions and communicate the conflict without claiming conformance.
+Apply the specific contrast exceptions for logos and incidental content and the reflow exception for essential two-dimensional regions where applicable. Resolve conflicts under [priority.md](../workflow/priority.md).
 
 ## Validation
 

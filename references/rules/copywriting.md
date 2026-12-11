@@ -44,15 +44,7 @@ A legitimate technical or brand term may be retained. The issue is a lack of sub
 
 ### Slogans and catchphrases
 
-Do not automatically turn a project's purpose into a slogan.
-
-Avoid phrases built around artificial contrasts, parallel structures, wordplay, or overly memorable statements when the context does not call for advertising language.
-
-In technical documentation, prefer direct descriptions of the project's purpose.
-
-A sentence does not need to be memorable to communicate an idea effectively.
-
-Slogans are permitted when requested by the user or when they are part of the project's established communication identity.
+Use slogans when requested or established by the project's communication identity. Describe the purpose directly in technical documentation. Reserve advertising wordplay and parallel phrasing for contexts that call for them.
 
 ## Examples
 

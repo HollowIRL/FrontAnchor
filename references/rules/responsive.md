@@ -13,7 +13,7 @@ Pages, web applications, navigation, tables, forms, dashboards, visual content, 
 1. Identify known devices, tasks, and restrictions. In existing projects, inspect breakpoints and patterns before changing them.
 2. Establish the order of content and actions that must remain available. Determine where the composition stops working and needs to change.
 3. Use fluid layouts, flexible dimensions, and content-driven breakpoints. Adapt controls and navigation to the interaction method.
-4. Render at representative sizes, including thresholds where the layout changes, and with long content. If the environment does not permit rendering, perform a static review and record the limitation.
+4. Render at required or representative sizes, around layout thresholds, and with long content. When unspecified, sample narrow, intermediate, and wide widths, such as 360, 768, and 1440 CSS px. If rendering is unavailable, review statically and report the limitation.
 
 ## Mandatory rules
 
@@ -24,7 +24,6 @@ Pages, web applications, navigation, tables, forms, dashboards, visual content, 
 - Ensure menus, dialogs, fixed headers, and action bars do not obstruct reading, focus, or access to controls. Account for virtual keyboards in mobile forms.
 - Do not rely on hover alone. Consider pointer, touch, and keyboard interaction. Consult `accessibility.md` for reflow and target criteria.
 - Preserve identity, hierarchy, and meaning during layout changes; do not change focus order in a way that conflicts with the composition.
-- Test sizes required by the project. When unspecified, select a sample of narrow, intermediate, and wide screens (for example, 360, 768, and 1440 CSS px), and check transitions between them. These are test samples, not prescribed breakpoints.
 
 ## Patterns to avoid
 

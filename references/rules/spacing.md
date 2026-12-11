@@ -27,7 +27,7 @@ Margins, padding, gaps, vertical rhythm, alignment, line and control heights, to
 
 ## Patterns to avoid
 
-Random gaps, equal spacing between all elements regardless of their relationship, enormous empty areas in operational systems, excessively cramped rows, duplicated padding in cards, and fixed heights incompatible with long text.
+Review random or uniform gaps that obscure relationships and cramped rows that make repeated scanning difficult.
 
 ## Adaptation and exceptions
 

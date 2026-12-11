@@ -10,11 +10,7 @@ Navigation icons, actions, states, indicators, compact controls, feature symbols
 
 ## Procedure
 
-1. Identify the function and meaning that must be communicated. Check whether text already fulfills the need.
-2. Look for the existing icon library or visual language. Reuse equivalent symbols.
-3. If necessary, choose conventional symbols appropriate for the audience. Add a label when the meaning is ambiguous.
-4. Inspect icon usage across the entire page, including repeated components and adjacent status indicators. Apply the removal test below.
-5. Validate legibility, contrast, target size, and accessible name in the context of use.
+Reuse established symbols or choose conventions familiar to the audience. Review usage across the page with the removal test. Verify each control's legibility, contrast, target size, and accessible name under [accessibility.md](accessibility.md).
 
 ## Mandatory rules
 
@@ -51,7 +47,7 @@ Temporarily omit the icon when reviewing a component. If its removal does not me
 
 ## Patterns to avoid
 
-Icons in colored squares above every heading; icons that repeat information without aiding recognition; arbitrary symbols used to fill cards; mixed styles; reliance on hover to discover essential controls.
+Review page-wide repetition with [anti-patterns.md](anti-patterns.md).
 
 ## Adaptation and exceptions
 

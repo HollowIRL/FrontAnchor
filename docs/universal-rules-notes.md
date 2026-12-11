@@ -1,5 +1,7 @@
 # FrontAnchor — universal rules (initial draft notes)
 
+These notes describe the original universal-rules release. See [ARCHITECTURE.md](../ARCHITECTURE.md) for the current module inventory.
+
 A modular set of references for the future FrontAnchor skill. This release provides a conceptual foundation, not an installable skill: it does not contain a new `SKILL.md`, design profiles, plugins, or an orchestration engine. Copy `references/` into the skill directory once the repository structure is established. Relative paths between modules have been preserved within that structure.
 
 ## Philosophy

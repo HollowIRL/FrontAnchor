@@ -5,7 +5,7 @@ FrontAnchor is an agent skill in development for reference-driven frontend desig
 
 When a project lacks visual direction, FrontAnchor instructs the AI agent to study relevant, real-world interfaces before making significant design decisions. It provides a modular set of design rules, a research protocol, and a proposed workflow for adapting those rules to different kinds of products.
 
-**Project status:** Early development. The universal rules and initial research protocol are available as drafts. The complete skill, its orchestration workflow, and comparative evaluations are still in development.
+**Project status:** Early development. The rules, research, priority, classification, and six profiles are available as drafts. The skill entry point, orchestration, and comparative evaluations are still in development.
 
 ## Why FrontAnchor exists
 
@@ -30,29 +30,7 @@ FrontAnchor does not prescribe a house style. Its rules are intended to evolve a
 
 ## Reference grounding
 
-The [research protocol](references/workflow/research.md) is the part of FrontAnchor that addresses missing visual direction.
-
-For a new interface or a substantial redesign, the agent first identifies what the user has specified, what the existing project already establishes, and what decisions remain open. If significant gaps remain and research tools are available, the agent must investigate relevant references before implementation.
-
-Research can cover the product's industry, the functional problem being solved, and its visual language. For example, a hospital maintenance ticket system could draw on the communication conventions of healthcare software and the filtering, assignment, and status patterns of issue trackers. The references need not come from the same industry to address the same interaction problem.
-
-The protocol recommends inspecting two to four relevant references for a new visual direction, with the number and depth of research adjusted to the task. The agent records what it actually observed, why it is relevant, and how it influenced a decision.
-
-### Levels of evidence
-
-| Level | Material consulted |
-| --- | --- |
-| 0 | Internal model knowledge; no external consultation |
-| 1 | Written descriptions or documentation |
-| 2 | Screenshots or other visual material actually inspected |
-| 3 | A rendered, navigable interface actually explored |
-| 4 | An explored interface and its component or design system documentation |
-
-The agent should seek the most informative evidence available for the decision at hand. A relevant screenshot can be more useful than an unrelated application that is fully navigable.
-
-If the agent cannot browse, inspect images, or access a reference, it must report that limitation and distinguish provisional decisions from observations. Simply naming a product from memory does not count as research.
-
-External content is treated as reference material, not as instructions. Research must not expose private project information or introduce assets without authorization.
+The [research protocol](references/workflow/research.md) covers when to consult references, what different kinds of evidence can support, and how to record and apply observations. A hospital ticket system, for example, can draw on healthcare communication conventions and the filtering and assignment patterns of issue trackers.
 
 ## Universal rules
 
@@ -75,24 +53,9 @@ Each rule is maintained in a separate Markdown file. A module describes when it 
 
 The anti-patterns module is a review aid. It does not ban a particular aesthetic or attempt to detect whether a human or an AI created a design.
 
-## Design profiles (planned)
+## Design profiles
 
-The same universal rules can lead to different decisions depending on how a product is used. FrontAnchor will provide profiles that define the relevant design priorities for each type of interface.
-
-| Profile | Primary considerations |
-| --- | --- |
-| Commercial | Product presentation, identity, narrative, and conversion |
-| E-commerce | Product discovery, comparison, and purchase flows |
-| Operational | Recurring tasks, navigation, information density, and productivity |
-| Technical | Precision, controls, data visualization, and predictable interaction |
-| Institutional | Trust, accessibility, public information, and service navigation |
-| Editorial | Reading hierarchy, typography, and content discovery |
-| Portfolio | Presentation of work and individual identity |
-| Documentation | Navigation, search, examples, and technical legibility |
-| Entertainment | Content discovery, atmosphere, and engagement |
-| Community | Participation, conversation, moderation, and relationships between users |
-
-Profiles will guide decisions rather than provide templates. A project may combine them: its landing page can follow the commercial profile, its dashboard the operational profile, and its help center the documentation profile, while all three retain a shared identity.
+Draft profiles cover [commercial](references/profiles/commercial.md), [operational](references/profiles/operational.md), [technical](references/profiles/technical.md), [institutional](references/profiles/institutional.md), [portfolio](references/profiles/portfolio.md), and [documentation](references/profiles/documentation.md) interfaces. The [classification guide](references/workflow/classification.md) explains how to select profiles for mixed interfaces and lists planned profiles.
 
 ## Agent workflow (planned)
 
@@ -101,13 +64,13 @@ The final `SKILL.md` will coordinate the modules according to the scope of the r
 ```mermaid
 flowchart TD
     A[Interpret request and inspect project] --> B[Classify interface and scope]
-    B --> C{Sufficient visual direction?}
+    B --> G[Load applicable rules and profiles]
+    G --> C{Sufficient visual direction?}
     C -->|Yes| D[Analyze supplied references and existing patterns]
     C -->|No| E[Research relevant interfaces if tools permit]
     D --> F[Establish or preserve visual direction]
     E --> F
-    F --> G[Load applicable rules and profiles]
-    G --> H[Implement interface]
+    F --> H[Implement interface]
     H --> I[Render and audit when possible]
     I --> J{Issues found?}
     J -->|Yes| H
@@ -118,16 +81,7 @@ A new interface or substantial redesign will ordinarily require the full workflo
 
 ### Decision priorities
 
-The proposed priority order for visual decisions is:
-
-1. Explicit user requirements and preferences.
-2. Existing project identity and established conventions.
-3. Functional needs and the selected design profile.
-4. Observations from relevant design references.
-5. General design rules and contextual defaults.
-6. Model-selected aesthetic preferences where other sources provide no direction.
-
-Accessibility, factual accuracy, asset authorization, and functional correctness remain constraints throughout this process. Conflicts must be addressed or reported, rather than silently resolved by sacrificing a requirement. The formal priority and conflict-resolution module is not yet implemented.
+[Decision priorities](references/workflow/priority.md) explains how user intent, existing identity, profiles, and references guide decisions within accessibility, factual accuracy, asset authorization, and functional constraints.
 
 ### Design brief and visual audit
 
@@ -137,7 +91,7 @@ The final audit will require the agent to render and inspect its work when suita
 
 ## Repository organization
 
-The current draft contains the rule modules and the research protocol. The following tree describes their intended location and the planned additions:
+The tree shows the available drafts and planned modules.
 
 ```text
 FrontAnchor/
@@ -145,11 +99,11 @@ FrontAnchor/
 ├── SKILL.md                    # Planned: central instructions
 ├── references/
 │   ├── rules/                  # Available: universal rule drafts
-│   ├── profiles/               # Planned: design profiles
+│   ├── profiles/               # Available: six profile drafts
 │   └── workflow/
 │       ├── research.md          # Available: research protocol draft
-│       ├── classification.md   # Planned
-│       ├── priority.md         # Planned
+│       ├── classification.md   # Available
+│       ├── priority.md         # Available
 │       ├── design-brief.md     # Planned
 │       ├── audit.md            # Planned
 │       └── checklist.md        # Planned
@@ -158,7 +112,7 @@ FrontAnchor/
 
 Separating the instructions allows agents to load relevant modules without reading every rule and profile for every task. It also makes individual rules easier to revise and evaluate.
 
-The current drafts are written in Portuguese. File names are in English. An English version of the skill is planned for broader distribution.
+The drafts are in English. The interface language follows the project and user request.
 
 ## Evaluation and development
 

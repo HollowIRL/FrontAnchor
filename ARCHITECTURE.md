@@ -16,11 +16,11 @@ FrontAnchor/
 │   └── universal-rules-notes.md
 ├── references/
 │   ├── rules/                   # 12 rule modules
-│   ├── profiles/                # Planned
+│   ├── profiles/                # Six draft profiles
 │   └── workflow/
 │       ├── research.md
 │       ├── priority.md
-│       ├── classification.md    # Planned
+│       ├── classification.md
 │       ├── design-brief.md      # Planned
 │       ├── audit.md             # Planned
 │       └── checklist.md         # Planned
@@ -58,7 +58,7 @@ Workflow modules determine when and how design decisions are made.
 | --- | --- | --- |
 | [research.md](references/workflow/research.md) | Find and inspect relevant interfaces when significant visual direction is missing. Record actual observations and their limitations. | Draft available |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Draft available |
-| `classification.md` | Identify the kind of interface and select applicable design profiles. | Planned |
+| [classification.md](references/workflow/classification.md) | Classify the primary task and select applicable profiles and rules. | Draft available |
 | `design-brief.md` | Consolidate significant design decisions and references for continuity across development sessions. | Planned |
 | `audit.md` | Guide inspection of implemented interfaces, including rendering when tools permit. | Planned |
 | `checklist.md` | Coordinate final validation across the relevant modules. | Planned |
@@ -67,9 +67,9 @@ The research module distinguishes internal knowledge from evidence obtained thro
 
 ## Design profiles
 
-Profiles are planned for commercial, operational, technical, institutional, e-commerce, editorial, portfolio, documentation, entertainment, and community interfaces.
+Draft profiles cover commercial, operational, technical, institutional, portfolio, and documentation interfaces. E-commerce, editorial, entertainment, and community profiles are planned.
 
-A profile will describe what matters for a particular type of interface. An operational tool may need compact tables and quick access to recurring actions, while an editorial website may need a stronger reading hierarchy. Profiles will guide the application of universal rules rather than prescribe fixed palettes, fonts, or layouts. A project may use several profiles for different pages or functional areas.
+Profiles describe decisions specific to the primary task, such as retaining filters across record views in an operational tool. [Classification](references/workflow/classification.md) routes the task to relevant profiles and universal rules. [Priority](references/workflow/priority.md) governs constraints and conflicts, and [research](references/workflow/research.md) governs reference work. Keep shared instructions in those modules.
 
 ## How the modules fit together
 
@@ -106,6 +106,6 @@ Personal preferences are suitable for local copies or forks. Changes proposed fo
 
 Comparative tests are planned to evaluate interfaces generated with and without FrontAnchor, under comparable prompts, models, and tool access. They will help identify whether a change improves the result or merely introduces another recurring style.
 
-The rule modules, research protocol, and priority module have initial drafts. Classification, profiles, orchestration, the global audit, and the test suite are not yet complete. The repository is a working specification; it is not yet a validated, installable skill.
+The universal rules, workflows for research, priority and classification, and six profiles have initial drafts. Orchestration, the global audit, and the test suite remain planned. The repository is a working specification; it is not yet a validated, installable skill.
 
 No project-wide contribution policy or license is specified by this document. Those should be established separately by the maintainers before representing the repository as open source.

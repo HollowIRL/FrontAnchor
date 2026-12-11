@@ -28,7 +28,7 @@ Cards, tables, lists, buttons, links, forms, badges, dialogs, menus, tabs, panel
 
 ## Patterns to avoid
 
-Cards for every sentence, boxes within boxes, shadows on every component, identical buttons with different levels of importance, multiple styles for the same action, excessive badges, dialogs for simple tasks, and decorative icons that do not help decisions.
+Review shadows applied to every component, inconsistent styling for equivalent actions, and dialogs that interrupt simple tasks. See [anti-patterns.md](anti-patterns.md) for the cross-page review.
 
 ## Adaptation and exceptions
 

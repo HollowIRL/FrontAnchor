@@ -10,8 +10,8 @@ Headings, body text, labels, tables, navigation, numerical data, code, and suppo
 
 ## Procedure
 
-1. Examine existing fonts, weights, and scales. Identify the language, required characters, content length, and reading context.
-2. When the choice is delegated, examine visual references: proportions between headings and body text, type families, weights, reading width, and density.
+1. Inspect the existing scale, language, character coverage, content length, and reading context.
+2. When [research](../workflow/research.md) applies to delegated typography, observe hierarchy, type families, weights, reading width, and density.
 3. Define a small set of typographic roles consistent with the project (for example: page title, section heading, body, label, data, and supporting text). Reuse tokens.
 4. Test with realistic content, including long strings, accented characters, numbers, and changes in screen size.
 

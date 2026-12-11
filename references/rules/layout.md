@@ -10,14 +10,11 @@ Page structure, navigation, grids, main regions, panels, forms, flows, and actio
 
 ## Procedure
 
-1. Identify the primary task, secondary tasks, reading order, frequency of use, and required content.
-2. Inspect the existing project and references: observe structures, proportions, groupings, and relationships between regions, not just their appearance.
-3. Choose a structure that supports the task: a linear flow, list, table, dashboard, editorial composition, workspace, or another appropriate solution.
-4. Define alignments, regions, widths, and expansion behavior. Validate with realistic content and states before refining decoration.
+Use primary and secondary tasks, reading order, frequency of use, and required content to choose regions and expansion behavior. Inspect structural relationships and proportions in available references. Validate with realistic content and states before refining decoration.
 
 ## Mandatory rules
 
-- Preserve existing navigation, page patterns, and behavior in local changes. Do not redesign areas outside the scope to impose a new visual language.
+- Preserve existing navigation, page patterns, and behavior within the scope defined by [priority.md](../workflow/priority.md).
 - Give spatial priority to the primary task. The location and visibility of actions should reflect their frequency, importance, and risk.
 - Use space, alignment, and heading hierarchy as the first means of separating sections; if insufficient, consider dividers, distinct surfaces, or functional containers.
 - Group related information and keep controls close to the content they affect. Avoid repeating headings and actions without purpose.

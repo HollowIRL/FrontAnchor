@@ -16,7 +16,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 
 - `references/rules/`: topic-specific design instructions and validation criteria.
 - `references/workflow/`: decision procedures, research, conflict resolution, and future orchestration steps.
-- `references/profiles/` (planned): contextual priorities for different interface types.
+- `references/profiles/`: contextual priorities and domain-specific checks for different interface types.
 - `SKILL.md` (planned): module selection, execution order, and task routing for agents using the skill.
 - `README.md`: public introduction, usage information when available, and accurate project status.
 - `ARCHITECTURE.md`: human-readable repository structure and customization guidance.
@@ -64,7 +64,7 @@ Use this structure for new rule modules, adapting sections to their purpose:
 
 Existing modules need not be reformatted merely to fit this template. Add examples when they clarify the distinction between a rule and a valid exception. Label hypothetical examples as such; do not present them as experimental results.
 
-For workflow modules, specify the trigger, inputs, procedure, expected outputs, applicable exceptions, and validation. For future profiles, describe contextual priorities and how they interact with the universal rules. Do not create a profile by copying the universal rules or prescribing a visual template.
+For workflow modules, specify the trigger, inputs, procedure, expected outputs, applicable exceptions, and validation. In profiles, keep guidance that changes a decision for that interface type. Put shared instructions in the owning rule or workflow.
 
 When a rule changes, inspect its procedure, examples, exceptions, and checklist. Update all affected sections so the agent is not given conflicting instructions. Avoid rewriting unchanged sections or unrelated files for style alone.
 

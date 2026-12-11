@@ -11,16 +11,14 @@ Photographs, AI-generated images, SVG or CSS illustrations, stock images, illust
 ## Procedure
 
 1. Inspect supplied and existing assets. Determine the purpose of each image and whether the user has authorized new visual assets.
-2. Distinguish inspecting images for research from incorporating those images into the product. Researching a reference does not authorize reuse of its assets.
-3. When a required image is unavailable, identify the missing material and reserve its space without compromising the layout.
-4. When authorized to incorporate an asset, confirm its source, applicable license or permission, and choose a format, aspect ratio, and treatment suited to its use.
+2. For authorized additions, confirm the source and applicable license or permission. Choose a format, aspect ratio, and treatment suited to the use.
 
 ## Mandatory rules
 
 - Do not generate, draw, search for incorporation, or add new images to the site without a user request or authorization. This original rule covers AI-generated images, SVG/CSS illustrations, mockups, web photographs, and stock imagery.
 - Assets supplied by the user may be used for the indicated purpose, and existing images may be preserved in their original context. Do not change an asset's meaning or replace it without need.
 - If the design depends on a missing image, request appropriate material or authorization. Proceed with independent parts and use an explicitly marked space in prototypes, such as `[product photo]`. Do not present a placeholder as a final image.
-- Do not copy third-party photographs, illustrations, logos, or screenshots into the product merely because they served as references. Consult `../workflow/research.md`.
+- Treat reference inspection as distinct from asset reuse under [research.md](../workflow/research.md).
 - Preserve proportions and essential aspects of the subject; crop only when the context permits. Do not use images that imply false claims about the product, people, customers, or facilities.
 - Provide appropriate alternative text for informative images; purely decorative images must be ignorable by assistive technologies. Complex charts need an equivalent informative alternative where relevant.
 - Optimize dimensions and formats for actual use, avoid excessive loading, and reserve dimensions to reduce unexpected layout shifts.
@@ -31,7 +29,7 @@ Generic images of people working, abstract illustrations unrelated to the task, 
 
 ## Adaptation and exceptions
 
-Functional icons and charts based on real data are not considered new images under the authorization restriction above. They remain subject to `iconography.md`, `accessibility.md`, and data accuracy. Necessary, unrequested informational diagrams should be proposed when they constitute a new illustration. Visual research may inspect external images without incorporating them into the project.
+Functional icons and charts based on real data are not considered new images under the authorization restriction above. They remain subject to `iconography.md`, `accessibility.md`, and data accuracy. Propose necessary, unrequested informational diagrams when they constitute new illustrations.
 
 ## Validation
 
