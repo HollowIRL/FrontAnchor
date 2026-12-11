@@ -55,10 +55,10 @@ The anti-patterns module is a review aid. It does not ban a particular aesthetic
 
 ## Design profiles
 
-| Status | Profiles |
+| Status | Profiles and authoring |
 | --- | --- |
-| Available drafts | [Commercial](references/profiles/commercial.md), [operational](references/profiles/operational.md), [technical](references/profiles/technical.md), [institutional](references/profiles/institutional.md), [portfolio](references/profiles/portfolio.md), and [documentation](references/profiles/documentation.md) |
-| Planned | E-commerce, editorial, entertainment, and community |
+| Available drafts | [Commercial](references/profiles/commercial.md), [operational](references/profiles/operational.md), [technical](references/profiles/technical.md), [institutional](references/profiles/institutional.md), [e-commerce](references/profiles/ecommerce.md), [editorial](references/profiles/editorial.md), [portfolio](references/profiles/portfolio.md), [documentation](references/profiles/documentation.md), [entertainment](references/profiles/entertainment.md), and [community](references/profiles/community.md) |
+| Available template | [Profile template](templates/profile.md) and [instructions for personal copies](ARCHITECTURE.md#add-a-profile-to-a-personal-copy) |
 
 The [classification guide](references/workflow/classification.md) explains how to select profiles, including for mixed interfaces.
 

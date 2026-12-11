@@ -14,14 +14,16 @@ Classify the smallest page, screen, or workflow whose purpose affects the design
 | [Operational](../profiles/operational.md) | Perform recurring work, manage records, or coordinate queues and tasks | Scannability, workflow continuity, reliable actions |
 | [Technical](../profiles/technical.md) | Inspect, configure, model, calculate, or diagnose using specialized tools or data | Precision, units, predictable controls, accurate visualization |
 | [Institutional](../profiles/institutional.md) | Find authoritative information or access an organization's services | Information architecture, authority, clear service paths |
-| E-commerce (`ecommerce.md`, planned) | Discover, compare, select, and purchase through a transactional catalog or buying flow | Product information, transparent costs, purchase states |
-| Editorial (`editorial.md`, planned) | Read or discover authored content | Reading hierarchy, legibility, discovery |
+| [E-commerce](../profiles/ecommerce.md) | Discover, compare, select, and purchase through a transactional catalog or buying flow | Product information, transparent costs, purchase states |
+| [Editorial](../profiles/editorial.md) | Read or discover authored content | Reading hierarchy, attribution, discovery |
 | [Portfolio](../profiles/portfolio.md) | Assess a person's or team's work, experience, or creative output | Authorship, evidence of work, individual identity |
 | [Documentation](../profiles/documentation.md) | Learn a procedure, look up a specification, or troubleshoot | Findability, terminology, examples, stable reference structure |
-| Entertainment (`entertainment.md`, planned) | Play, watch, listen, or discover content for enjoyment | Atmosphere, interaction, media discovery and control |
-| Community (`community.md`, planned) | Participate in discussions, share work, or interact with members | Participation, identity, moderation, social states |
+| [Entertainment](../profiles/entertainment.md) | Play, watch, listen, or discover content for enjoyment | Entry, playback or play controls, continuity |
+| [Community](../profiles/community.md) | Participate in discussions, share work, or interact with members | Conversation, audience, roles, moderation |
 
 Choose by the task rather than the route name, industry, device, framework, or component. A dashboard may support queue triage or technical diagnosis. A pricing page may explain an offer while checkout serves a separate purchasing task. A studio can present its work alongside a distinct service offer.
+
+A magazine's article uses editorial guidance, while a section dedicated to completing a documented procedure may use documentation guidance. A streaming player uses entertainment guidance, while member discussions around it may use community guidance.
 
 ## Mixed or uncertain areas
 

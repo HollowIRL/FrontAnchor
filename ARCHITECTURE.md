@@ -14,6 +14,7 @@ The tables in this document are the file-level inventory for the current revisio
 | [ARCHITECTURE.md](ARCHITECTURE.md) | File inventory, module responsibilities, and customization guidance. |
 | [AGENTS.md](AGENTS.md) | Repository maintenance instructions and per-patch checks. |
 | [Universal rules notes](docs/universal-rules-notes.md) | Historical notes for the original rules. |
+| [Profile template](templates/profile.md) | Starting point for authoring a profile in a personal copy. |
 | [Static icon](assets/logos/StaticIcon.png) | Project branding. |
 | [Animated banner](assets/logos/AnimatedBanner.gif) | Project branding. |
 
@@ -63,12 +64,12 @@ The research module distinguishes internal knowledge from evidence obtained thro
 | [operational.md](references/profiles/operational.md) | Manage recurring work, records, and queues. | Available draft |
 | [technical.md](references/profiles/technical.md) | Inspect, configure, calculate, model, or diagnose with specialized tools. | Available draft |
 | [institutional.md](references/profiles/institutional.md) | Find authoritative information or access an organization's services. | Available draft |
+| [ecommerce.md](references/profiles/ecommerce.md) | Discover, compare, select, and purchase products or services. | Available draft |
+| [editorial.md](references/profiles/editorial.md) | Read or discover authored content. | Available draft |
 | [portfolio.md](references/profiles/portfolio.md) | Evaluate a person's or team's work. | Available draft |
 | [documentation.md](references/profiles/documentation.md) | Learn a procedure, consult a reference, or troubleshoot. | Available draft |
-| `references/profiles/ecommerce.md` | Discover, compare, select, and purchase products or services. | Planned |
-| `references/profiles/editorial.md` | Read or discover authored content. | Planned |
-| `references/profiles/entertainment.md` | Play, watch, listen, or discover content for enjoyment. | Planned |
-| `references/profiles/community.md` | Participate in discussion, share work, or interact with members. | Planned |
+| [entertainment.md](references/profiles/entertainment.md) | Play, watch, listen, or discover content for enjoyment. | Available draft |
+| [community.md](references/profiles/community.md) | Participate in discussion, share work, or interact with members. | Available draft |
 
 Profiles describe decisions specific to the primary task, such as retaining filters across record views in an operational tool. [Classification](references/workflow/classification.md) routes the task to relevant profiles and universal rules. [Priority](references/workflow/priority.md) governs constraints and conflicts, and [research](references/workflow/research.md) governs reference work. Keep shared instructions in those modules.
 
@@ -96,12 +97,20 @@ The simplest way to personalize the project is to edit the module that owns the 
 | Refine spacing or information density | `references/rules/spacing.md` |
 | Change when and how inspiration is researched | `references/workflow/research.md` |
 | Change how competing aesthetic preferences are resolved | `references/workflow/priority.md` |
+| Add a profile for a distinct user task | [Profile template](templates/profile.md) |
 
 For example, a developer who prefers a consistent icon next to navigation labels can clarify this preference in a local copy of `iconography.md`. The change can retain the requirements for recognizable controls, accessible names, and non-redundant state information. There is no need to rewrite the color or typography modules.
 
 When editing a rule, identify whether the change is a requirement, a contextual default, or an exception. Update its validation checklist and any affected cross-references. Keep shared requirements in their owning module rather than duplicating them throughout the repository.
 
 Personal preferences are suitable for local copies or forks. Changes proposed for the shared project should explain the problem they address and why they work beyond one developer's preferred aesthetic. A new universal rule should not turn an individual taste into a restriction on all interfaces.
+
+### Add a profile to a personal copy
+
+1. Identify the primary user task and the design decisions that need guidance beyond the existing profiles.
+2. Copy [the template](templates/profile.md) into `references/profiles/` under a unique, lowercase filename. Fill in the prompts with task-specific guidance and checks.
+3. Add a row in the [classification catalog](references/workflow/classification.md) linking to the new file and stating when to select it. Routing currently uses this catalog. Update the inventories in [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [AGENTS.md](AGENTS.md) in the same patch.
+4. Walk through a task that fits the profile and one that fits a neighboring profile. For a mixed interface, identify the area to which the new guidance applies.
 
 ## Evaluation and current limitations
 
