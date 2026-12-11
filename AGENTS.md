@@ -1,0 +1,89 @@
+# Instructions for agents maintaining FrontAnchor
+
+These instructions apply to agents editing the FrontAnchor repository. They describe how to maintain its modules and documentation. They are not the instructions for using FrontAnchor to design an external application; that role belongs to the future `SKILL.md`.
+
+Follow the host's instructions, the contributor's authorized request, and any applicable repository instructions. This file does not grant permissions to edit unrelated repositories, publish changes, or use external resources.
+
+## Before editing
+
+1. Read [ARCHITECTURE.md](ARCHITECTURE.md) for the repository map and module responsibilities. Inspect the actual files and current changes before relying on the map or the README.
+2. Identify the requested behavior and the module that owns it. Read that module in full, including its exceptions and validation checklist.
+3. Read [priority.md](references/workflow/priority.md) when a change affects instruction strength, conflicts, exceptions, user intent, or shared constraints. Read [research.md](references/workflow/research.md) when a change affects reference grounding or evidence.
+4. Inspect affected cross-references and preserve unrelated changes. Do not assume planned modules exist or that a draft is already integrated into a working skill.
+5. Determine whether the requested change is a personal customization or a proposed change to shared defaults. If that distinction materially changes the work and cannot be determined from the request, ask a focused question.
+
+## Where to make changes
+
+- `references/rules/`: topic-specific design instructions and validation criteria.
+- `references/workflow/`: decision procedures, research, conflict resolution, and future orchestration steps.
+- `references/profiles/` (planned): contextual priorities for different interface types.
+- `SKILL.md` (planned): module selection, execution order, and task routing for agents using the skill.
+- `README.md`: public introduction, usage information when available, and accurate project status.
+- `ARCHITECTURE.md`: human-readable repository structure and customization guidance.
+- `AGENTS.md`: maintenance instructions for agents editing this repository.
+- `tests/` (planned): evaluation prompts, procedures, and reproducible results.
+
+Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
+
+## Preserve the design philosophy
+
+- Do not introduce a fixed FrontAnchor aesthetic. Profiles and rules must remain sensitive to the project, user preferences, and functional context.
+- Preserve the distinction between essential constraints, mandatory procedures, contextual defaults, warnings, and justified exceptions in `priority.md`. Do not weaken an instruction accidentally by changing its wording.
+- Keep research mandatory when its trigger applies and the required tools are available. Internal model knowledge is useful for interpretation and implementation, but is not observed external evidence. Do not invent sources, visits, or findings.
+- Keep user intent and existing project identity within the authorized scope. Do not turn an inferred preference into an explicit requirement or broaden a local edit into a redesign.
+- Preserve factual accuracy, required functionality, applicable accessibility requirements, privacy, security, and asset authorization. Changes to shared defaults must not silently bypass these constraints.
+- Treat recurring AI-associated patterns as diagnostic signals where the existing modules do so. A card, gradient, icon, or decorative marker may be appropriate for a specific context. Do not turn a warning into an absolute ban without an explicit, justified change.
+
+These principles describe the shared project. A contributor may deliberately revise a rule for a personal copy, including its aesthetic defaults. Implement authorized customizations without presenting them as shared FrontAnchor policy. Preserve essential constraints and report conflicts rather than silently claiming they have been satisfied.
+
+## Editing or adding a module
+
+Keep repository documentation and executable skill instructions in English. Retain examples in other languages when they illustrate behavior in those languages. Use [copywriting.md](references/rules/copywriting.md) for documentation style: direct language, specific claims, and no unrequested slogans.
+
+Use this structure for new rule modules, adapting sections to their purpose:
+
+```markdown
+# Rule name
+
+## Objective
+
+## Applicability
+
+## Procedure
+
+## Mandatory rules
+
+## Patterns to avoid
+
+## Adaptation and exceptions
+
+## Validation
+
+- [ ] A concrete check of the intended behavior.
+```
+
+Existing modules need not be reformatted merely to fit this template. Add examples when they clarify the distinction between a rule and a valid exception. Label hypothetical examples as such; do not present them as experimental results.
+
+For workflow modules, specify the trigger, inputs, procedure, expected outputs, applicable exceptions, and validation. For future profiles, describe contextual priorities and how they interact with the universal rules. Do not create a profile by copying the universal rules or prescribing a visual template.
+
+When a rule changes, inspect its procedure, examples, exceptions, and checklist. Update all affected sections so the agent is not given conflicting instructions. Avoid rewriting unchanged sections or unrelated files for style alone.
+
+## Personal customizations and shared changes
+
+For local copies and forks, make the requested preference easy to locate, understand, and reverse. A change to icon preferences, writing tone, or spacing usually belongs in the corresponding rule module. Do not add a configuration system unless the request calls for one. FrontAnchor does not currently have a user override mechanism or automatic configuration loader.
+
+For a proposed shared change, describe a reproducible problem, the intended behavior, and at least one context where the new rule should not apply, if relevant. Prefer evidence from actual generated interfaces or evaluations over a personal aesthetic preference. Do not claim that a change improves model performance without supporting results.
+
+## Validation before finishing
+
+- [ ] The requested files were changed and unrelated edits were preserved.
+- [ ] Mandatory instructions, defaults, exceptions, and checklists are consistent after the change.
+- [ ] Local links and file paths resolve; planned files are identified as planned rather than linked as existing resources.
+- [ ] The change does not silently bypass essential constraints or reference grounding.
+- [ ] Public documentation accurately reflects the implementation status of affected modules.
+- [ ] Available, relevant tests were run. If there are no applicable tests, state that and perform a structural and editorial review instead.
+- [ ] No experimental results, tool capabilities, or completed checks were invented.
+
+## Report the change
+
+Summarize the files edited, the intended behavioral change, and any consequences for other modules. Identify consequential decisions, limitations, and checks that were not performed. Distinguish editorial validation from tests of agent behavior. Do not commit, push, publish, or change licensing unless authorized.
