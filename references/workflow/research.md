@@ -1,8 +1,10 @@
 # Visual grounding through references
 
-## Trigger
+## When research is required
 
-Research significant unresolved visual decisions for new interfaces and substantial redesigns when the request, existing identity, and supplied references leave gaps. When the trigger applies and tools are available, research before committing to a direction. For a local correction, use the current identity unless a significant gap or explicit research request warrants more. Apply [priority.md](priority.md) throughout.
+Apply [priority.md](priority.md) and inspect the request, supplied references, and current project. Trigger research when a new interface or substantial redesign leaves a significant visual or interaction decision unresolved. A short request can be sufficient when the existing project establishes the direction. For a local correction, reuse that direction and limit research to a significant gap that affects the correction or to research the user requests.
+
+When the trigger applies, you must perform the procedure below with available, authorized tools before choosing or implementing the affected direction. Treat research as part of the requested work. If access or evidence is insufficient, follow the fallback.
 
 ## Procedure
 
@@ -26,12 +28,12 @@ Use the most informative evidence for each gap. For competing sources, weigh rel
 
 ## Fallback and record
 
-If required research or inspection is unavailable, state the limitation. Use supplied materials, existing identity, and reversible choices. Mark decisions without external grounding as provisional and request a reference or clarification only for an indispensable gap.
+If a relevant source or tool is unavailable, try another authorized route when one can address the gap. If required evidence remains unavailable, state what you could verify and what is missing. Use supplied materials, existing identity, and reversible choices. Mark decisions that lack the required evidence as provisional, and continue work that can proceed independently. Request a reference or clarification only for an indispensable gap.
 
 For each consulted reference, record its name or identifier, URL or path, evidence level, actual observation, relevance, and adopted principle or reason for discarding it.
 
 ## Validation
 
 - [ ] Was the trigger evaluated independently of the selected profile?
-- [ ] Was required research completed before significant choices where possible?
+- [ ] Was required research carried out before the affected choice or documented through the fallback?
 - [ ] Do the recorded observations, decisions, and limitations match the evidence?

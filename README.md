@@ -3,7 +3,7 @@
 
 FrontAnchor is an agent skill in development for reference-driven frontend design. It is intended for developers who can describe what an application should do but may not have the design vocabulary or experience to specify how it should look.
 
-When a project lacks visual direction, FrontAnchor instructs the AI agent to study relevant, real-world interfaces before making significant design decisions. It provides a modular set of design rules, a research protocol, and a proposed workflow for adapting those rules to different kinds of products.
+FrontAnchor requires the agent to follow the applicable design procedures. When the research trigger applies, the agent must inspect relevant real-world interfaces with available, authorized tools before making the affected design decisions. The research protocol defines the fallback when evidence is unavailable.
 
 **Project status:** Early development. This repository contains draft instructions. The installable skill and comparative evaluations are planned.
 
@@ -15,7 +15,7 @@ These choices can make unrelated products look alike. They can also affect a use
 
 Providing an interface as a reference gives the agent a more concrete starting point. FrontAnchor explores whether agents can obtain some of that same guidance independently when users do not have a reference in mind.
 
-The project's central idea is simple: when visual direction is missing, an agent should consult observable design references if it has the tools to do so. Its internal knowledge remains useful for interpreting those references, adapting them to the project, and implementing the result.
+The agent uses its internal knowledge to interpret references, adapt them to the project, and implement the result.
 
 ## Design principles
 
@@ -69,25 +69,20 @@ The [classification guide](references/workflow/classification.md) explains how t
 | Available drafts | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), and [classification](references/workflow/classification.md) |
 | Planned | Skill entry point and orchestration (`SKILL.md`), design brief (`design-brief.md`), visual audit (`audit.md`), final checklist (`checklist.md`), and comparative evaluations (`tests/`) |
 
-The planned entry point will coordinate the modules according to the scope of the request.
+The planned entry point will coordinate these procedures according to the scope of the request.
 
 ```mermaid
 flowchart TD
-    A[Interpret request and inspect project] --> B[Classify interface and scope]
-    B --> G[Load applicable rules and profiles]
-    G --> C{Sufficient visual direction?}
-    C -->|Yes| D[Analyze supplied references and existing patterns]
-    C -->|No| E[Research relevant interfaces if tools permit]
-    D --> F[Establish or preserve visual direction]
+    A[Inspect request and project] --> B[Apply priorities and classify scope]
+    B --> C{Research trigger applies?}
+    C -->|Yes| D[Follow required research procedure]
+    C -->|No| E[Use available direction and rules]
+    D --> F[Carry out scoped work]
     E --> F
-    F --> H[Implement interface]
-    H --> I[Render and audit when possible]
-    I --> J{Issues found?}
-    J -->|Yes| H
-    J -->|No| K[Deliver and report limitations]
+    F --> G[Validate and report limitations]
 ```
 
-A new interface or substantial redesign will ordinarily require the full workflow. A local CSS correction or a small component change should load only the relevant rules and preserve the existing direction. Research is not required merely because a task involves frontend code.
+Follow the applicable steps for every task that uses FrontAnchor. A local CSS or component correction uses the existing direction and affected rules. The [research protocol](references/workflow/research.md) determines when unresolved decisions require more.
 
 ### Decision priorities
 

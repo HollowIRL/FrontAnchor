@@ -45,9 +45,9 @@ Workflow modules determine when and how design decisions are made. The entry poi
 
 | File | Responsibility | Status |
 | --- | --- | --- |
-| [research.md](references/workflow/research.md) | Find and inspect relevant interfaces when significant visual direction is missing. Record actual observations and their limitations. | Available draft |
+| [research.md](references/workflow/research.md) | Require reference research when the trigger applies and define the evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
-| [classification.md](references/workflow/classification.md) | Classify the primary task and select applicable profiles and rules. | Available draft |
+| [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
 | `references/workflow/design-brief.md` | Consolidate significant design decisions and references for continuity across development sessions. | Planned |
 | `references/workflow/audit.md` | Guide inspection of implemented interfaces, including rendering when tools permit. | Planned |
 | `references/workflow/checklist.md` | Coordinate final validation across the relevant modules. | Planned |
@@ -75,16 +75,16 @@ Profiles describe decisions specific to the primary task, such as retaining filt
 
 ## How the modules fit together
 
-The following is the intended workflow once the orchestration modules and `SKILL.md` are completed:
+The following sequence shows how the available instructions and planned orchestration fit together. Use the [required routing steps](references/workflow/classification.md#required-routing) when following the current modules.
 
 1. Inspect the request and any existing interface. Identify the scope, requirements, and visual direction.
 2. Classify the affected interface and identify the applicable rules and profiles.
-3. Apply the priority module and evaluate whether research is needed. Inspect relevant references when significant visual direction is missing and research tools are available.
+3. Apply the priority module and evaluate the research trigger. Complete required research for the affected decisions or follow its evidence fallback.
 4. Establish or preserve the design direction. Record significant choices in a design brief when appropriate.
 5. Implement the interface using the applicable instructions.
 6. Inspect the result, perform relevant checks, correct problems, and report what could not be verified.
 
-A small correction should use a narrower version of this workflow. It should not initiate a full redesign or external research merely because it changes frontend code.
+Scale the work to the requested scope. A small correction uses the established direction and the applicable steps for that area.
 
 ## Customizing FrontAnchor
 

@@ -34,7 +34,7 @@ Link available files and list planned paths as plain text or inline code. Base a
 
 - Do not introduce a fixed FrontAnchor aesthetic. Profiles and rules must remain sensitive to the project, user preferences, and functional context.
 - Preserve the distinction between essential constraints, mandatory procedures, contextual defaults, warnings, and justified exceptions in `priority.md`. Do not weaken an instruction accidentally by changing its wording.
-- Keep research mandatory when its trigger applies and the required tools are available. Internal model knowledge is useful for interpretation and implementation, but is not observed external evidence. Do not invent sources, visits, or findings.
+- Keep applicable workflow steps mandatory. Preserve the [research trigger and fallback](references/workflow/research.md) in the instructions and documentation. Describe external evidence only at the level actually observed.
 - Keep user intent and existing project identity within the authorized scope. Do not turn an inferred preference into an explicit requirement or broaden a local edit into a redesign.
 - Preserve factual accuracy, required functionality, applicable accessibility requirements, privacy, security, and asset authorization. Changes to shared defaults must not silently bypass these constraints.
 - Treat recurring AI-associated patterns as diagnostic signals where the existing modules do so. A card, gradient, icon, or decorative marker may be appropriate for a specific context. Do not turn a warning into an absolute ban without an explicit, justified change.

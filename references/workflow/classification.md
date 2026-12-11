@@ -34,11 +34,13 @@ Use one primary profile per area when the dominant task is supported by evidence
 - **Unresolved:** the primary task is unknown and would materially change the work. Clarify as needed and continue independent work.
 - **Unclassified:** the task is understood and falls outside the catalog, or classification adds no value to a narrow edit.
 
-## Route the work
+## Required routing
 
-1. Load only applicable profiles. Treat their priorities as contextual defaults and follow distinctly stated requirements within [priority.md](priority.md). Apply the relevant [universal rules](../rules/) regardless of profile. If a profile is unavailable, retain the classification and use the table's design emphasis and available rules. Report the missing module if material.
-2. Use the profile's research focus to frame queries when [research.md](research.md) calls for research. Its reference suggestions apply within that workflow.
-3. Carry the classification, module selection, research needs, and unresolved decisions into the design direction. Revisit classification if the task, scope, or interpretation materially changes.
+Carry out each applicable step as part of the task. Follow [priority.md](priority.md) throughout and keep the work within the requested scope.
+
+1. Classify the affected area as described above and load the applicable profiles and [universal rules](../rules/). Treat profile priorities as contextual defaults unless a requirement is stated. If a profile is unavailable, use the table's design emphasis and the available rules. Report the gap when it affects the result.
+2. Identify which decisions the request, supplied references, and existing project settle. Evaluate the [research trigger](research.md) for consequential decisions that remain delegated. When it applies, carry out the research before deciding or implementing the affected design. Use the profile to focus the search and follow the research fallback if access or evidence is insufficient.
+3. Use the classification, rules, and available evidence to carry out the scoped task. Perform applicable checks and correct issues within scope before delivery. Report material gaps, limits, and provisional decisions. Revisit classification if the task, scope, or interpretation materially changes.
 
 Record significant classifications in the working context. For a local edit, a short description of context and affected rules suffices. Persist records only when authorized and useful.
 
@@ -50,11 +52,12 @@ Status and supporting evidence:
 Available profiles and relevant rules:
 Contextual priorities and preserved decisions:
 Open questions and visual gaps:
-Research trigger decision:
+Research trigger decision and evidence status:
 ```
 
 ## Validation
 
 - [ ] Does each classification match the actual task and its supporting evidence?
 - [ ] Did mixed areas receive only relevant guidance?
+- [ ] Were applicable steps performed, with any blocked step and its fallback accounted for?
 - [ ] Are missing modules, provisional decisions, and remaining questions explicit where material?
