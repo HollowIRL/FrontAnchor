@@ -6,34 +6,22 @@ This document explains the repository for people who want to understand, maintai
 
 ## Repository map
 
-```text
-FrontAnchor/
-├── README.md
-├── ARCHITECTURE.md
-├── AGENTS.md
-├── SKILL.md                     # Planned
-├── docs/
-│   └── universal-rules-notes.md
-├── references/
-│   ├── rules/                   # 12 rule modules
-│   ├── profiles/                # Six draft profiles
-│   └── workflow/
-│       ├── research.md
-│       ├── priority.md
-│       ├── classification.md
-│       ├── design-brief.md      # Planned
-│       ├── audit.md             # Planned
-│       └── checklist.md         # Planned
-└── tests/                       # Planned
-```
+The tables in this document are the file-level inventory for the current revision. **Available draft** identifies readable instructions in the repository. **Planned** identifies a documented module or capability pending implementation.
 
-The README introduces the project. This document explains its structure. [AGENTS.md](AGENTS.md) provides maintenance instructions for agents editing the repository. The future `SKILL.md` will be the entry point for agents using FrontAnchor to develop interfaces.
+| Available file | Responsibility |
+| --- | --- |
+| [README.md](README.md) | Public introduction and project status. |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | File inventory, module responsibilities, and customization guidance. |
+| [AGENTS.md](AGENTS.md) | Repository maintenance instructions and per-patch checks. |
+| [Universal rules notes](docs/universal-rules-notes.md) | Historical notes for the original rules. |
+| [Static icon](assets/logos/StaticIcon.png) | Project branding. |
+| [Animated banner](assets/logos/AnimatedBanner.gif) | Project branding. |
 
 ## Universal rules
 
 The files in `references/rules/` cover individual aspects of interface design. Each can be edited independently, although some decisions depend on other modules.
 
-| File | Responsibility |
+| Available draft | Responsibility |
 | --- | --- |
 | [copywriting.md](references/rules/copywriting.md) | Specific, natural, accurate interface text, including labels and error messages. |
 | [colors.md](references/rules/colors.md) | Palettes, color roles, and consistency. |
@@ -52,22 +40,35 @@ Most modules include an objective, applicability, procedure, mandatory rules, ex
 
 ## Workflow
 
-Workflow modules determine when and how design decisions are made.
+Workflow modules determine when and how design decisions are made. The entry point will coordinate them, and the evaluations will test the resulting behavior.
 
 | File | Responsibility | Status |
 | --- | --- | --- |
-| [research.md](references/workflow/research.md) | Find and inspect relevant interfaces when significant visual direction is missing. Record actual observations and their limitations. | Draft available |
-| [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Draft available |
-| [classification.md](references/workflow/classification.md) | Classify the primary task and select applicable profiles and rules. | Draft available |
-| `design-brief.md` | Consolidate significant design decisions and references for continuity across development sessions. | Planned |
-| `audit.md` | Guide inspection of implemented interfaces, including rendering when tools permit. | Planned |
-| `checklist.md` | Coordinate final validation across the relevant modules. | Planned |
+| [research.md](references/workflow/research.md) | Find and inspect relevant interfaces when significant visual direction is missing. Record actual observations and their limitations. | Available draft |
+| [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
+| [classification.md](references/workflow/classification.md) | Classify the primary task and select applicable profiles and rules. | Available draft |
+| `references/workflow/design-brief.md` | Consolidate significant design decisions and references for continuity across development sessions. | Planned |
+| `references/workflow/audit.md` | Guide inspection of implemented interfaces, including rendering when tools permit. | Planned |
+| `references/workflow/checklist.md` | Coordinate final validation across the relevant modules. | Planned |
+| `SKILL.md` | Route tasks and orchestrate the relevant instructions. | Planned |
+| `tests/` | Store comparative evaluation prompts, procedures, and reproducible results. | Planned |
 
 The research module distinguishes internal knowledge from evidence obtained through documentation, screenshots, or direct interface inspection. The priority module explains how to use that evidence without overriding explicit user decisions, established identity, or essential constraints.
 
 ## Design profiles
 
-Draft profiles cover commercial, operational, technical, institutional, portfolio, and documentation interfaces. E-commerce, editorial, entertainment, and community profiles are planned.
+| File | Primary task | Status |
+| --- | --- | --- |
+| [commercial.md](references/profiles/commercial.md) | Evaluate an offer or take a commercial next step. | Available draft |
+| [operational.md](references/profiles/operational.md) | Manage recurring work, records, and queues. | Available draft |
+| [technical.md](references/profiles/technical.md) | Inspect, configure, calculate, model, or diagnose with specialized tools. | Available draft |
+| [institutional.md](references/profiles/institutional.md) | Find authoritative information or access an organization's services. | Available draft |
+| [portfolio.md](references/profiles/portfolio.md) | Evaluate a person's or team's work. | Available draft |
+| [documentation.md](references/profiles/documentation.md) | Learn a procedure, consult a reference, or troubleshoot. | Available draft |
+| `references/profiles/ecommerce.md` | Discover, compare, select, and purchase products or services. | Planned |
+| `references/profiles/editorial.md` | Read or discover authored content. | Planned |
+| `references/profiles/entertainment.md` | Play, watch, listen, or discover content for enjoyment. | Planned |
+| `references/profiles/community.md` | Participate in discussion, share work, or interact with members. | Planned |
 
 Profiles describe decisions specific to the primary task, such as retaining filters across record views in an operational tool. [Classification](references/workflow/classification.md) routes the task to relevant profiles and universal rules. [Priority](references/workflow/priority.md) governs constraints and conflicts, and [research](references/workflow/research.md) governs reference work. Keep shared instructions in those modules.
 
@@ -106,6 +107,6 @@ Personal preferences are suitable for local copies or forks. Changes proposed fo
 
 Comparative tests are planned to evaluate interfaces generated with and without FrontAnchor, under comparable prompts, models, and tool access. They will help identify whether a change improves the result or merely introduces another recurring style.
 
-The universal rules, workflows for research, priority and classification, and six profiles have initial drafts. Orchestration, the global audit, and the test suite remain planned. The repository is a working specification; it is not yet a validated, installable skill.
+The repository is a working specification. Installability and comparative effectiveness are pending verification.
 
 No project-wide contribution policy or license is specified by this document. Those should be established separately by the maintainers before representing the repository as open source.

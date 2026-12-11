@@ -14,16 +14,21 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 
 ## Where to make changes
 
-- `references/rules/`: topic-specific design instructions and validation criteria.
-- `references/workflow/`: decision procedures, research, conflict resolution, and future orchestration steps.
-- `references/profiles/`: contextual priorities and domain-specific checks for different interface types.
-- `SKILL.md` (planned): module selection, execution order, and task routing for agents using the skill.
-- `README.md`: public introduction, usage information when available, and accurate project status.
-- `ARCHITECTURE.md`: human-readable repository structure and customization guidance.
-- `AGENTS.md`: maintenance instructions for agents editing this repository.
-- `tests/` (planned): evaluation prompts, procedures, and reproducible results.
+| Area | Available in this revision | Planned |
+| --- | --- | --- |
+| Universal rules and checks | [Rule inventory](ARCHITECTURE.md#universal-rules) under `references/rules/` | — |
+| Contextual guidance | Commercial, operational, technical, institutional, portfolio, and documentation [profiles](ARCHITECTURE.md#design-profiles) | E-commerce, editorial, entertainment, and community |
+| Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow) | Design brief, visual audit, and final checklist |
+| Entry point and evaluation | — | `SKILL.md` for orchestration and `tests/` for comparative evaluations |
+| Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | — |
 
 Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
+
+## Keep the inventory current
+
+For every patch, compare the tables and status claims in [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [AGENTS.md](AGENTS.md) with the resulting repository. In the same patch, sync affected entries, paths, links, counts, and status claims when an item is added, moved, renamed, removed, or changes status. Update affected routing references, including the profile catalog in [classification.md](references/workflow/classification.md).
+
+Link available files and list planned paths as plain text or inline code. Base availability on the files present in that revision. Verify integration, installability, evaluation results, or release status before making those claims. A patch that leaves inventory and status accurate only needs the check.
 
 ## Preserve the design philosophy
 
@@ -80,7 +85,7 @@ For a proposed shared change, describe a reproducible problem, the intended beha
 - [ ] Mandatory instructions, defaults, exceptions, and checklists are consistent after the change.
 - [ ] Local links and file paths resolve; planned files are identified as planned rather than linked as existing resources.
 - [ ] The change does not silently bypass essential constraints or reference grounding.
-- [ ] Public documentation accurately reflects the implementation status of affected modules.
+- [ ] Inventory tables and status claims in all three documents, together with affected routing references, match the repository after this patch.
 - [ ] Available, relevant tests were run. If there are no applicable tests, state that and perform a structural and editorial review instead.
 - [ ] No experimental results, tool capabilities, or completed checks were invented.
 

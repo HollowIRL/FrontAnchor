@@ -5,7 +5,7 @@ FrontAnchor is an agent skill in development for reference-driven frontend desig
 
 When a project lacks visual direction, FrontAnchor instructs the AI agent to study relevant, real-world interfaces before making significant design decisions. It provides a modular set of design rules, a research protocol, and a proposed workflow for adapting those rules to different kinds of products.
 
-**Project status:** Early development. The rules, research, priority, classification, and six profiles are available as drafts. The skill entry point, orchestration, and comparative evaluations are still in development.
+**Project status:** Early development. This repository contains draft instructions. The installable skill and comparative evaluations are planned.
 
 ## Why FrontAnchor exists
 
@@ -36,7 +36,7 @@ The [research protocol](references/workflow/research.md) covers when to consult 
 
 Each rule is maintained in a separate Markdown file. A module describes when it applies, what the agent should do, which patterns require scrutiny, and how to validate the result. Relevant exceptions are documented alongside the rules.
 
-| Module | Purpose |
+| Available draft | Purpose |
 | --- | --- |
 | [Copywriting](references/rules/copywriting.md) | Write specific, natural, factually grounded interface text and meaningful action labels. |
 | [Colors](references/rules/colors.md) | Establish palettes and semantic color roles that respect the project's identity. |
@@ -55,11 +55,21 @@ The anti-patterns module is a review aid. It does not ban a particular aesthetic
 
 ## Design profiles
 
-Draft profiles cover [commercial](references/profiles/commercial.md), [operational](references/profiles/operational.md), [technical](references/profiles/technical.md), [institutional](references/profiles/institutional.md), [portfolio](references/profiles/portfolio.md), and [documentation](references/profiles/documentation.md) interfaces. The [classification guide](references/workflow/classification.md) explains how to select profiles for mixed interfaces and lists planned profiles.
+| Status | Profiles |
+| --- | --- |
+| Available drafts | [Commercial](references/profiles/commercial.md), [operational](references/profiles/operational.md), [technical](references/profiles/technical.md), [institutional](references/profiles/institutional.md), [portfolio](references/profiles/portfolio.md), and [documentation](references/profiles/documentation.md) |
+| Planned | E-commerce, editorial, entertainment, and community |
 
-## Agent workflow (planned)
+The [classification guide](references/workflow/classification.md) explains how to select profiles, including for mixed interfaces.
 
-The final `SKILL.md` will coordinate the modules according to the scope of the request.
+## Agent workflow
+
+| Status | Workflow and evaluation |
+| --- | --- |
+| Available drafts | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), and [classification](references/workflow/classification.md) |
+| Planned | Skill entry point and orchestration (`SKILL.md`), design brief (`design-brief.md`), visual audit (`audit.md`), final checklist (`checklist.md`), and comparative evaluations (`tests/`) |
+
+The planned entry point will coordinate the modules according to the scope of the request.
 
 ```mermaid
 flowchart TD
@@ -91,24 +101,7 @@ The final audit will require the agent to render and inspect its work when suita
 
 ## Repository organization
 
-The tree shows the available drafts and planned modules.
-
-```text
-FrontAnchor/
-├── README.md
-├── SKILL.md                    # Planned: central instructions
-├── references/
-│   ├── rules/                  # Available: universal rule drafts
-│   ├── profiles/               # Available: six profile drafts
-│   └── workflow/
-│       ├── research.md          # Available: research protocol draft
-│       ├── classification.md   # Available
-│       ├── priority.md         # Available
-│       ├── design-brief.md     # Planned
-│       ├── audit.md            # Planned
-│       └── checklist.md        # Planned
-└── tests/                      # Planned: prompts and evaluation criteria
-```
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory, including planned paths and supporting files. The repository also contains [maintenance instructions](AGENTS.md), the [original rules notes](docs/universal-rules-notes.md), and [brand assets](assets/logos/).
 
 Separating the instructions allows agents to load relevant modules without reading every rule and profile for every task. It also makes individual rules easier to revise and evaluate.
 
