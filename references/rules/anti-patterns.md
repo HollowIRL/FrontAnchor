@@ -32,6 +32,8 @@ Review of visual direction, implementation, and rendered results. This file is a
 | Enormous empty areas or excessively padded boxes | Does the density suit the frequency of use and the content? | [Spacing](spacing.md) |
 | Generic illustration, fictitious mockup, or unrelated image | Is the asset authorized, truthful, and useful? | [Imagery](imagery.md) |
 | Fade, blur, and staggered animation everywhere | Does motion explain something or merely delay the task? | [Motion](motion.md) |
+| Scroll-triggered fade-ins on most text and images, repeated fade-outs when leaving the viewport | Does ordinary reading remain visually stable, or does scrolling repeatedly conceal and reveal content without a meaningful purpose? | [Motion](motion.md) |
+| Replacing excessive fades with arbitrary slides, scaling, or other effects | Does each effect communicate a distinct purpose, or has the same problem been redistributed across different animation types? | [Motion](motion.md) |
 | Vague promises, fabricated testimonials, and false metrics | Is the content factually grounded and purposeful? | [Copywriting](copywriting.md) |
 | Attractive desktop, clipped mobile layout, invisible focus | Does the interface remain usable outside the ideal scenario? | [Responsive design](responsive.md), [Accessibility](accessibility.md) |
 
@@ -49,3 +51,4 @@ Review of visual direction, implementation, and rendered results. This file is a
 - [ ] Is the composition free from repeated formulas without purpose?
 - [ ] Were identified warning signs evaluated individually and corrected where appropriate?
 - [ ] Did the review avoid imposing a new aesthetic template?
+- [ ] Where motion is present, was its cumulative effect across the page evaluated using the procedure in `motion.md`, with any limits of observation recorded?
