@@ -33,8 +33,4 @@ Functional icons and charts based on real data are not considered new images und
 
 ## Validation
 
-- [ ] Was each new asset authorized? Are its source and use appropriate?
-- [ ] Does each image serve a purpose and avoid conveying fictitious facts?
-- [ ] Are alternative text, cropping, and size appropriate?
-- [ ] Does the layout remain usable without unavailable images?
-- [ ] Was visual research kept distinct from permission to reuse assets?
+Verify purpose, source, authorization, and rendering of affected assets. Check fallback layout and apply [accessibility.md](accessibility.md) to text alternatives.

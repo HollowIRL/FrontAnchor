@@ -16,7 +16,6 @@
 
 Look for comparable service directories, appointments, public notices, and application forms. Observe grouping and paths to completion or recovery. Transfer interface patterns within the target institution's verified requirements.
 
-## Validation
+## When to check
 
-- [ ] Trace a representative service from discovery to its actual handoff or outcome, including a failure or recovery path where possible.
-- [ ] Check current authority and source support for material service details. Verify that essential information and attachments are discoverable.
+For changes to service information, verify its authority and exercise the affected handoff. Check that essential information and attachments can be found.

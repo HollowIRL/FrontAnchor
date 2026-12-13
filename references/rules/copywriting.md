@@ -62,12 +62,7 @@ Promotional interfaces may have an expressive voice when supported by an identit
 
 ## Validation
 
-- [ ] Is the text specific to the product and task, or could it appear in any competing product?
-- [ ] Is every factual claim supported? Are missing details identified?
-- [ ] Do buttons, errors, and empty states communicate the actual action or condition?
-- [ ] Are language, names, and register consistent? Does the text fit without inappropriate truncation?
-- [ ] Did the review remove clichés rather than merely replace them with synonyms?
-- [ ] Were slogans and catchphrases used only when requested or consistent with the project's communication identity?
+Compare affected text with actual behavior and source facts. Check task-specific wording, consistency, and fit, including relevant buttons and states.
 
 ## Reference
 

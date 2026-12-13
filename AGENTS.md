@@ -7,7 +7,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 ## Before editing
 
 1. Read [ARCHITECTURE.md](ARCHITECTURE.md) for the repository map and module responsibilities. Inspect the actual files and current changes before relying on the map or the README.
-2. Identify the requested behavior and the module that owns it. Read that module in full, including its exceptions and validation checklist.
+2. Identify the requested behavior and the module that owns it. Read that module in full, including its exceptions and validation guidance.
 3. Read [priority.md](references/workflow/priority.md) when a change affects instruction strength, conflicts, exceptions, user intent, or shared constraints. Read [research.md](references/workflow/research.md) when a change affects reference grounding or evidence.
 4. Inspect affected cross-references and preserve unrelated changes. Do not assume planned modules exist or that a draft is already integrated into a working skill.
 5. Determine whether the requested change is a personal customization or a proposed change to shared defaults. If that distinction materially changes the work and cannot be determined from the request, ask a focused question.
@@ -69,7 +69,7 @@ Use this structure for new rule modules, adapting sections to their purpose:
 
 Existing modules need not be reformatted merely to fit this template. Add examples when they clarify the distinction between a rule and a valid exception. Label hypothetical examples as such; do not present them as experimental results.
 
-For workflow modules, specify the trigger, inputs, procedure, expected outputs, applicable exceptions, and validation. In profiles, keep guidance that changes a decision for that interface type. Put shared instructions in the owning rule or workflow. Follow the [profile authoring steps](ARCHITECTURE.md#add-a-profile-to-a-personal-copy) when adding a profile.
+For workflow modules, specify the trigger, inputs, procedure, expected outputs, applicable exceptions, and validation. In profiles, keep guidance that changes a decision for that interface type. Keep shared interface checks in the [universal validation rule](references/rules/validation.md) or the relevant topic rule. Use profiles for checks specific to an affected domain. Follow the [profile authoring steps](ARCHITECTURE.md#add-a-profile-to-a-personal-copy) when adding a profile.
 
 When a rule changes, inspect its procedure, examples, exceptions, and checklist. Update all affected sections so the agent is not given conflicting instructions. Avoid rewriting unchanged sections or unrelated files for style alone.
 

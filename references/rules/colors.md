@@ -36,8 +36,4 @@ A bakery may use cream and terracotta if its identity and references support tha
 
 ## Validation
 
-- [ ] Were explicit colors and the existing identity respected?
-- [ ] Do delegated color choices have an observable rationale and coherent roles?
-- [ ] Are states understandable without relying on color alone?
-- [ ] Were contrast and focus verified or identified as unverified?
-- [ ] Were unnecessary additional colors avoided?
+Check identity, token roles, and the rationale for delegated colors. Apply contrast and non-color state checks from [accessibility.md](accessibility.md).

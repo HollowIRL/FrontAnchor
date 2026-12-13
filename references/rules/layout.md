@@ -33,8 +33,4 @@ Symmetry can facilitate comparison; asymmetry can communicate hierarchy; a hero 
 
 ## Validation
 
-- [ ] Is the primary task identifiable and accessible?
-- [ ] Does the structure follow the content rather than a generic template?
-- [ ] Do alignments, regions, and actions maintain clear relationships?
-- [ ] Does the interface work with more or less content than the initial example?
-- [ ] Are visual order and navigation consistent?
+Check that hierarchy and navigation support the primary task and hold with representative content variation.

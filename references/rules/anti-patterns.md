@@ -36,8 +36,4 @@ Treat these signs as prompts for review under [priority.md](../workflow/priority
 
 ## Validation
 
-- [ ] Are dominant decisions grounded in the project, the request, or observed references?
-- [ ] Is the composition free from repeated formulas without purpose?
-- [ ] Were identified warning signs evaluated individually and corrected where appropriate?
-- [ ] Did the review avoid imposing a new aesthetic template?
-- [ ] Where motion is present, was its cumulative effect across the page evaluated using the procedure in `motion.md`, with any limits of observation recorded?
+Review dominant choices against the project, request, or observed references. Resolve warning signs in context. For cumulative motion, use [motion.md](motion.md).

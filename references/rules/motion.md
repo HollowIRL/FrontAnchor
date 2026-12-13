@@ -22,5 +22,4 @@ Expressive experiences can use motion where it serves the narrative. Animation w
 
 ## Validation
 
-- [ ] Test rapid and repeated interactions, reduced motion, and disabled or failed effects. Verify that content, feedback, focus, and controls remain usable.
-- [ ] Check cumulative motion and performance across the rendered page where possible.
+Test rapid and repeated interactions, reduced motion, and disabled or failed effects. Check cumulative motion and performance on the rendered page where possible.

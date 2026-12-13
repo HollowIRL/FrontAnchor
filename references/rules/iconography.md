@@ -55,9 +55,4 @@ In technical toolbars, compact icons may be appropriate for users familiar with 
 
 ## Validation
 
-- [ ] Does each icon help users understand or use the interface?
-- [ ] Would removing any repeated or decorative icon preserve comprehension and usability? If so, was it omitted where appropriate?
-- [ ] Are redundant state indicators and decorative heading markers reviewed across the entire page?
-- [ ] Are symbols consistent and sufficiently recognizable?
-- [ ] Do controls without text have accessible names and usable targets?
-- [ ] Are states still understandable without relying on color or an isolated symbol?
+Use the removal test to check redundancy and recognition. For names, targets, and non-color cues, apply [accessibility.md](accessibility.md).

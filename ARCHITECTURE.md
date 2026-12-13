@@ -35,9 +35,10 @@ The files in `references/rules/` cover individual aspects of interface design. E
 | [motion.md](references/rules/motion.md) | Animation, transitions, and feedback. |
 | [accessibility.md](references/rules/accessibility.md) | Selected accessibility criteria for reading and operating interfaces. |
 | [responsive.md](references/rules/responsive.md) | Adaptation to screen sizes and input methods. |
+| [validation.md](references/rules/validation.md) | Select, combine, and reuse interface checks within the scope of the change. |
 | [anti-patterns.md](references/rules/anti-patterns.md) | Review of recurring generic design choices and their suitability in context. |
 
-Most modules include an objective, applicability, procedure, mandatory rules, examples or warning signs, exceptions, and a validation checklist. The anti-patterns module follows a related review-oriented structure. These sections help distinguish a requirement from a preference or a pattern that warrants inspection.
+Most modules include an objective, applicability, procedure, mandatory rules, examples or warning signs, exceptions, and focused validation guidance. The anti-patterns module follows a related review-oriented structure. These sections help distinguish a requirement from a preference or a pattern that warrants inspection.
 
 ## Workflow
 
@@ -101,7 +102,7 @@ The simplest way to personalize the project is to edit the module that owns the 
 
 For example, a developer who prefers a consistent icon next to navigation labels can clarify this preference in a local copy of `iconography.md`. The change can retain the requirements for recognizable controls, accessible names, and non-redundant state information. There is no need to rewrite the color or typography modules.
 
-When editing a rule, identify whether the change is a requirement, a contextual default, or an exception. Update its validation checklist and any affected cross-references. Keep shared requirements in their owning module rather than duplicating them throughout the repository.
+When editing a rule, identify whether the change is a requirement, a contextual default, or an exception. Update its validation guidance and any affected cross-references. Keep shared requirements in their owning module rather than duplicating them throughout the repository.
 
 Personal preferences are suitable for local copies or forks. Changes proposed for the shared project should explain the problem they address and why they work beyond one developer's preferred aesthetic. A new universal rule should not turn an individual taste into a restriction on all interfaces.
 

@@ -16,7 +16,6 @@
 
 Inspect publications with similar formats and reading tasks. Compare issue navigation, typography, sequencing of images, and the transition from discovery to continuous reading.
 
-## Validation
+## When to check
 
-- [ ] Find a representative piece through its section or series, read it on a narrow screen, and return to related material.
-- [ ] Check reading order, attribution, and dates against the source material. Verify any pagination or access boundary where implemented.
+For changes to article structure or access, verify attribution and dates against the source and exercise affected pagination or access boundaries.

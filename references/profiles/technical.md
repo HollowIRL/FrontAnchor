@@ -16,7 +16,6 @@
 
 Compare interfaces for parameter editing, signal analysis, plot inspection, or configuration validation. Identify which interaction principles transfer across domains and which depend on the reference's domain conventions.
 
-## Validation
+## When to check
 
-- [ ] Exercise representative and boundary inputs, including a failure or recovery path. Check active mode, displayed units, precision, and execution state.
-- [ ] Verify calculations, conversions, or instrument behavior against appropriate domain evidence before claiming domain correctness. Record this separately from interface checks.
+For changes to inputs or execution, check boundary values, active mode, displayed units, precision, and execution state. Verify domain correctness against appropriate evidence before claiming it.

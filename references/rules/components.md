@@ -36,8 +36,4 @@ Cards may be appropriate for products, projects, or independent content. In a da
 
 ## Validation
 
-- [ ] Does each component have an identifiable function and consistent behavior?
-- [ ] Does the content genuinely require an independent surface?
-- [ ] Do equivalent actions have equivalent appearance and semantics?
-- [ ] Are relevant states presented and tested?
-- [ ] Are misleading controls, visual duplication, and gratuitous grouping absent?
+Exercise affected actions and states. Check that equivalent actions share behavior and semantics and that containers serve a clear function.

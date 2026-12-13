@@ -16,7 +16,6 @@
 
 Compare similar media or play experiences at discovery, entry, interruption, and return. Inspect control behavior when it affects the design and use references that fit the intended experience.
 
-## Validation
+## When to check
 
-- [ ] Start, interrupt, and resume or exit a representative experience where supported. Check that the available controls and feedback remain usable during playback or play.
-- [ ] Verify overlay placement and the behavior of relevant input, track, and session controls across supported modes.
+For changes to playback or play, exercise affected interruption and resume paths. Check overlays and controls during the session in the relevant modes.

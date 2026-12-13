@@ -17,7 +17,6 @@
 
 Look for ways to present the specific medium and evaluate the work. Print, films, or games can inform composition and atmosphere. Inspect navigable examples when interaction is central. For exploratory requests, offer distinct treatments with their scope, asset needs, and trade-offs.
 
-## Validation
+## When to check
 
-- [ ] Find representative work and identify the author's contribution through ordinary navigation on a narrow screen with optional effects unavailable.
-- [ ] Exercise any previews and direct links. Verify that evidence supports the claims about the work and disclose untested behavior.
+When work or attribution changes, verify that representative work is discoverable through ordinary navigation and that the evidence supports the stated contribution.

@@ -16,7 +16,6 @@
 
 Compare stores with similar product choice and fulfillment complexity. Inspect how they handle variants, price changes, and recovery. Treat checkout as observable only to the point actually inspected.
 
-## Validation
+## When to check
 
-- [ ] Trace discovery, variant selection, cart edits, and checkout using representative product, stock, and delivery states.
-- [ ] Check the final amount and terms against the selected items. Exercise a pending or failed payment path and confirm that the UI communicates the actual order state.
+For changes to checkout, compare the displayed total and terms with the selected items. Exercise an affected pending or failed payment state against the real order state.

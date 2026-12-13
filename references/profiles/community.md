@@ -16,7 +16,6 @@
 
 Inspect communities with similar posting volume, visibility boundaries, and moderation needs. Compare reply structure, audience selection, and member feedback. Evaluate a separate review queue as an operational workflow when appropriate.
 
-## Validation
+## When to check
 
-- [ ] Trace joining or entering a conversation, posting, and returning to a reply using the supported audience and permissions.
-- [ ] Exercise relevant draft, review, reporting, and visibility states across roles. Check that status and notification previews match what each role may see.
+For changes to visibility or moderation, compare drafts, reports, and notification previews across affected roles.

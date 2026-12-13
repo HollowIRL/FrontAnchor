@@ -24,7 +24,6 @@
 
 Compare real documentation with similar tasks and scale. Observe navigation depth, anchors, example placement, and handling of long code or tables.
 
-## Validation
+## When to check
 
-- [ ] Locate a procedure or entry, follow its links and anchors, and return to it directly. Exercise relevant copy, search, or version controls.
-- [ ] Distinguish source verification and actual execution of examples from checking how the material is presented.
+For changes to navigation or reference tools, check direct entry via links and anchors and exercise affected copy, search, or version controls. Verify example execution separately where it matters.

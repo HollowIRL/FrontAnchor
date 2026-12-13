@@ -40,12 +40,7 @@ Apply the specific contrast exceptions for logos and incidental content and the 
 
 ## Validation
 
-- [ ] Was contrast verified for relevant pairs and states?
-- [ ] Were keyboard interaction, focus order, visible focus, and dialogs tested?
-- [ ] Are names, labels, semantics, errors, and states accessible?
-- [ ] Were zoom, reflow, targets, and reduced motion evaluated?
-- [ ] Does content avoid relying exclusively on color, images, or hover?
-- [ ] Were testing limitations recorded without claiming unverified conformance?
+Check affected contrast, semantics, keyboard interaction, focus, dialogs, targets, zoom, reflow, and reduced motion against the criteria above. Report limits to conformance claims.
 
 ## Technical references
 

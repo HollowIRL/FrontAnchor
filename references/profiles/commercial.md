@@ -17,7 +17,6 @@
 
 Look for comparable evaluation problems, such as showing a complex object, explaining a process, or composing a typographic introduction. Catalogs or packaging can inform visual language. Inspect a navigable example when the decision depends on interaction.
 
-## Validation
+## When to check
 
-- [ ] Trace a visitor from the introduction through the evidence and terms to the real next action. Check the path on small screens and with optional media or effects unavailable.
-- [ ] Verify that descriptions and demonstrations match actual capabilities. Report conversion or sales outcomes only when measured.
+When the offer or demonstration changes, trace it through the supporting evidence and terms to the actual next action. Report conversion or sales outcomes only when measured.

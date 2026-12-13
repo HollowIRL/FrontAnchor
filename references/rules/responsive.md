@@ -35,8 +35,4 @@ An explicitly desktop-only tool may prioritize its target environment and declar
 
 ## Validation
 
-- [ ] Does the primary task work at the specified sizes and on the specified devices?
-- [ ] Is the interface free from unintended overflow, clipping, or overlap?
-- [ ] Were long content, zoom, navigation, and focus checked?
-- [ ] Do essential actions remain available through touch, keyboard, and pointer interaction as applicable?
-- [ ] Were tested sizes and limitations recorded?
+Check relevant viewport sizes, zoom, input modes, and long content. Look for overflow or obstructed actions and record tested conditions and limits.

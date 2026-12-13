@@ -19,7 +19,6 @@
 
 [Suggest comparable tasks or interfaces and what to observe when the research workflow calls for references.]
 
-## Validation
+## When to check
 
-- [ ] [Trace a representative user task and specify what should be observable.]
-- [ ] [Check a profile-specific boundary, failure, or mixed-interface case when relevant.]
+[Name a profile-specific risk or state worth exercising when affected. Omit this section if the universal validation rule already covers it.]

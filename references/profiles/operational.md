@@ -18,6 +18,6 @@
 
 Look for real interfaces with comparable queues, record comparison, scheduling conflicts, or bulk selection. Observe the path from finding a record through acting and returning to work, including realistic failure states.
 
-## Validation
+## When to check
 
-- [ ] Complete the main workflow and a relevant recovery path. Verify search scope, bulk selection across pages, preserved list context, and actual action outcomes where applicable.
+When changes affect record selection or navigation, verify scope across pages, restored list context, and actual action outcomes.

@@ -35,7 +35,4 @@ An editorial composition may have a spacious and variable rhythm. An operational
 
 ## Validation
 
-- [ ] Are groupings perceptible without additional borders?
-- [ ] Do equivalent elements maintain consistent rhythm and alignment?
-- [ ] Is density appropriate for the task and devices?
-- [ ] Do interactive targets and text remain usable?
+Check grouping, alignment, and density in the affected area. Apply [accessibility.md](accessibility.md) for target sizes.

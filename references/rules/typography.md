@@ -35,7 +35,4 @@ In commercial or editorial pages, an expressive scale may communicate identity. 
 
 ## Validation
 
-- [ ] Do typographic levels correspond to different functions?
-- [ ] Does the font suit the language, identity, and context?
-- [ ] Do long text, numbers, and zoom preserve readability and task completion?
-- [ ] Does the hierarchy work without relying solely on exaggerated font sizes?
+Check that affected typographic levels match content roles and that long text, numbers, and zoom preserve readability.
