@@ -67,8 +67,8 @@ The [classification guide](references/workflow/classification.md) explains how t
 
 | Status | Workflow and evaluation |
 | --- | --- |
-| Available drafts | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), and [classification](references/workflow/classification.md) |
-| Planned | Skill entry point and orchestration (`SKILL.md`), design brief (`design-brief.md`), visual audit (`audit.md`), final checklist (`checklist.md`), and comparative evaluations (`tests/`) |
+| Available drafts | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), and [design brief](references/workflow/design-brief.md) |
+| Planned | Skill entry point and orchestration (`SKILL.md`), visual audit (`audit.md`), final checklist (`checklist.md`), and comparative evaluations (`tests/`) |
 
 The planned entry point will coordinate these procedures according to the scope of the request.
 
@@ -78,8 +78,9 @@ flowchart TD
     B --> C{Research trigger applies?}
     C -->|Yes| D[Follow required research procedure]
     C -->|No| E[Use available direction and rules]
-    D --> F[Carry out scoped work]
-    E --> F
+    D --> H[Record direction at the required scope]
+    E --> H
+    H --> F[Carry out scoped work]
     F --> G[Validate and report limitations]
 ```
 
@@ -91,7 +92,7 @@ Follow the applicable steps for every task that uses FrontAnchor. A local CSS or
 
 ### Design brief and visual audit
 
-For larger tasks, the proposed design brief will record the selected profile, references, design decisions, and unresolved questions. With the user's authorization, it can be retained in the project so future agents can extend an interface without starting its visual identity over again.
+The [design brief](references/workflow/design-brief.md) connects significant choices to their evidence and expected outcomes. It stays in working context by default. An authorized project copy can guide future sessions. A short note suffices for a local correction within established conventions.
 
 The final audit will require the agent to render and inspect its work when suitable tools are available, check applicable rules, and correct issues. Static code review remains useful, but cannot establish that a rendered interface has been visually inspected. The agent must report which checks it could not perform.
 

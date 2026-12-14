@@ -40,20 +40,8 @@ Carry out each applicable step as part of the task. Follow [priority.md](priorit
 
 1. Classify the affected area as described above and load the applicable profiles and [universal rules](../rules/). Treat profile priorities as contextual defaults unless a requirement is stated. If a profile is unavailable, use the table's design emphasis and the available rules. Report the gap when it affects the result.
 2. Identify which decisions the request, supplied references, and existing project settle. Evaluate the [research trigger](research.md) for consequential decisions that remain delegated. When it applies, carry out the research before deciding or implementing the affected design. Use the profile to focus the search and follow the research fallback if access or evidence is insufficient.
-3. Use the classification, rules, and available evidence to carry out the scoped task. Run the applicable [interface checks](../rules/validation.md) before delivery. Report material gaps, limits, and provisional decisions. Revisit classification if the task, scope, or interpretation materially changes.
-
-Record significant classifications in the working context. For a local edit, a short description of context and affected rules suffices. Persist records only when authorized and useful.
-
-```text
-Area and scope:
-Audience and primary task:
-Primary profile and relevant secondary guidance:
-Status and supporting evidence:
-Available profiles and relevant rules:
-Contextual priorities and preserved decisions:
-Open questions and visual gaps:
-Research trigger decision and evidence status:
-```
+3. Consolidate significant decisions in the [design brief](design-brief.md) as its scope requires. For local corrections, keep the short note described there. Revisit classification if the task, scope, or interpretation materially changes.
+4. Carry out the scoped task and run the applicable [interface checks](../rules/validation.md) before delivery. Report material gaps, limits, and provisional decisions.
 
 ## Validation
 

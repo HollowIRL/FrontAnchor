@@ -49,7 +49,7 @@ Workflow modules determine when and how design decisions are made. The entry poi
 | [research.md](references/workflow/research.md) | Require reference research when the trigger applies and define the evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
 | [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
-| `references/workflow/design-brief.md` | Consolidate significant design decisions and references for continuity across development sessions. | Planned |
+| [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | `references/workflow/audit.md` | Guide inspection of implemented interfaces, including rendering when tools permit. | Planned |
 | `references/workflow/checklist.md` | Coordinate final validation across the relevant modules. | Planned |
 | `SKILL.md` | Route tasks and orchestrate the relevant instructions. | Planned |
@@ -81,7 +81,7 @@ The following sequence shows how the available instructions and planned orchestr
 1. Inspect the request and any existing interface. Identify the scope, requirements, and visual direction.
 2. Classify the affected interface and identify the applicable rules and profiles.
 3. Apply the priority module and evaluate the research trigger. Complete required research for the affected decisions or follow its evidence fallback.
-4. Establish or preserve the design direction. Record significant choices in a design brief when appropriate.
+4. Prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Keep local notes short.
 5. Implement the interface using the applicable instructions.
 6. Inspect the result, perform relevant checks, correct problems, and report what could not be verified.
 
