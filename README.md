@@ -68,7 +68,7 @@ The [classification guide](references/workflow/classification.md) explains how t
 | Status | Workflow and evaluation |
 | --- | --- |
 | Available entry point | [SKILL.md](SKILL.md) (draft) |
-| Available workflows | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) (drafts) |
+| Available workflows | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [brainstorm](references/workflow/brainstorm.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) (drafts) |
 | Planned | Comparative evaluations (`tests/`) |
 
 Start with [SKILL.md](SKILL.md) and keep the `references/` directory beside it. The agent follows the applicable procedures even when the request specifies only what the interface must do. It selects profiles by user task and reads the rules that affect the work.
@@ -89,6 +89,18 @@ flowchart TD
 ```
 
 Follow the applicable steps for every task that uses FrontAnchor. A local CSS or component correction uses the existing direction and affected rules. The [research protocol](references/workflow/research.md) determines when unresolved decisions require more.
+
+### Explore design alternatives
+
+With FrontAnchor active, type `/anchor-brainstorm` in your message to compare five directions, from Radical to Subtle. Add a target, theme, or intensity in plain language to narrow the comparison. The command routes a chat request through the [brainstorm workflow](references/workflow/brainstorm.md).
+
+```text
+/anchor-brainstorm
+/anchor-brainstorm explore bolder ideas for the restaurant demo
+/anchor-brainstorm keep the checkout direction subtle and preserve the brand colors
+```
+
+Each proposal explains what would change, why it fits, and what the change would cost in effort or trade-offs. Select a direction and ask FrontAnchor to apply it when ready.
 
 ### Decision priorities
 

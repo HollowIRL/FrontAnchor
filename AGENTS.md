@@ -18,7 +18,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | --- | --- | --- |
 | Universal rules and checks | [Rule inventory](ARCHITECTURE.md#universal-rules) under `references/rules/` | — |
 | Contextual guidance | Ten [profiles](ARCHITECTURE.md#design-profiles) and the [profile template](templates/profile.md) | — |
-| Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
+| Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [brainstorm](references/workflow/brainstorm.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
 | Entry point and evaluation | [SKILL.md](SKILL.md) for task routing | `tests/` for comparative evaluations |
 | Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | — |
 

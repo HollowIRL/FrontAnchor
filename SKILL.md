@@ -1,11 +1,13 @@
 ---
 name: frontanchor
-description: Design, implement, redesign, or audit web interfaces using project conventions, task-specific guidance, and real references. Use for websites, application screens, user flows, components, and targeted UI fixes, even when a request describes only functionality. Apply to the interface portion of mixed requests.
+description: Design, implement, redesign, or audit web interfaces using project conventions, task-specific guidance, and real references. Use for websites, application screens, user flows, components, targeted UI fixes, and the /anchor-brainstorm design exploration command. Apply to the interface portion of mixed requests, including requests that describe only functionality.
 ---
 
 # FrontAnchor
 
 You must follow every applicable step, even for a one-line request. Read each required module before making the decisions it governs. Resolve links relative to their containing file. Reuse current guidance across steps.
+
+When the user invokes `/anchor-brainstorm`, follow the [brainstorm workflow](references/workflow/brainstorm.md) to present grounded design alternatives before any implementation. Apply the scope, guidance, and research steps below.
 
 ## 1. Establish scope
 

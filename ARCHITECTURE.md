@@ -49,6 +49,7 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 | [research.md](references/workflow/research.md) | Require reference research when the trigger applies and define the evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
 | [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
+| [brainstorm.md](references/workflow/brainstorm.md) | Compare grounded design alternatives by intensity when the user invokes `/anchor-brainstorm`. | Available draft |
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
 | [SKILL.md](SKILL.md) | Route each request from scope and priorities through profile and rule selection, research, the design brief, and verification as applicable. | Available draft |
@@ -85,6 +86,8 @@ Start with [SKILL.md](SKILL.md) and keep the relative paths under `references/` 
 6. Run the [interface audit](references/workflow/audit.md) using the [shared criteria](references/rules/validation.md). Correct and recheck issues within scope or provide recommendations for review-only requests. Report material findings and verification limits.
 
 Scale the work to the requested scope. A small correction uses the established direction and the applicable steps for that area.
+
+The [brainstorm workflow](references/workflow/brainstorm.md) uses the same scope, classification, and research steps. It returns alternatives for the user to compare. A selected, authorized direction continues through the design brief or local note, implementation, and audit.
 
 ## Customizing FrontAnchor
 
