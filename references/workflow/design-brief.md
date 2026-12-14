@@ -14,7 +14,7 @@ Start with the [classification](classification.md) for the area. Complete any re
 | Evidence | Research trigger outcome and the basis for each delegated choice. For consulted references, link the source or research record and identify the observation, evidence level, and influence. |
 | Open decisions | Mark provisional choices and what would resolve them. Identify blocked decisions and the work that depends on them. |
 
-Use [priority.md](priority.md) to resolve conflicts. Continue independent work while a decision is blocked. Apply the direction within scope and compare the result with the intended outcomes during [interface validation](../rules/validation.md). Keep expected outcomes distinct from observed results.
+Use [priority.md](priority.md) to resolve conflicts. Continue independent work while a decision is blocked. Apply the direction within scope and compare the result with the intended outcomes during the [interface audit](audit.md). Keep expected outcomes distinct from observed results.
 
 ## Reuse and updates
 

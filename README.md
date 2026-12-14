@@ -67,8 +67,8 @@ The [classification guide](references/workflow/classification.md) explains how t
 
 | Status | Workflow and evaluation |
 | --- | --- |
-| Available drafts | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), and [design brief](references/workflow/design-brief.md) |
-| Planned | Skill entry point and orchestration (`SKILL.md`), visual audit (`audit.md`), final checklist (`checklist.md`), and comparative evaluations (`tests/`) |
+| Available drafts | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) |
+| Planned | Skill entry point and orchestration (`SKILL.md`) and comparative evaluations (`tests/`) |
 
 The planned entry point will coordinate these procedures according to the scope of the request.
 
@@ -80,8 +80,10 @@ flowchart TD
     C -->|No| E[Use available direction and rules]
     D --> H[Record direction at the required scope]
     E --> H
-    H --> F[Carry out scoped work]
-    F --> G[Validate and report limitations]
+    H -->|Changes requested| F[Implement authorized changes]
+    H -->|Review only| G[Audit the interface]
+    F --> G
+    G --> I[Report findings and limitations]
 ```
 
 Follow the applicable steps for every task that uses FrontAnchor. A local CSS or component correction uses the existing direction and affected rules. The [research protocol](references/workflow/research.md) determines when unresolved decisions require more.
@@ -90,11 +92,11 @@ Follow the applicable steps for every task that uses FrontAnchor. A local CSS or
 
 [Decision priorities](references/workflow/priority.md) explains how user intent, existing identity, profiles, and references guide decisions within accessibility, factual accuracy, asset authorization, and functional constraints.
 
-### Design brief and visual audit
+### Design brief and interface audit
 
 The [design brief](references/workflow/design-brief.md) connects significant choices to their evidence and expected outcomes. It stays in working context by default. An authorized project copy can guide future sessions. A short note suffices for a local correction within established conventions.
 
-The final audit will require the agent to render and inspect its work when suitable tools are available, check applicable rules, and correct issues. Static code review remains useful, but cannot establish that a rendered interface has been visually inspected. The agent must report which checks it could not perform.
+The [interface audit](references/workflow/audit.md) combines applicable checks across profiles in one pass. The agent must render and inspect the interface and exercise affected interactions when authorized tools permit. It corrects and rechecks issues within scope or recommends changes for review-only requests. The final checklist closes the audit with a summary of findings and any checks the agent could not perform.
 
 ## Repository organization
 

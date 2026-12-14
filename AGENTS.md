@@ -18,11 +18,11 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | --- | --- | --- |
 | Universal rules and checks | [Rule inventory](ARCHITECTURE.md#universal-rules) under `references/rules/` | — |
 | Contextual guidance | Ten [profiles](ARCHITECTURE.md#design-profiles) and the [profile template](templates/profile.md) | — |
-| Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), plus the [design brief](references/workflow/design-brief.md) | Visual audit and final checklist |
+| Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
 | Entry point and evaluation | — | `SKILL.md` for orchestration and `tests/` for comparative evaluations |
 | Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | — |
 
-When implementing `SKILL.md`, require [anti-patterns.md](references/rules/anti-patterns.md) for every new interface or redesign through [required routing](references/workflow/classification.md#required-routing). Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
+When implementing `SKILL.md`, follow [required routing](references/workflow/classification.md#required-routing). Require [anti-patterns.md](references/rules/anti-patterns.md) for every new interface or redesign and [audit.md](references/workflow/audit.md) for interface changes and reviews. Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
 
 ## Keep the inventory current
 

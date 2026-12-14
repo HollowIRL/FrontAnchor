@@ -43,7 +43,7 @@ For every new interface or redesign, you must load [anti-patterns.md](../rules/a
 1. Classify the affected area as described above and load the applicable profiles and [universal rules](../rules/). Treat profile priorities as contextual defaults unless a requirement is stated. If a profile is unavailable, use the table's design emphasis and the available rules. Report the gap when it affects the result.
 2. Identify which decisions the request, supplied references, and existing project settle. Evaluate the [research trigger](research.md) for consequential decisions that remain delegated. When it applies, carry out the research before deciding or implementing the affected design. Use the profile to focus the search and follow the research fallback if access or evidence is insufficient.
 3. Consolidate significant decisions in the [design brief](design-brief.md) as its scope requires. For local corrections, keep the short note described there. Revisit classification if the task, scope, or interpretation materially changes.
-4. Carry out the scoped task and run the applicable [interface checks](../rules/validation.md) before delivery. Report material gaps, limits, and provisional decisions.
+4. Implement authorized changes. For interface changes and review requests, you must complete the [audit](audit.md) before delivery. Report material gaps, limits, and provisional decisions.
 
 ## Validation
 

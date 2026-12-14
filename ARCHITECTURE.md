@@ -50,9 +50,8 @@ Workflow modules determine when and how design decisions are made. The entry poi
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
 | [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
-| `references/workflow/audit.md` | Guide inspection of implemented interfaces, including rendering when tools permit. | Planned |
-| `references/workflow/checklist.md` | Coordinate final validation across the relevant modules. | Planned |
-| `SKILL.md` | Route tasks through classification, including mandatory anti-pattern review for new interfaces and redesigns. | Planned |
+| [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
+| `SKILL.md` | Enforce classification and audit routing. Require anti-pattern review for every new interface or redesign. | Planned |
 | `tests/` | Store comparative evaluation prompts, procedures, and reproducible results. | Planned |
 
 The research module distinguishes internal knowledge from evidence obtained through documentation, screenshots, or direct interface inspection. The priority module explains how to use that evidence without overriding explicit user decisions, established identity, or essential constraints.
@@ -82,8 +81,8 @@ The following sequence shows how the available instructions and planned orchestr
 2. Classify the affected interface and identify the applicable rules and profiles.
 3. Apply the priority module and evaluate the research trigger. Complete required research for the affected decisions or follow its evidence fallback.
 4. Prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Keep local notes short.
-5. Implement the interface using the applicable instructions.
-6. Inspect the result, perform relevant checks, correct problems, and report what could not be verified.
+5. Implement authorized changes. For review-only requests, proceed directly to the audit.
+6. Run the [interface audit](references/workflow/audit.md) using the [shared criteria](references/rules/validation.md). Correct and recheck issues within scope or provide recommendations for review-only requests. Report material findings and verification limits.
 
 Scale the work to the requested scope. A small correction uses the established direction and the applicable steps for that area.
 
