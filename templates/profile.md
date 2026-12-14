@@ -1,10 +1,10 @@
 # [Profile name] interfaces
 
-> Copy this template to a new file under `references/profiles/`. Replace the prompts and remove this note. Keep shared instructions in the rules and workflows that own them.
+> Copy this template to a new file under `references/profiles/`. Replace the prompts and remove this note. Register the new profile in the classification catalog. Keep shared instructions in the rules and workflows that own them.
 
 ## Scope
 
-[Name the primary user task and outcome. Include a boundary with a neighboring profile only when it helps route mixed interfaces.]
+[Use the catalog to define the primary task. Keep this section only for additional guidance on mixed or ambiguous areas.]
 
 ## Contextual priorities
 
@@ -13,12 +13,12 @@
 
 ## Profile-specific requirements
 
-- [State a requirement specific to this domain and when it applies. Remove this section if there are no profile-specific requirements.]
+- [Use “must” or “do not” for a binding domain requirement. Specify its trigger and any exceptions. Omit this section if none apply.]
 
 ## Research focus
 
-[Suggest comparable tasks or interfaces and what to observe when the research workflow calls for references.]
+[Identify comparable tasks and what to inspect when research is required. Keep evidence and reuse restrictions in the research workflow.]
 
 ## When to check
 
-[Name a profile-specific risk or state worth exercising when affected. Omit this section if the universal validation rule already covers it.]
+[Specify which change triggers a domain check and what outcome to verify in the shared validation pass. Omit checks already covered by universal rules.]

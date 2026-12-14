@@ -38,6 +38,8 @@ Use one primary profile per area when the dominant task is supported by evidence
 
 Carry out each applicable step as part of the task. Follow [priority.md](priority.md) throughout and keep the work within the requested scope.
 
+For every new interface or redesign, you must load [anti-patterns.md](../rules/anti-patterns.md) before choosing the direction and apply it during the shared validation pass. For local corrections, consult it only for relevant warning signs.
+
 1. Classify the affected area as described above and load the applicable profiles and [universal rules](../rules/). Treat profile priorities as contextual defaults unless a requirement is stated. If a profile is unavailable, use the table's design emphasis and the available rules. Report the gap when it affects the result.
 2. Identify which decisions the request, supplied references, and existing project settle. Evaluate the [research trigger](research.md) for consequential decisions that remain delegated. When it applies, carry out the research before deciding or implementing the affected design. Use the profile to focus the search and follow the research fallback if access or evidence is insufficient.
 3. Consolidate significant decisions in the [design brief](design-brief.md) as its scope requires. For local corrections, keep the short note described there. Revisit classification if the task, scope, or interpretation materially changes.

@@ -22,7 +22,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | Entry point and evaluation | — | `SKILL.md` for orchestration and `tests/` for comparative evaluations |
 | Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | — |
 
-Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
+When implementing `SKILL.md`, require [anti-patterns.md](references/rules/anti-patterns.md) for every new interface or redesign through [required routing](references/workflow/classification.md#required-routing). Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
 
 ## Keep the inventory current
 
@@ -33,7 +33,8 @@ Link available files and list planned paths as plain text or inline code. Base a
 ## Preserve the design philosophy
 
 - Do not introduce a fixed FrontAnchor aesthetic. Profiles and rules must remain sensitive to the project, user preferences, and functional context.
-- Preserve the distinction between essential constraints, mandatory procedures, contextual defaults, warnings, and justified exceptions in `priority.md`. Do not weaken an instruction accidentally by changing its wording.
+- Preserve the distinction between essential constraints, mandatory procedures, contextual defaults, warnings, and justified exceptions in `priority.md`.
+- Do not weaken an instruction accidentally by changing its wording. When shortening a rule, preserve its trigger, force, exceptions, and any example needed to recognize a violation.
 - Keep applicable workflow steps mandatory. Preserve the [research trigger and fallback](references/workflow/research.md) in the instructions and documentation. Describe external evidence only at the level actually observed.
 - Keep user intent and existing project identity within the authorized scope. Do not turn an inferred preference into an explicit requirement or broaden a local edit into a redesign.
 - Preserve factual accuracy, required functionality, applicable accessibility requirements, privacy, security, and asset authorization. Changes to shared defaults must not silently bypass these constraints.
@@ -54,24 +55,30 @@ Use this structure for new rule modules, adapting sections to their purpose:
 
 ## Applicability
 
+[Identify the change or condition that triggers this rule.]
+
 ## Procedure
+
+[State what the agent must do when the trigger applies.]
 
 ## Mandatory rules
 
-## Patterns to avoid
+[Use “must” or “do not” for binding instructions. State any exception and its conditions.]
 
-## Adaptation and exceptions
+## Contextual guidance
+
+[Describe defaults and warning signs. Include a concrete example where useful.]
 
 ## Validation
 
-- [ ] A concrete check of the intended behavior.
+[Describe the observable result to verify during the shared validation pass.]
 ```
 
 Existing modules need not be reformatted merely to fit this template. Add examples when they clarify the distinction between a rule and a valid exception. Label hypothetical examples as such; do not present them as experimental results.
 
 For workflow modules, specify the trigger, inputs, procedure, expected outputs, applicable exceptions, and validation. In profiles, keep guidance that changes a decision for that interface type. Keep shared interface checks in the [universal validation rule](references/rules/validation.md) or the relevant topic rule. Use profiles for checks specific to an affected domain. Follow the [profile authoring steps](ARCHITECTURE.md#add-a-profile-to-a-personal-copy) when adding a profile.
 
-When a rule changes, inspect its procedure, examples, exceptions, and checklist. Update all affected sections so the agent is not given conflicting instructions. Avoid rewriting unchanged sections or unrelated files for style alone.
+When a rule changes, inspect its procedure, examples, exceptions, and validation guidance. Update all affected sections so the agent is not given conflicting instructions. Avoid rewriting unchanged sections or unrelated files for style alone.
 
 ## Personal customizations and shared changes
 
@@ -82,7 +89,7 @@ For a proposed shared change, describe a reproducible problem, the intended beha
 ## Validation before finishing
 
 - [ ] The requested files were changed and unrelated edits were preserved.
-- [ ] Mandatory instructions, defaults, exceptions, and checklists are consistent after the change.
+- [ ] Edited instructions retain their intended force, scope, and exceptions across modules and templates.
 - [ ] Local links and file paths resolve; planned files are identified as planned rather than linked as existing resources.
 - [ ] The change does not silently bypass essential constraints or reference grounding.
 - [ ] Inventory tables and status claims in all three documents, together with affected routing references, match the repository after this patch.

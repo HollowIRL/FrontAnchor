@@ -36,7 +36,7 @@ The files in `references/rules/` cover individual aspects of interface design. E
 | [accessibility.md](references/rules/accessibility.md) | Selected accessibility criteria for reading and operating interfaces. |
 | [responsive.md](references/rules/responsive.md) | Adaptation to screen sizes and input methods. |
 | [validation.md](references/rules/validation.md) | Select, combine, and reuse interface checks within the scope of the change. |
-| [anti-patterns.md](references/rules/anti-patterns.md) | Review of recurring generic design choices and their suitability in context. |
+| [anti-patterns.md](references/rules/anti-patterns.md) | Required reading for every new interface or redesign. Evaluate warning signs within the shared validation pass. |
 
 Most modules include an objective, applicability, procedure, mandatory rules, examples or warning signs, exceptions, and focused validation guidance. The anti-patterns module follows a related review-oriented structure. These sections help distinguish a requirement from a preference or a pattern that warrants inspection.
 
@@ -52,7 +52,7 @@ Workflow modules determine when and how design decisions are made. The entry poi
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | `references/workflow/audit.md` | Guide inspection of implemented interfaces, including rendering when tools permit. | Planned |
 | `references/workflow/checklist.md` | Coordinate final validation across the relevant modules. | Planned |
-| `SKILL.md` | Route tasks and orchestrate the relevant instructions. | Planned |
+| `SKILL.md` | Route tasks through classification, including mandatory anti-pattern review for new interfaces and redesigns. | Planned |
 | `tests/` | Store comparative evaluation prompts, procedures, and reproducible results. | Planned |
 
 The research module distinguishes internal knowledge from evidence obtained through documentation, screenshots, or direct interface inspection. The priority module explains how to use that evidence without overriding explicit user decisions, established identity, or essential constraints.
@@ -109,7 +109,7 @@ Personal preferences are suitable for local copies or forks. Changes proposed fo
 ### Add a profile to a personal copy
 
 1. Identify the primary user task and the design decisions that need guidance beyond the existing profiles.
-2. Copy [the template](templates/profile.md) into `references/profiles/` under a unique, lowercase filename. Fill in the prompts with task-specific guidance and checks.
+2. Copy [the template](templates/profile.md) into `references/profiles/` under a unique, lowercase filename. Separate contextual defaults from binding requirements. Include only checks triggered by a domain-specific change.
 3. Add a row in the [classification catalog](references/workflow/classification.md) linking to the new file and stating when to select it. Routing currently uses this catalog. Update the inventories in [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [AGENTS.md](AGENTS.md) in the same patch.
 4. Walk through a task that fits the profile and one that fits a neighboring profile. For a mixed interface, identify the area to which the new guidance applies.
 

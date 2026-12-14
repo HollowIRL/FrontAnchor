@@ -1,9 +1,11 @@
 # Motion and transitions
 
-Use motion for feedback, spatial continuity, progression, narrative, or authorized visual expression. Reuse existing patterns and tokens. Observe reference behavior during applicable [research](../workflow/research.md) when a navigable reference is available. Set duration and intensity to suit the change and frequency of use.
+Reuse existing motion patterns and tokens. Observe reference behavior during applicable [research](../workflow/research.md) when a navigable reference is available. Set duration and intensity to suit the change and frequency of use.
 
 ## Mandatory rules
 
+- Every animation must have a contextual reason. Examples include feedback, spatial continuity, progression, narrative, and authorized visual expression.
+- Do not introduce hover effects that shift adjacent content. Reserve space for any change in border width or control size.
 - Keep feedback perceptible and actions usable during transitions. Preserve semantics and focus as components change. Use an indeterminate state when actual progress is unknown.
 - Respect `prefers-reduced-motion`. Remove or reduce nonessential motion while preserving information, feedback, and functionality. Provide an appropriate alternative for motion essential to understanding where possible.
 - Avoid intense parallax, flashes, continuous motion, and unexpected position changes. Check [accessibility.md](accessibility.md) for safety and playback controls on automatic motion.

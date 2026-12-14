@@ -62,7 +62,7 @@ Promotional interfaces may have an expressive voice when supported by an identit
 
 ## Validation
 
-Compare affected text with actual behavior and source facts. Check task-specific wording, consistency, and fit, including relevant buttons and states.
+Compare affected text with actual behavior and source facts. Check task-specific wording, consistency, and fit, including relevant buttons and states. Did the edit remove clichés or merely replace them with synonyms? Replace remaining generic claims with supported details or remove them.
 
 ## Reference
 

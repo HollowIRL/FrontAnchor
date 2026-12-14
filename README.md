@@ -50,9 +50,9 @@ Each rule is maintained in a separate Markdown file. A module describes when it 
 | [Accessibility](references/rules/accessibility.md) | Address contrast, semantics, keyboard interaction, focus, and other selected accessibility criteria. |
 | [Responsive design](references/rules/responsive.md) | Preserve content and functionality across screen sizes and interaction methods. |
 | [Validation](references/rules/validation.md) | Verify the affected interface using shared checks and relevant profile cases. |
-| [Anti-patterns](references/rules/anti-patterns.md) | Review recurring visual clichés and decisions that lack a purpose in the current project. |
+| [Anti-patterns](references/rules/anti-patterns.md) | Required for every new interface or redesign. Review recurring visual choices in context. |
 
-The anti-patterns module is a review aid. It does not ban a particular aesthetic or attempt to detect whether a human or an AI created a design.
+For new interfaces and redesigns, the agent loads the anti-patterns catalog before choosing a direction and uses its examples during validation. Each warning sign calls for a contextual judgment.
 
 ## Design profiles
 

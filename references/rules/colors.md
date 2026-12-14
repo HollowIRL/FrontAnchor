@@ -20,7 +20,7 @@ Creating and reviewing themes, tokens, backgrounds, text, actions, states, chart
 - Preserve color codes, branding, and palette restrictions supplied by the user. Do not introduce an accent color based on personal preference.
 - If essential colors are missing and the palette is not exclusive, supplement it with compatible neutrals and disclose the decision. If the user requires only specific colors, try recombining them; do not silently expand the palette.
 - If legibility is compromised, try adjusting how colors are applied within the restrictions. If no solution exists, identify the problematic combination and propose an adjustment without claiming compliance that has not been achieved.
-- Ground delegated palettes in the project and relevant evidence. Industry stereotypes and habitual blue or purple accents are weak grounds for a choice.
+- Ground delegated palettes in the project and relevant evidence. Do not choose blue or purple because they are considered “professional.” Do not derive a palette from industry stereotypes alone.
 - Use the same semantic color for the same meaning, unless the context explicitly differs. Do not communicate status, errors, or selection through color alone.
 - Use semantic tokens when the architecture permits; retain the existing source of truth. Avoid arbitrary values scattered across components.
 - Apply the contrast criteria in `accessibility.md`. Verify contrast against the effective background, including gradients and transparency.
