@@ -1,6 +1,6 @@
 # Instructions for agents maintaining FrontAnchor
 
-These instructions apply to agents editing the FrontAnchor repository. They describe how to maintain its modules and documentation. They are not the instructions for using FrontAnchor to design an external application; that role belongs to the future `SKILL.md`.
+These instructions govern maintenance of the FrontAnchor repository. For interface design work in a target project, start with [SKILL.md](SKILL.md).
 
 Follow the host's instructions, the contributor's authorized request, and any applicable repository instructions. This file does not grant permissions to edit unrelated repositories, publish changes, or use external resources.
 
@@ -19,14 +19,14 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | Universal rules and checks | [Rule inventory](ARCHITECTURE.md#universal-rules) under `references/rules/` | — |
 | Contextual guidance | Ten [profiles](ARCHITECTURE.md#design-profiles) and the [profile template](templates/profile.md) | — |
 | Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
-| Entry point and evaluation | — | `SKILL.md` for orchestration and `tests/` for comparative evaluations |
+| Entry point and evaluation | [SKILL.md](SKILL.md) for task routing | `tests/` for comparative evaluations |
 | Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | — |
 
-When implementing `SKILL.md`, follow [required routing](references/workflow/classification.md#required-routing). Require [anti-patterns.md](references/rules/anti-patterns.md) for every new interface or redesign and [audit.md](references/workflow/audit.md) for interface changes and reviews. Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
+Keep [SKILL.md](SKILL.md) consistent with [required routing](references/workflow/classification.md#required-routing). Require [anti-patterns.md](references/rules/anti-patterns.md) for every new interface or redesign and [audit.md](references/workflow/audit.md) for interface changes and reviews. Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
 
 ## Keep the inventory current
 
-For every patch, compare the tables and status claims in [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [AGENTS.md](AGENTS.md) with the resulting repository. In the same patch, sync affected entries, paths, links, counts, and status claims when an item is added, moved, renamed, removed, or changes status. Update affected routing references, including the profile catalog in [classification.md](references/workflow/classification.md).
+For every patch, compare the tables and status claims in [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [AGENTS.md](AGENTS.md) with the resulting repository. In the same patch, sync affected entries, paths, links, counts, and status claims when an item is added, moved, renamed, removed, or changes status. Update affected routing references in [SKILL.md](SKILL.md) and the profile catalog in [classification.md](references/workflow/classification.md).
 
 Link available files and list planned paths as plain text or inline code. Base availability on the files present in that revision. Verify integration, installability, evaluation results, or release status before making those claims. A patch that leaves inventory and status accurate only needs the check.
 

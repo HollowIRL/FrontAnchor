@@ -42,7 +42,7 @@ Most modules include an objective, applicability, procedure, mandatory rules, ex
 
 ## Workflow
 
-Workflow modules determine when and how design decisions are made. The entry point will coordinate them, and the evaluations will test the resulting behavior.
+The [entry point](SKILL.md) directs the agent to the workflows, applicable rules, and selected profiles. Each module owns its detailed instructions and exceptions.
 
 | File | Responsibility | Status |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ Workflow modules determine when and how design decisions are made. The entry poi
 | [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
-| `SKILL.md` | Enforce classification and audit routing. Require anti-pattern review for every new interface or redesign. | Planned |
+| [SKILL.md](SKILL.md) | Route each request from scope and priorities through profile and rule selection, research, the design brief, and verification as applicable. | Available draft |
 | `tests/` | Store comparative evaluation prompts, procedures, and reproducible results. | Planned |
 
 The research module distinguishes internal knowledge from evidence obtained through documentation, screenshots, or direct interface inspection. The priority module explains how to use that evidence without overriding explicit user decisions, established identity, or essential constraints.
@@ -75,13 +75,13 @@ Profiles describe decisions specific to the primary task, such as retaining filt
 
 ## How the modules fit together
 
-The following sequence shows how the available instructions and planned orchestration fit together. Use the [required routing steps](references/workflow/classification.md#required-routing) when following the current modules.
+Start with [SKILL.md](SKILL.md) and keep the relative paths under `references/` intact. The [classification catalog](references/workflow/classification.md#select-by-the-primary-task) governs profile selection, including local additions. The entry point illustrates how tasks within one product can use different profiles.
 
-1. Inspect the request and any existing interface. Identify the scope, requirements, and visual direction.
-2. Classify the affected interface and identify the applicable rules and profiles.
-3. Apply the priority module and evaluate the research trigger. Complete required research for the affected decisions or follow its evidence fallback.
+1. Read [priority](references/workflow/priority.md) and [classification](references/workflow/classification.md). Apply the priorities and [required routing](references/workflow/classification.md#required-routing) throughout.
+2. Inspect the request and project. Classify each affected area and load the applicable profiles and rules. For every new interface or redesign, load [anti-patterns](references/rules/anti-patterns.md) before choosing the direction.
+3. Evaluate the research trigger. Complete required research for the affected decisions or follow its evidence fallback.
 4. Prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Keep local notes short.
-5. Implement authorized changes. For review-only requests, proceed directly to the audit.
+5. For a proposal alone, deliver the direction. Implement authorized changes or proceed directly to the audit for a review.
 6. Run the [interface audit](references/workflow/audit.md) using the [shared criteria](references/rules/validation.md). Correct and recheck issues within scope or provide recommendations for review-only requests. Report material findings and verification limits.
 
 Scale the work to the requested scope. A small correction uses the established direction and the applicable steps for that area.

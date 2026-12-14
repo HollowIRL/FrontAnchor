@@ -5,7 +5,7 @@ FrontAnchor is an agent skill in development for reference-driven frontend desig
 
 FrontAnchor requires the agent to follow the applicable design procedures. When the research trigger applies, the agent must inspect relevant real-world interfaces with available, authorized tools before making the affected design decisions. The research protocol defines the fallback when evidence is unavailable.
 
-**Project status:** Early development. This repository contains draft instructions. The installable skill and comparative evaluations are planned.
+**FrontAnchor is in early development.** The [entry point](SKILL.md) and its reference modules are available as drafts. Installation remains unverified. Comparative evaluations are planned.
 
 ## Why FrontAnchor exists
 
@@ -67,19 +67,21 @@ The [classification guide](references/workflow/classification.md) explains how t
 
 | Status | Workflow and evaluation |
 | --- | --- |
-| Available drafts | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) |
-| Planned | Skill entry point and orchestration (`SKILL.md`) and comparative evaluations (`tests/`) |
+| Available entry point | [SKILL.md](SKILL.md) (draft) |
+| Available workflows | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) (drafts) |
+| Planned | Comparative evaluations (`tests/`) |
 
-The planned entry point will coordinate these procedures according to the scope of the request.
+Start with [SKILL.md](SKILL.md) and keep the `references/` directory beside it. The agent follows the applicable procedures even when the request specifies only what the interface must do. It selects profiles by user task and reads the rules that affect the work.
 
 ```mermaid
 flowchart TD
-    A[Inspect request and project] --> B[Apply priorities and classify scope]
+    A[Read priorities and classification] --> B[Inspect scope and load applicable guidance]
     B --> C{Research trigger applies?}
     C -->|Yes| D[Follow required research procedure]
     C -->|No| E[Use available direction and rules]
     D --> H[Record direction at the required scope]
     E --> H
+    H -->|Proposal only| J[Deliver design direction]
     H -->|Changes requested| F[Implement authorized changes]
     H -->|Review only| G[Audit the interface]
     F --> G
@@ -112,7 +114,7 @@ The intended test process compares interfaces generated from the same requests, 
 
 Evaluations should consider visual coherence, fit to the task, usability, preservation of user preferences, accessibility, and the quality of the agent's reference research. Repeated generations and reviews without identifying which version produced them can help distinguish consistent improvements from individual preferences.
 
-The effectiveness of FrontAnchor has not yet been established through these tests. Until the orchestration and evaluations are complete, the repository is a working specification rather than an installable, validated skill.
+The repository documents the intended behavior. Comparative effectiveness remains unverified.
 
 Feedback on individual rules, examples of generated interfaces, and cases where the instructions produce poor results are useful contributions at this stage.
 
