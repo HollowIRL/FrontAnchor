@@ -18,6 +18,7 @@ Use this index to review visual direction, implementation, and rendered results 
 | Glassmorphism, shadows, or borders on every surface | Does the separation improve readability, depth, or interaction? | [Components](components.md) |
 | Cards for every piece of information, nested cards | Is there functional independence or a genuine grouping need? | [Components](components.md) |
 | Three cards, three benefits, and three icons in every section | Does the quantity follow from the content or from a formula? | [Layout](layout.md), [Copywriting](copywriting.md) |
+| Automatic `1, 2, 3`, `01, 02, 03`, or `A, B, C` labels on steps, headings, or cards | Would removing the markers obscure a required order, progress, or a useful reference? | [Layout](layout.md#sequence-markers) |
 | Hero, slogan, and uppercase subheading in an operational tool | Does the composition support the primary task? | [Layout](layout.md), [Typography](typography.md) |
 | Oversized headings, trendy font, and tiny supporting text | Is the hierarchy legible and appropriate to the task? | [Typography](typography.md) |
 | Pills and badges on every piece of information | Is there a relevant state or category to communicate? | [Components](components.md) |

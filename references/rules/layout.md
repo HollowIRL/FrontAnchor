@@ -19,6 +19,7 @@ Use primary and secondary tasks, reading order, frequency of use, and required c
 - Use space, alignment, and heading hierarchy as the first means of separating sections; if insufficient, consider dividers, distinct surfaces, or functional containers.
 - Group related information and keep controls close to the content they affect. Avoid repeating headings and actions without purpose.
 - Choose the structure according to the data: tables for attribute comparison, lists for sequences or recurring reading, grids for independent items, and forms following the order of the task. Do not force symmetrical distribution.
+- Do not add numbers or letters to headings, cards, or list items as decoration. Reserve visible sequence markers for required order, progress, or step references users need.
 - Plan semantic order and focus order alongside visual order. Do not use CSS repositioning that makes keyboard navigation inconsistent.
 - Do not invent sections, metrics, charts, or content to fill space. Use the composition that the actual content supports.
 - Consider the effects of long text, loading, empty states, and different screen sizes; see `responsive.md`.
@@ -31,6 +32,10 @@ Promotional hero sections inside operational tools without reason; three columns
 
 Symmetry can facilitate comparison; asymmetry can communicate hierarchy; a hero section can be central to a commercial page. The choice depends on content and purpose, not a fixed preference. Specialized tools may require resizable regions, persistent panels, or internal scrolling, provided the behavior is predictable.
 
+### Sequence markers
+
+In a hypothetical gifting page, the headings “Escolha seu presente”, “Adicione seus dados”, and “Aproveite!” do not need number badges if they simply summarize the offer. In the checkout, “Etapa 2 de 3 · Dados de entrega” can orient the customer when it reflects actual progress. Preserve ordered-list semantics when the order matters.
+
 ## Validation
 
-Check that hierarchy and navigation support the primary task and hold with representative content variation.
+Check that hierarchy and navigation support the primary task and hold with representative content variation. For affected sequences, check that each visible number or letter conveys useful information and that any progress matches the actual flow.

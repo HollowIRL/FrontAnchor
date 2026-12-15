@@ -39,7 +39,7 @@ The files in `references/rules/` cover individual aspects of interface design. E
 | [copywriting.md](references/rules/copywriting.md) | Specific, natural, accurate interface text, including labels and error messages. |
 | [colors.md](references/rules/colors.md) | Palettes, color roles, and consistency. |
 | [typography.md](references/rules/typography.md) | Typeface selection, text scales, weights, and hierarchy. |
-| [layout.md](references/rules/layout.md) | Composition and relationships between elements. |
+| [layout.md](references/rules/layout.md) | Composition, relationships between elements, and when to label a sequence. |
 | [components.md](references/rules/components.md) | Selection and grouping of controls, cards, tables, and other components. |
 | [spacing.md](references/rules/spacing.md) | Alignment, proximity, and information density. |
 | [imagery.md](references/rules/imagery.md) | Purposeful and authorized visual assets. |

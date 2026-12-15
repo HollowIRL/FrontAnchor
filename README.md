@@ -41,7 +41,7 @@ Each rule has a Markdown file with guidance and checks for its topic. Modules do
 | [Copywriting](references/rules/copywriting.md) | Write specific, natural, factually grounded interface text and meaningful action labels. |
 | [Colors](references/rules/colors.md) | Establish palettes and semantic color roles that respect the project's identity. |
 | [Typography](references/rules/typography.md) | Choose appropriate typefaces, scales, weights, and reading hierarchy. |
-| [Layout](references/rules/layout.md) | Organize content, navigation, and actions according to their relationships and importance. |
+| [Layout](references/rules/layout.md) | Organize content, navigation, and actions by their relationships and importance. Use sequence markers when they help users. |
 | [Components](references/rules/components.md) | Choose controls and containers according to their function and maintain consistent interaction patterns. |
 | [Spacing](references/rules/spacing.md) | Control proximity, alignment, visual rhythm, and information density. |
 | [Imagery](references/rules/imagery.md) | Use purposeful, authorized visual assets and distinguish research from incorporation. |
