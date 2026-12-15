@@ -20,6 +20,8 @@ Cards, tables, lists, buttons, links, forms, badges, dialogs, menus, tabs, panel
 - Separate content first through spacing and alignment. Use cards when they represent independent items (for example, comparable, clickable, or removable items) or when a bounded surface concretely helps the task.
 - Avoid cards within cards. Nesting is acceptable only when it represents a clear functional relationship and does not create redundant borders, shadows, or fills.
 - Use buttons for actions and links for navigation. Prefer native HTML elements and libraries already adopted by the project; do not recreate standard controls without reason.
+- Link to the specific destination the label or icon promises. Use confirmed profile URLs for social links. Omit optional links whose destinations are unknown.
+- Reuse established corner-radius styles for equivalent components. Distinct roles can justify distinct shapes, such as round avatars and rectangular buttons.
 - Define one primary action per region or task when there is a clear hierarchy. Differentiate secondary and destructive actions according to their actual effects, not decoration.
 - Use visible field labels, nearby instructions, and associated error messages. A placeholder does not replace a label.
 - Do not introduce controls that appear functional but have no behavior. In prototypes, explicitly identify simulated or unimplemented interactions.
@@ -36,4 +38,4 @@ Cards may be appropriate for products, projects, or independent content. In a da
 
 ## Validation
 
-Exercise affected actions and states. Check that equivalent actions share behavior and semantics and that containers serve a clear function.
+Exercise affected actions and states. Follow changed links to verify their promised destinations. Check that equivalent actions share behavior and semantics and that containers serve a clear function.

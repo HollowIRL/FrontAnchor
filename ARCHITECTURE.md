@@ -40,15 +40,15 @@ The files in `references/rules/` cover individual aspects of interface design. E
 | [colors.md](references/rules/colors.md) | Palettes, color roles, and consistency. |
 | [typography.md](references/rules/typography.md) | Typeface selection, text scales, weights, and hierarchy. |
 | [layout.md](references/rules/layout.md) | Composition, relationships between elements, and when to label a sequence. |
-| [components.md](references/rules/components.md) | Selection and grouping of controls, cards, tables, and other components. |
+| [components.md](references/rules/components.md) | Component selection, grouping, equivalent styles, and accurate link destinations. |
 | [spacing.md](references/rules/spacing.md) | Alignment, proximity, and information density. |
 | [imagery.md](references/rules/imagery.md) | Purposeful and authorized visual assets. |
 | [iconography.md](references/rules/iconography.md) | Recognizable icons, visual economy, and removal of redundant cues where appropriate. |
 | [motion.md](references/rules/motion.md) | Animation, transitions, and feedback. |
 | [accessibility.md](references/rules/accessibility.md) | Selected accessibility criteria for reading and operating interfaces. |
 | [responsive.md](references/rules/responsive.md) | Adaptation to screen sizes and input methods. |
-| [validation.md](references/rules/validation.md) | Select, combine, and reuse interface checks within the scope of the change. |
-| [anti-patterns.md](references/rules/anti-patterns.md) | Required reading for every new interface or redesign. Evaluate warning signs within the shared validation pass. |
+| [validation.md](references/rules/validation.md) | Select and combine interface checks, including public-page metadata when affected. |
+| [anti-patterns.md](references/rules/anti-patterns.md) | Required reading for every new interface or redesign. Route concrete visual, interaction, and content issues to their rules. |
 
 Rule modules organize their guidance by topic. [Motion](references/rules/motion.md) groups requirements around transitions and scroll-driven effects. [Validation](references/rules/validation.md) defines the shared verification pass, and [anti-patterns](references/rules/anti-patterns.md) is an index of review cues. Workflow modules structure their instructions around the decisions and actions they govern.
 

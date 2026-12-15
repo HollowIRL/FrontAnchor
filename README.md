@@ -42,15 +42,15 @@ Each rule has a Markdown file with guidance and checks for its topic. Modules do
 | [Colors](references/rules/colors.md) | Establish palettes and semantic color roles that respect the project's identity. |
 | [Typography](references/rules/typography.md) | Choose appropriate typefaces, scales, weights, and reading hierarchy. |
 | [Layout](references/rules/layout.md) | Organize content, navigation, and actions by their relationships and importance. Use sequence markers when they help users. |
-| [Components](references/rules/components.md) | Choose controls and containers according to their function and maintain consistent interaction patterns. |
+| [Components](references/rules/components.md) | Choose controls and containers by function. Verify link destinations and keep equivalent components consistent. |
 | [Spacing](references/rules/spacing.md) | Control proximity, alignment, visual rhythm, and information density. |
 | [Imagery](references/rules/imagery.md) | Use purposeful, authorized visual assets and distinguish research from incorporation. |
 | [Iconography](references/rules/iconography.md) | Use recognizable, consistent icons where they support understanding or interaction. |
 | [Motion](references/rules/motion.md) | Use movement for feedback, orientation, or justified expression. |
 | [Accessibility](references/rules/accessibility.md) | Address contrast, semantics, keyboard interaction, focus, and other selected accessibility criteria. |
 | [Responsive design](references/rules/responsive.md) | Preserve content and functionality across screen sizes and interaction methods. |
-| [Validation](references/rules/validation.md) | Verify the affected interface using shared checks and relevant profile cases. |
-| [Anti-patterns](references/rules/anti-patterns.md) | Required for every new interface or redesign. Review recurring visual choices in context. |
+| [Validation](references/rules/validation.md) | Verify the affected interface and relevant public-page metadata using shared checks and profile cases. |
+| [Anti-patterns](references/rules/anti-patterns.md) | Required for every new interface or redesign. Recognize concrete visual, interaction, and content issues in context. |
 
 For new interfaces and redesigns, the agent loads the anti-patterns catalog before choosing a direction and uses its examples during validation. Each warning sign calls for a contextual judgment.
 
