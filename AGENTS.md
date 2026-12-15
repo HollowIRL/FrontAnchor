@@ -21,7 +21,8 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
 | User-invoked commands | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) under `commands/` | — |
 | Entry point and evaluation | [SKILL.md](SKILL.md) for task routing | `tests/` for comparative evaluations |
-| Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | — |
+| Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | Project license (`LICENSE`) |
+| Documentation CI | [Link check workflow](.github/workflows/docs-links.yml) and [checker](scripts/check_doc_links.py) | — |
 
 Keep [SKILL.md](SKILL.md) consistent with [required routing](references/workflow/classification.md#required-routing). Require [anti-patterns.md](references/rules/anti-patterns.md) for every new interface or redesign and [audit.md](references/workflow/audit.md) for interface changes and reviews. Do not move maintenance instructions into `SKILL.md` or duplicate detailed design rules in the entry point. Add instructions at the narrowest appropriate location and link to the owning module where necessary. When a file is moved or renamed, update affected references.
 
@@ -93,7 +94,7 @@ For a proposed shared change, describe a reproducible problem, the intended beha
 
 - [ ] The requested files were changed and unrelated edits were preserved.
 - [ ] Edited instructions retain their intended force, scope, and exceptions across modules and templates.
-- [ ] Local links and file paths resolve; planned files are identified as planned rather than linked as existing resources.
+- [ ] Run `python3 scripts/check_doc_links.py` to verify local links, assets, and anchors. Identify planned files by path in plain text.
 - [ ] The change does not silently bypass essential constraints or reference grounding.
 - [ ] Inventory tables and status claims in all three documents, together with affected routing references, match the repository after this patch.
 - [ ] Available, relevant tests were run. If there are no applicable tests, state that and perform a structural and editorial review instead.

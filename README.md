@@ -1,4 +1,4 @@
-<img width="1200" height="400" alt="AnimatedBanner" src="https://github.com/user-attachments/assets/e2ca3fc9-74da-4862-9358-da2423049306" />
+![FrontAnchor animated banner](assets/logos/AnimatedBanner.gif)
 
 
 FrontAnchor is an agent skill in development for reference-driven frontend design. It is intended for developers who can describe what an application should do but may not have the design vocabulary or experience to specify how it should look.
@@ -34,7 +34,7 @@ The [research protocol](references/workflow/research.md) covers when to consult 
 
 ## Universal rules
 
-Each rule is maintained in a separate Markdown file. A module describes when it applies, what the agent should do, which patterns require scrutiny, and how to validate the result. Relevant exceptions are documented alongside the rules.
+Each rule has a Markdown file with guidance and checks for its topic. Modules document applicable exceptions and warning signs alongside the rules.
 
 | Available draft | Purpose |
 | --- | --- |
@@ -70,7 +70,9 @@ The [classification guide](references/workflow/classification.md) explains how t
 | Available entry point | [SKILL.md](SKILL.md) (draft) |
 | Available command | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) (draft) |
 | Available workflows | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) (drafts) |
+| Available CI | [Documentation link check](.github/workflows/docs-links.yml) |
 | Planned | Comparative evaluations (`tests/`) |
+| Pending decision | Project license (`LICENSE`) |
 
 Start with [SKILL.md](SKILL.md) and keep `commands/` and `references/` beside it. The agent follows the applicable procedures even when the request specifies only what the interface must do. It selects profiles by user task and reads the rules that affect the work.
 
@@ -128,6 +130,8 @@ Separating the instructions allows agents to load relevant modules without readi
 The drafts are in English. The interface language follows the project and user request.
 
 ## Evaluation and development
+
+The documentation workflow checks local links, linked assets, and Markdown and HTML anchors on pull requests and pushes to `main`. With Git, Python 3, and Pandoc available, run the same check with `python3 scripts/check_doc_links.py`.
 
 The intended test process compares interfaces generated from the same requests, using the same model and comparable tool access, with and without FrontAnchor. It should include underspecified prompts, explicit visual references, different interface profiles, and changes to existing projects.
 

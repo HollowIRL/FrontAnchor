@@ -1,0 +1,24 @@
+name: Documentation links
+
+"on":
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Install Pandoc
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y pandoc
+      - name: Check local documentation links
+        run: python3 scripts/check_doc_links.py

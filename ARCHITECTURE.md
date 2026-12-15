@@ -16,9 +16,11 @@ The tables in this document are the file-level inventory for the current revisio
 | [Universal rules notes](docs/universal-rules-notes.md) | Historical notes for the original rules. |
 | [Profile template](templates/profile.md) | Starting point for authoring a profile in a personal copy. |
 | [Static icon](assets/logos/StaticIcon.png) | Project branding. |
-| [Circular icon](assets/logos/CircleIcon.png) | Circular branding variant. |
-| [Transparent icon](assets/logos/TransparentIcon.png) | Icon with a transparent background. |
+| [CircleIcon.png](assets/logos/CircleIcon.png) | Circular branding variant. |
+| [TransparentIcon.png](assets/logos/TransparentIcon.png) | Icon with a transparent background. |
 | [Animated banner](assets/logos/AnimatedBanner.gif) | Project branding. |
+| [docs-links.yml](.github/workflows/docs-links.yml) | Run the documentation link check in GitHub Actions. |
+| [check_doc_links.py](scripts/check_doc_links.py) | Check local links and assets in Markdown and anchors in linked Markdown and HTML files. |
 
 ## Commands
 
@@ -48,7 +50,7 @@ The files in `references/rules/` cover individual aspects of interface design. E
 | [validation.md](references/rules/validation.md) | Select, combine, and reuse interface checks within the scope of the change. |
 | [anti-patterns.md](references/rules/anti-patterns.md) | Required reading for every new interface or redesign. Evaluate warning signs within the shared validation pass. |
 
-Most modules include an objective, applicability, procedure, mandatory rules, examples or warning signs, exceptions, and focused validation guidance. The anti-patterns module follows a related review-oriented structure. These sections help distinguish a requirement from a preference or a pattern that warrants inspection.
+Rule modules organize their guidance by topic. [Motion](references/rules/motion.md) groups requirements around transitions and scroll-driven effects. [Validation](references/rules/validation.md) defines the shared verification pass, and [anti-patterns](references/rules/anti-patterns.md) is an index of review cues. Workflow modules structure their instructions around the decisions and actions they govern.
 
 ## Workflow
 
@@ -62,7 +64,6 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
 | [SKILL.md](SKILL.md) | Route each request from scope and priorities through profile and rule selection, research, the design brief, and verification as applicable. | Available draft |
-| `tests/` | Store comparative evaluation prompts, procedures, and reproducible results. | Planned |
 
 The research module distinguishes internal knowledge from evidence obtained through documentation, screenshots, or direct interface inspection. The priority module explains how to use that evidence without overriding explicit user decisions, established identity, or essential constraints.
 
@@ -126,8 +127,13 @@ Personal preferences are suitable for local copies or forks. Changes proposed fo
 
 ## Evaluation and current limitations
 
+| Path | Responsibility | Status |
+| --- | --- | --- |
+| `tests/` | Store comparative evaluation prompts, procedures, and reproducible results. | Planned |
+| `LICENSE` | Record the project's licensing terms once selected. | Pending decision |
+
 Comparative tests are planned to evaluate interfaces generated with and without FrontAnchor, under comparable prompts, models, and tool access. They will help identify whether a change improves the result or merely introduces another recurring style.
 
 The repository is a working specification. Installability and comparative effectiveness are pending verification.
 
-No project-wide contribution policy or license is specified by this document. Those should be established separately by the maintainers before representing the repository as open source.
+The project-wide contribution policy remains a maintainer decision.
