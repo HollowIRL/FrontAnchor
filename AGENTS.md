@@ -18,7 +18,8 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | --- | --- | --- |
 | Universal rules and checks | [Rule inventory](ARCHITECTURE.md#universal-rules) under `references/rules/` | — |
 | Contextual guidance | Ten [profiles](ARCHITECTURE.md#design-profiles) and the [profile template](templates/profile.md) | — |
-| Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [brainstorm](references/workflow/brainstorm.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
+| Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
+| User-invoked commands | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) under `commands/` | — |
 | Entry point and evaluation | [SKILL.md](SKILL.md) for task routing | `tests/` for comparative evaluations |
 | Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | — |
 
@@ -77,6 +78,8 @@ Use this structure for new rule modules, adapting sections to their purpose:
 Existing modules need not be reformatted merely to fit this template. Add examples when they clarify the distinction between a rule and a valid exception. Label hypothetical examples as such; do not present them as experimental results.
 
 For workflow modules, specify the trigger, inputs, procedure, expected outputs, applicable exceptions, and validation. In profiles, keep guidance that changes a decision for that interface type. Keep shared interface checks in the [universal validation rule](references/rules/validation.md) or the relevant topic rule. Use profiles for checks specific to an affected domain. Follow the [profile authoring steps](ARCHITECTURE.md#add-a-profile-to-a-personal-copy) when adding a profile.
+
+Keep each user-invoked command in its own Markdown file under `commands/`. Specify invocation and behavior in that file. Link it from [SKILL.md](SKILL.md) and document standalone use when supported.
 
 When a rule changes, inspect its procedure, examples, exceptions, and validation guidance. Update all affected sections so the agent is not given conflicting instructions. Avoid rewriting unchanged sections or unrelated files for style alone.
 

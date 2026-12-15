@@ -68,10 +68,11 @@ The [classification guide](references/workflow/classification.md) explains how t
 | Status | Workflow and evaluation |
 | --- | --- |
 | Available entry point | [SKILL.md](SKILL.md) (draft) |
-| Available workflows | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [brainstorm](references/workflow/brainstorm.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) (drafts) |
+| Available command | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) (draft) |
+| Available workflows | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) (drafts) |
 | Planned | Comparative evaluations (`tests/`) |
 
-Start with [SKILL.md](SKILL.md) and keep the `references/` directory beside it. The agent follows the applicable procedures even when the request specifies only what the interface must do. It selects profiles by user task and reads the rules that affect the work.
+Start with [SKILL.md](SKILL.md) and keep `commands/` and `references/` beside it. The agent follows the applicable procedures even when the request specifies only what the interface must do. It selects profiles by user task and reads the rules that affect the work.
 
 ```mermaid
 flowchart TD
@@ -92,7 +93,13 @@ Follow the applicable steps for every task that uses FrontAnchor. A local CSS or
 
 ### Explore design alternatives
 
-With FrontAnchor active, type `/anchor-brainstorm` in your message to compare five directions, from Radical to Subtle. Add a target, theme, or intensity in plain language to narrow the comparison. The command routes a chat request through the [brainstorm workflow](references/workflow/brainstorm.md).
+Type `/anchor-brainstorm` to compare five directions, from Radical to Subtle. Add a target, theme, intensity, or count in plain language to narrow the comparison. [Command instructions](commands/anchor-brainstorm.md)
+
+| Where you use it | How to invoke it |
+| --- | --- |
+| Agent with FrontAnchor loaded | Type `/anchor-brainstorm` in the request. |
+| Chat or API with another LLM | Attach or paste the command Markdown as instructions, supply relevant project context, and include `/anchor-brainstorm` in the request. If the interface intercepts slash commands, ask it to run the command described in the document. |
+| Host with custom command registration | Register the Markdown or its contents using the host's command mechanism. Use that host's invocation format. |
 
 ```text
 /anchor-brainstorm

@@ -16,7 +16,17 @@ The tables in this document are the file-level inventory for the current revisio
 | [Universal rules notes](docs/universal-rules-notes.md) | Historical notes for the original rules. |
 | [Profile template](templates/profile.md) | Starting point for authoring a profile in a personal copy. |
 | [Static icon](assets/logos/StaticIcon.png) | Project branding. |
+| [Circular icon](assets/logos/CircleIcon.png) | Circular branding variant. |
+| [Transparent icon](assets/logos/TransparentIcon.png) | Icon with a transparent background. |
 | [Animated banner](assets/logos/AnimatedBanner.gif) | Project branding. |
+
+## Commands
+
+`commands/` holds one Markdown instruction file per user-invoked command. Each file defines its trigger, inputs, procedure, and expected output. The files can be provided directly as instructions to another LLM or invoked through [SKILL.md](SKILL.md). Custom command registration depends on the host.
+
+| File | Responsibility | Status |
+| --- | --- | --- |
+| [anchor-brainstorm.md](commands/anchor-brainstorm.md) | Compare grounded design alternatives by intensity, with standalone guidance for sessions without the other FrontAnchor files. | Available draft |
 
 ## Universal rules
 
@@ -49,7 +59,6 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 | [research.md](references/workflow/research.md) | Require reference research when the trigger applies and define the evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
 | [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
-| [brainstorm.md](references/workflow/brainstorm.md) | Compare grounded design alternatives by intensity when the user invokes `/anchor-brainstorm`. | Available draft |
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
 | [SKILL.md](SKILL.md) | Route each request from scope and priorities through profile and rule selection, research, the design brief, and verification as applicable. | Available draft |
@@ -76,7 +85,7 @@ Profiles describe decisions specific to the primary task, such as retaining filt
 
 ## How the modules fit together
 
-Start with [SKILL.md](SKILL.md) and keep the relative paths under `references/` intact. The [classification catalog](references/workflow/classification.md#select-by-the-primary-task) governs profile selection, including local additions. The entry point illustrates how tasks within one product can use different profiles.
+Start with [SKILL.md](SKILL.md) and keep the relative paths between `commands/` and `references/` intact. The [classification catalog](references/workflow/classification.md#select-by-the-primary-task) governs profile selection, including local additions. The entry point illustrates how tasks within one product can use different profiles.
 
 1. Read [priority](references/workflow/priority.md) and [classification](references/workflow/classification.md). Apply the priorities and [required routing](references/workflow/classification.md#required-routing) throughout.
 2. Inspect the request and project. Classify each affected area and load the applicable profiles and rules. For every new interface or redesign, load [anti-patterns](references/rules/anti-patterns.md) before choosing the direction.
@@ -87,7 +96,7 @@ Start with [SKILL.md](SKILL.md) and keep the relative paths under `references/` 
 
 Scale the work to the requested scope. A small correction uses the established direction and the applicable steps for that area.
 
-The [brainstorm workflow](references/workflow/brainstorm.md) uses the same scope, classification, and research steps. It returns alternatives for the user to compare. A selected, authorized direction continues through the design brief or local note, implementation, and audit.
+The [brainstorm command](commands/anchor-brainstorm.md) uses the same scope, classification, and research steps. It returns alternatives for the user to compare. A selected, authorized direction continues through the design brief or local note, implementation, and audit.
 
 ## Customizing FrontAnchor
 

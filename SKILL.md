@@ -7,7 +7,7 @@ description: Design, implement, redesign, or audit web interfaces using project 
 
 You must follow every applicable step, even for a one-line request. Read each required module before making the decisions it governs. Resolve links relative to their containing file. Reuse current guidance across steps.
 
-When the user invokes `/anchor-brainstorm`, follow the [brainstorm workflow](references/workflow/brainstorm.md) to present grounded design alternatives before any implementation. Apply the scope, guidance, and research steps below.
+When the user invokes `/anchor-brainstorm`, follow the [brainstorm command](commands/anchor-brainstorm.md) to compare grounded design alternatives. Apply the scope, guidance, and research steps below.
 
 ## 1. Establish scope
 
