@@ -36,6 +36,8 @@ Use this index to review visual direction, implementation, and rendered results 
 | Vague promises, fabricated testimonials, and false metrics | Is the content factually grounded and purposeful? | [Copywriting](copywriting.md) |
 | Social icon that points to `#`, a platform homepage, or a missing profile | Does the link reach the specific account it represents? | [Components](components.md) |
 | Generic browser title, starter favicon, missing share preview, or placeholder brand name in a footer | Do the page's identity and public metadata match the actual product? | [Copywriting](copywriting.md), [Validation](validation.md) |
+| "Bolder" or "more personal" answered with larger type, more saturation, more animation, or more decoration | Did the concept change, or only the intensity of the same patterns? | [Expression](expression.md) |
+| Identity that would fit any author or subject, justified after the fact | Can the direction be traced to this project's subject, audience, authorship, or stated preferences? | [Expression](expression.md) |
 | Attractive desktop, clipped mobile layout, invisible focus | Does the interface remain usable outside the ideal scenario? | [Responsive design](responsive.md), [Accessibility](accessibility.md) |
 
 ## Mandatory rules
