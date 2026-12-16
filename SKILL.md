@@ -15,7 +15,7 @@ When the user invokes `/anchor-brainstorm`, follow the [brainstorm command](comm
 
 Read [priority](references/workflow/priority.md) and [classification](references/workflow/classification.md) first. Follow their priority order, essential constraints, and required routing throughout. Inspect the request, supplied materials, and project for the primary task, expected outcome, and authorized scope.
 
-Make delegated design choices without requiring the user to specify a style. Clarify material gaps that context and authorized research cannot resolve. Never invent facts, permissions, or business requirements. If a step is blocked, use its documented fallback, disclose the gap, and continue independent work.
+Make delegated design choices without requiring the user to specify a style. When the identity depends on personal preferences that are unknown and not delegated, follow [consultation](references/workflow/consultation.md) before committing to a direction. Clarify material gaps that context and authorized research cannot resolve. Never invent facts, permissions, or business requirements. If a step is blocked, use its documented fallback, disclose the gap, and continue independent work.
 
 ## 2. Load the applicable guidance
 
@@ -43,6 +43,7 @@ Apply [accessibility](references/rules/accessibility.md) throughout. Load the ru
 | Symbols, markers, icon-only actions | [Iconography](references/rules/iconography.md) |
 | Images, illustrations, asset permissions | [Imagery](references/rules/imagery.md) |
 | Animation, transitions, hover effects | [Motion](references/rules/motion.md) |
+| Identity, atmosphere, signature treatments | [Expression](references/rules/expression.md) |
 
 ## 3. Ground the direction
 

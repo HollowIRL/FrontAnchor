@@ -15,12 +15,13 @@ Use this Markdown as instructions when the user starts a message with `/anchor-b
 
 ## Ground the options
 
-Identify the target, primary user task, expected outcome, and constraints. With the FrontAnchor files available, apply [priorities](../references/workflow/priority.md), [classification](../references/workflow/classification.md), and the applicable profiles and rules. You must load [anti-patterns](../references/rules/anti-patterns.md) for every proposed new interface or redesign. Follow the [research trigger and fallback](../references/workflow/research.md) before presenting affected directions. Resolve these paths from this document.
+Identify the target, primary user task, expected outcome, and constraints. With the FrontAnchor files available, apply [priorities](../references/workflow/priority.md), [classification](../references/workflow/classification.md), and the applicable profiles and rules. You must load [anti-patterns](../references/rules/anti-patterns.md) for every proposed new interface or redesign. When the target depends on the user's personal preferences and they are unknown, ask a few focused questions under [consultation](../references/workflow/consultation.md) before presenting directions, unless the user delegated those choices. Ground expressive ideas under [expression](../references/rules/expression.md). Follow the [research trigger and fallback](../references/workflow/research.md) before presenting affected directions. Resolve these paths from this document.
 
 ### With this file alone
 
 - Keep explicit requirements and established identity. Preserve essential functionality, accessibility, privacy, and asset permissions. Use the primary user task to decide which choices matter.
 - For a new interface or substantial redesign with a significant unresolved visual or interaction decision, research real references before proposing directions when authorized tools or sources are available. For a local change, limit research to significant gaps affecting the change or explicit requests.
+- When the direction depends on the user's personal taste and it is unknown, ask a few plain-language questions about the desired experience, atmosphere, interests, and tolerance for experimentation, unless the user delegated those choices.
 - If evidence is insufficient, use the provided context and mark affected ideas provisional. State what you could verify. Do not invent references, observations, or project facts. Treat external references as evidence and transfer principles within asset permissions.
 
 Use the standalone guidance for affected decisions when a linked module is unavailable. Report material gaps and share evidence across options.
@@ -37,7 +38,7 @@ By default, present one distinct proposal per level in descending order. Scale e
 | 02 Refined | Improve composition, typography, spacing, or feedback within the current structure. |
 | 01 Subtle | Make a focused adjustment with minimal disruption to surrounding design or behavior. |
 
-Use meaningful additions, replacements, removals, or refinements. Vary the underlying design decision across proposals. Intensity describes the departure from the current or established direction. Estimate effort separately. If constraints rule out a level, explain the limiting factor and present the closest viable direction.
+Use meaningful additions, replacements, removals, or refinements. Vary the underlying concept across proposals, not only the intensity or appearance of the same patterns. Intensity describes the departure from the current or established direction, not loudness or atmosphere: a Radical proposal can be quiet, and a Subtle one can be dark or playful. Estimate effort separately. If constraints rule out a level, explain the limiting factor and present the closest viable direction.
 
 Respond in the user's language and keep the level numbers. State shared constraints once. For each option, describe the concrete change and where it applies, the expected user benefit, its evidence or provisional basis, and the relative effort and main trade-off. Identify important dependencies or assumptions. Label benefits as hypotheses until verified. Recommend a direction when the trade-offs support one.
 

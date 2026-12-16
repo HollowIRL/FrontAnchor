@@ -10,7 +10,8 @@ Start with the [classification](classification.md) for the area. Complete any re
 | --- | --- |
 | Scope | Affected area, audience, primary task, outcome, and applicable profiles. Flag tentative classifications. |
 | Constraints | Explicit requirements, established conventions, and relevant rules or exceptions. Point to their sources. |
-| Direction | Consequential choices about structure, identity, or interaction. Give a short reason and an observable result for each. |
+| Preferences | Stated preferences, explicitly delegated decisions, and assumptions made where preferences remain unknown. See [consultation.md](consultation.md). |
+| Direction | Consequential choices about structure, identity, or interaction. Give a short reason and an observable result for each. For expressive choices, record the grounds they derive from under [expression.md](../rules/expression.md). |
 | Evidence | Research trigger outcome and the basis for each delegated choice. For consulted references, link the source or research record and identify the observation, evidence level, and influence. |
 | Open decisions | Mark provisional choices and what would resolve them. Identify blocked decisions and the work that depends on them. |
 

@@ -10,14 +10,18 @@ These cases compare the same requests with and without FrontAnchor using `claude
 | `brainstorm-levels` | `anchor-brainstorm` returns five distinct directions from Radical to Subtle without writing code. |
 | `operational-queue` | A work tool gets filters, actions and an empty state instead of a marketing layout. |
 | `palette-contrast-conflict` | An exclusive palette that fails contrast is reported instead of silently changed. |
+| `portfolio-consultation` | An underspecified personal portfolio leads to a few plain-language questions before a direction is chosen. |
+| `expressive-request` | "Make it bolder" leads to a changed concept grounded in the stated interests, not only larger, louder effects. |
 
 ## Run
 
 From the repository root:
 
 ```bash
-claude plugin eval .
+claude plugin eval . --allow-tools Write Edit WebFetch
 ```
+
+The eval runner starts each case without permission prompts, so tools that change files or fetch pages stay blocked unless you grant them with `--allow-tools`. Listing them in a case's `allowed_tools` is not enough. Without the grant, every case that checks for `index.html` fails in both arms and the comparison is meaningless. The cases run in temporary directories; grant these tools only for cases you wrote or reviewed.
 
 The runner adds a baseline arm without the plugin and reports the score difference. Each case runs three times by default and every run uses your own Claude credential, so a full pass has a real cost. Use `--case <name>` to run one case, `--runs 1` for a quick check, and `--max-cost-usd` for a hard limit.
 

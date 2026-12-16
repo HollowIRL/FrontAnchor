@@ -10,7 +10,7 @@ Without specific direction, agents often return the same layouts, oversized head
 
 - **Classify the task.** The agent identifies what users need to do on each page and loads guidance for that kind of interface, such as an operational queue, a product landing page, or documentation.
 - **Research before deciding.** When a new interface or redesign leaves significant visual decisions open, the agent must inspect relevant real interfaces with the tools it has. It records what it actually observed and never presents memory as research.
-- **Respect the project.** Explicit user choices and the existing identity come first. Accessibility, factual accuracy, and asset permissions stay binding throughout.
+- **Respect the project and its author.** Explicit user choices and the existing identity come first. When an interface depends on personal taste the user has not shared, the agent asks a few plain-language questions instead of guessing, and it treats "bolder" as a reason to rethink the concept rather than to add effects. Accessibility, factual accuracy, and asset permissions stay binding throughout.
 - **Check the result.** The agent reviews its work against a catalog of recurring generic patterns, renders and inspects the interface when tools permit, and reports what it could not verify.
 
 ## Install and use
@@ -74,9 +74,9 @@ flowchart TD
 <details>
 <summary>Modules</summary>
 
-- **Workflows:** [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [research](references/workflow/research.md), [design brief](references/workflow/design-brief.md), and [interface audit](references/workflow/audit.md).
+- **Workflows:** [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [research](references/workflow/research.md), [consultation](references/workflow/consultation.md), [design brief](references/workflow/design-brief.md), and [interface audit](references/workflow/audit.md).
 - **Profiles:** ten interface types, from [operational](references/profiles/operational.md) to [portfolio](references/profiles/portfolio.md), selected by the user's task. The [classification guide](references/workflow/classification.md#select-by-the-primary-task) lists them all.
-- **Rules:** thirteen topic modules, including [copywriting](references/rules/copywriting.md), [colors](references/rules/colors.md), [accessibility](references/rules/accessibility.md), and the [anti-patterns catalog](references/rules/anti-patterns.md) required for every new interface or redesign.
+- **Rules:** fourteen topic modules, including [copywriting](references/rules/copywriting.md), [colors](references/rules/colors.md), [grounded expression](references/rules/expression.md), [accessibility](references/rules/accessibility.md), and the [anti-patterns catalog](references/rules/anti-patterns.md) required for every new interface or redesign.
 
 [ARCHITECTURE.md](ARCHITECTURE.md) has the full inventory, each module's responsibility, and how to customize a personal copy.
 

@@ -6,7 +6,7 @@ You must audit new interfaces, redesigns, and local corrections before delivery.
 
 Use the request, established behavior, and any [design brief or local note](design-brief.md) to identify expected outcomes. Resolve conflicts through [priority.md](priority.md). Keep provisional choices distinct from requirements.
 
-Apply the [validation criteria](../rules/validation.md) across active profiles. Reuse evidence that still covers the same behavior and conditions. For every new interface or redesign, assess [anti-patterns](../rules/anti-patterns.md) in context. For local corrections, limit review to the affected behavior and relevant regressions.
+Apply the [validation criteria](../rules/validation.md) across active profiles. Reuse evidence that still covers the same behavior and conditions. For every new interface or redesign, assess [anti-patterns](../rules/anti-patterns.md) in context. Where the work made consequential expressive decisions, apply the substitution, removal, and specificity diagnostics in [expression.md](../rules/expression.md#validation). For local corrections, limit review to the affected behavior and relevant regressions.
 
 ## Inspect and resolve
 

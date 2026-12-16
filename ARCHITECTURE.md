@@ -58,6 +58,7 @@ The files in `references/rules/` cover individual aspects of interface design. E
 | [imagery.md](references/rules/imagery.md) | Purposeful and authorized visual assets. |
 | [iconography.md](references/rules/iconography.md) | Recognizable icons, visual economy, and removal of redundant cues where appropriate. |
 | [motion.md](references/rules/motion.md) | Animation, transitions, and feedback. |
+| [expression.md](references/rules/expression.md) | Derive identity and expressive treatments from the project rather than visual intensity. |
 | [accessibility.md](references/rules/accessibility.md) | Selected accessibility criteria for reading and operating interfaces. |
 | [responsive.md](references/rules/responsive.md) | Adaptation to screen sizes and input methods. |
 | [validation.md](references/rules/validation.md) | Select and combine interface checks, including public-page metadata when affected. |
@@ -74,6 +75,7 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 | [research.md](references/workflow/research.md) | Require reference research when the trigger applies and define the evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
 | [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
+| [consultation.md](references/workflow/consultation.md) | Ask the user about personal preferences that could change the direction, and respect explicit delegation. | Available draft |
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
 | [SKILL.md](SKILL.md) | Route each request from scope and priorities through profile and rule selection, research, the design brief, and verification as applicable. | Available draft |
@@ -123,6 +125,7 @@ The simplest way to personalize the project is to edit the module that owns the 
 | Refine spacing or information density | `references/rules/spacing.md` |
 | Change when and how inspiration is researched | `references/workflow/research.md` |
 | Change how competing aesthetic preferences are resolved | `references/workflow/priority.md` |
+| Change when the agent asks about personal preferences | `references/workflow/consultation.md` |
 | Add a profile for a distinct user task | [Profile template](templates/profile.md) |
 
 For example, a developer who prefers a consistent icon next to navigation labels can clarify this preference in a local copy of `iconography.md`. The change can retain the requirements for recognizable controls, accessible names, and non-redundant state information. There is no need to rewrite the color or typography modules.
