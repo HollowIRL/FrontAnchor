@@ -1,0 +1,11 @@
+{
+  "name": "frontanchor",
+  "owner": { "name": "HollowIRL" },
+  "plugins": [
+    {
+      "name": "frontanchor",
+      "source": "./",
+      "description": "Reference-driven frontend design instructions for AI agents, with the anchor-brainstorm command."
+    }
+  ]
+}

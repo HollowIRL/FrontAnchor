@@ -20,7 +20,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | Contextual guidance | Ten [profiles](ARCHITECTURE.md#design-profiles) and the [profile template](templates/profile.md) | — |
 | Decision procedures | Research, priority, and classification [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
 | User-invoked commands | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) under `commands/` | — |
-| Entry point and evaluation | [SKILL.md](SKILL.md) for task routing, [plugin manifest](.claude-plugin/plugin.json), and [evaluation cases](tests/README.md) | — |
+| Entry point and evaluation | [SKILL.md](SKILL.md) for task routing, [plugin manifest](.claude-plugin/plugin.json), [marketplace manifest](.claude-plugin/marketplace.json), and [evaluation cases](tests/README.md) | — |
 | Project documentation and branding | [README.md](README.md) for public status, [ARCHITECTURE.md](ARCHITECTURE.md) for the full inventory and customization guidance, [AGENTS.md](AGENTS.md) for maintenance, and [supporting files](ARCHITECTURE.md#repository-map) | Project license (`LICENSE`) |
 | Documentation CI | [Link check workflow](.github/workflows/docs-links.yml) and [checker](scripts/check_doc_links.py) | — |
 
