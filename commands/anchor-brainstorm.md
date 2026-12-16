@@ -1,3 +1,8 @@
+---
+description: Compare five grounded FrontAnchor design directions, from Radical to Subtle, before implementing.
+argument-hint: "[target, theme, intensity, or count]"
+---
+
 # /anchor-brainstorm
 
 ## Invocation
