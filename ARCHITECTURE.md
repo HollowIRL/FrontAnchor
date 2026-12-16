@@ -4,6 +4,17 @@ FrontAnchor is a collection of Markdown instructions for AI agents working on us
 
 This document explains the repository for people who want to understand, maintain, or customize it. The project is still in early development.
 
+## Design principles
+
+- The identity of an interface belongs to its project and its users. Existing visual conventions and explicit preferences should be preserved unless the task calls for changing them.
+- Delegated visual decisions should be based on the purpose of the interface, its context, and relevant evidence. Missing business requirements or factual information must not be invented.
+- A design choice should have a functional, communicative, or aesthetic purpose appropriate to the project. Cards, gradients, animations, and other familiar patterns are valid when they serve that purpose.
+- References provide design principles and solutions. They do not grant permission to reproduce another product's identity, proprietary code, or assets.
+- Accessibility, usability, and factual accuracy apply throughout the design process.
+- Visual consistency should survive changes in developers, agents, and development sessions.
+
+FrontAnchor does not prescribe a house style. Its rules are intended to evolve as recurring problems are identified and the results of using the skill are evaluated.
+
 ## Repository map
 
 The tables in this document are the file-level inventory for the current revision. **Available draft** identifies readable instructions in the repository. **Planned** identifies a documented module or capability pending implementation.
@@ -21,6 +32,7 @@ The tables in this document are the file-level inventory for the current revisio
 | [Animated banner](assets/logos/AnimatedBanner.gif) | Project branding. |
 | [docs-links.yml](.github/workflows/docs-links.yml) | Run the documentation link check in GitHub Actions. |
 | [plugin.json](.claude-plugin/plugin.json) | Claude Code plugin manifest: name, version, icon, and the evaluation directory. |
+| [marketplace.json](.claude-plugin/marketplace.json) | Lists the plugin so Claude Code can install it from this repository. |
 | [check_doc_links.py](scripts/check_doc_links.py) | Check local links and assets in Markdown and anchors in linked Markdown and HTML files. |
 
 ## Commands
