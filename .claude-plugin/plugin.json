@@ -1,0 +1,13 @@
+{
+  "name": "frontanchor",
+  "version": "0.1.0",
+  "description": "Reference-driven frontend design instructions for AI agents, with the anchor-brainstorm command.",
+  "author": {
+    "name": "HollowIRL"
+  },
+  "repository": "https://github.com/HollowIRL/frontanchor",
+  "experimental": {
+    "evals": "tests"
+  },
+  "icon": "./assets/logos/StaticIcon.png"
+}

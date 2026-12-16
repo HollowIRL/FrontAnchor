@@ -20,11 +20,12 @@ The tables in this document are the file-level inventory for the current revisio
 | [TransparentIcon.png](assets/logos/TransparentIcon.png) | Icon with a transparent background. |
 | [Animated banner](assets/logos/AnimatedBanner.gif) | Project branding. |
 | [docs-links.yml](.github/workflows/docs-links.yml) | Run the documentation link check in GitHub Actions. |
+| [plugin.json](.claude-plugin/plugin.json) | Claude Code plugin manifest: name, version, icon, and the evaluation directory. |
 | [check_doc_links.py](scripts/check_doc_links.py) | Check local links and assets in Markdown and anchors in linked Markdown and HTML files. |
 
 ## Commands
 
-`commands/` holds one Markdown instruction file per user-invoked command. Each file defines its trigger, inputs, procedure, and expected output. The files can be provided directly as instructions to another LLM or invoked through [SKILL.md](SKILL.md). Custom command registration depends on the host.
+`commands/` holds one Markdown instruction file per user-invoked command. Each file defines its trigger, inputs, procedure, and expected output. The files can be provided directly as instructions to another LLM or invoked through [SKILL.md](SKILL.md). Custom command registration depends on the host. As a Claude Code plugin, each file is registered as `/frontanchor:<file name>`.
 
 | File | Responsibility | Status |
 | --- | --- | --- |
@@ -129,11 +130,11 @@ Personal preferences are suitable for local copies or forks. Changes proposed fo
 
 | Path | Responsibility | Status |
 | --- | --- | --- |
-| `tests/` | Store comparative evaluation prompts, procedures, and reproducible results. | Planned |
+| [tests/](tests/README.md) | Comparative evaluation cases for `claude plugin eval`, run with and without the plugin. | Available draft, no recorded results |
 | `LICENSE` | Record the project's licensing terms once selected. | Pending decision |
 
-Comparative tests are planned to evaluate interfaces generated with and without FrontAnchor, under comparable prompts, models, and tool access. They will help identify whether a change improves the result or merely introduces another recurring style.
+Comparative tests evaluate interfaces generated with and without FrontAnchor, under comparable prompts, models, and tool access. They will help identify whether a change improves the result or merely introduces another recurring style.
 
-The repository is a working specification. Installability and comparative effectiveness are pending verification.
+The repository is a working specification. The plugin manifest passes `claude plugin validate`. Comparative effectiveness is pending recorded evaluation results.
 
 The project-wide contribution policy remains a maintainer decision.

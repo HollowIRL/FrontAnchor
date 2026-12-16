@@ -71,7 +71,8 @@ The [classification guide](references/workflow/classification.md) explains how t
 | Available command | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) (draft) |
 | Available workflows | [Research](references/workflow/research.md), [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) (drafts) |
 | Available CI | [Documentation link check](.github/workflows/docs-links.yml) |
-| Planned | Comparative evaluations (`tests/`) |
+| Available evaluations | [Comparative eval cases](tests/README.md) for `claude plugin eval` (no recorded results) |
+| Available plugin manifest | [plugin.json](.claude-plugin/plugin.json) for installing FrontAnchor as a Claude Code plugin |
 | Pending decision | Project license (`LICENSE`) |
 
 Start with [SKILL.md](SKILL.md) and keep `commands/` and `references/` beside it. The agent follows the applicable procedures even when the request specifies only what the interface must do. It selects profiles by user task and reads the rules that affect the work.
@@ -99,7 +100,8 @@ Type `/anchor-brainstorm` to compare five directions, from Radical to Subtle. Ad
 
 | Where you use it | How to invoke it |
 | --- | --- |
-| Agent with FrontAnchor loaded | Type `/anchor-brainstorm` in the request. |
+| Claude Code with the FrontAnchor plugin | Type `/frontanchor:anchor-brainstorm`, followed by any target or theme. |
+| Other agent with FrontAnchor loaded | Type `/anchor-brainstorm` in the request. |
 | Chat or API with another LLM | Attach or paste the command Markdown as instructions, supply relevant project context, and include `/anchor-brainstorm` in the request. If the interface intercepts slash commands, ask it to run the command described in the document. |
 | Host with custom command registration | Register the Markdown or its contents using the host's command mechanism. Use that host's invocation format. |
 
@@ -137,7 +139,7 @@ The intended test process compares interfaces generated from the same requests, 
 
 Evaluations should consider visual coherence, fit to the task, usability, preservation of user preferences, accessibility, and the quality of the agent's reference research. Repeated generations and reviews without identifying which version produced them can help distinguish consistent improvements from individual preferences.
 
-The repository documents the intended behavior. Comparative effectiveness remains unverified.
+The [evaluation cases](tests/README.md) run these comparisons with `claude plugin eval .`. No results have been recorded yet, so comparative effectiveness remains unverified.
 
 Feedback on individual rules, examples of generated interfaces, and cases where the instructions produce poor results are useful contributions at this stage.
 
