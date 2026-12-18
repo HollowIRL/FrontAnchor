@@ -49,10 +49,10 @@ The files in `references/rules/` cover individual aspects of interface design. E
 
 | Available draft | Responsibility |
 | --- | --- |
-| [copywriting.md](references/rules/copywriting.md) | Specific, natural, accurate interface text, including labels and error messages. |
+| [copywriting.md](references/rules/copywriting.md) | Specific, natural, accurate interface text, including labels, error messages, and copied or exported text. |
 | [colors.md](references/rules/colors.md) | Palettes, color roles, and consistency. |
 | [typography.md](references/rules/typography.md) | Typeface selection, text scales, weights, and hierarchy. |
-| [layout.md](references/rules/layout.md) | Composition, relationships between elements, and when to label a sequence. |
+| [layout.md](references/rules/layout.md) | Composition, section purpose, relationships between elements, and when to label a sequence. |
 | [components.md](references/rules/components.md) | Component selection, grouping, equivalent styles, and accurate link destinations. |
 | [spacing.md](references/rules/spacing.md) | Alignment, proximity, and information density. |
 | [imagery.md](references/rules/imagery.md) | Purposeful and authorized visual assets. |
@@ -78,7 +78,7 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 | [consultation.md](references/workflow/consultation.md) | Ask the user about personal preferences that could change the direction, and respect explicit delegation. | Available draft |
 | [comparison.md](references/workflow/comparison.md) | Compare viable design alternatives under shared conditions, then record the choice, trade-off, or evidence gap. | Available draft |
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
-| [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
+| [audit.md](references/workflow/audit.md) | Check expected task outcomes and relevant return paths, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
 | [SKILL.md](SKILL.md) | Route each request from scope and priorities through profile and rule selection, research, comparison, the design brief, and verification as applicable. | Available draft |
 
 The research module distinguishes internal knowledge from evidence obtained through documentation, screenshots, or direct interface inspection. The priority module explains how to use that evidence without overriding explicit user decisions, established identity, or essential constraints.

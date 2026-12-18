@@ -64,6 +64,8 @@ Promotional interfaces may have an expressive voice when supported by an identit
 
 Compare affected text with actual behavior and source facts. Check task-specific wording, consistency, and fit, including relevant buttons and states. Did the edit remove clichés or merely replace them with synonyms? Replace remaining generic claims with supported details or remove them.
 
+When a change affects text users copy or export, read the resulting text on its own. Check that it carries the facts, conditions, and status the recipient needs. For example, a copied appointment request should state the requested time and whether confirmation is pending.
+
 ## Reference
 
 - [Wikipedia — Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), a reference from the original rule; use it as a resource for reviewing writing, not as an authorship detector.

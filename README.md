@@ -12,7 +12,7 @@ Without specific direction, agents often return the same layouts, oversized head
 - **Research before deciding.** When a new interface or redesign leaves significant visual decisions open, the agent must inspect relevant real interfaces with the tools it has. It records what it actually observed, never presents memory as research, and closes the search once the requested decisions have evidence or a documented fallback.
 - **Respect the project and its author.** Explicit user choices and the existing identity come first. When an interface depends on personal taste the user has not shared, the agent asks a few plain-language questions instead of guessing, and it treats "bolder" as a reason to rethink the concept rather than to add effects. Accessibility, factual accuracy, and asset permissions stay binding throughout.
 - **Compare consequential alternatives.** When different approaches could materially change an open design decision, the agent compares the relevant view or interaction under the same conditions.
-- **Check the result.** The agent reviews its work against a catalog of recurring generic patterns, renders and inspects the interface when tools permit, and reports what it could not verify.
+- **Check the result.** When tools permit, the agent inspects the rendered interface and checks affected flows through the outcome and any return to the previous view. It reviews recurring generic patterns and reports what it could not verify.
 
 ## Install and use
 
@@ -77,7 +77,7 @@ flowchart TD
 
 - **Workflows:** [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [research](references/workflow/research.md), [consultation](references/workflow/consultation.md), [design comparison](references/workflow/comparison.md), [design brief](references/workflow/design-brief.md), and [interface audit](references/workflow/audit.md).
 - **Profiles:** ten design guides selected by the user's task. The [classification catalog](references/workflow/classification.md#select-by-the-primary-task) gives one line per profile and links to its guide.
-- **Rules:** fourteen topic modules. The [rule selector](references/workflow/classification.md#select-rules-by-what-changes) matches topics to decisions and their effects. Every new interface or redesign uses the [anti-patterns catalog](references/rules/anti-patterns.md).
+- **Rules:** fourteen topic modules, including [section purpose](references/rules/layout.md#section-purpose) and [copywriting checks for copied or exported text](references/rules/copywriting.md#validation). The [rule selector](references/workflow/classification.md#select-rules-by-what-changes) matches topics to decisions and their effects. Every new interface or redesign uses the [anti-patterns catalog](references/rules/anti-patterns.md).
 
 [ARCHITECTURE.md](ARCHITECTURE.md) has the full inventory, each module's responsibility, and how to customize a personal copy.
 

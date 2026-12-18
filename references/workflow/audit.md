@@ -12,10 +12,12 @@ If inspection reveals an additional effect of the change, consult the [rule for 
 
 ## Inspect and resolve
 
-1. When authorized tools permit, render and inspect the affected views at relevant sizes and states. Exercise the affected interactions through their outcomes. Compare observations with expectations.
+1. When authorized tools permit, render and inspect the affected views at relevant sizes and states. Exercise the affected interactions through their outcomes. When a flow has a return path, exercise it and verify the expected state and focus. Compare observations with expectations.
 2. If a check is blocked, try another authorized method where available. Review accessible code or supplied materials and identify what remains unverified. Do not claim visual inspection from code alone or infer working interactions from a screenshot.
 3. For each material discrepancy, identify where and when it occurs, the observed result, and its effect on the user. Prioritize findings by impact. Separate defects from preferences.
 4. When a material finding has competing corrections, follow the [comparison trigger](comparison.md#when-comparison-is-required). During implementation, fix issues within scope and rerun checks affected by each fix. Report material issues outside scope separately. For a review, pair findings with actionable recommendations.
+
+**Hypothetical example.** Open a ticket's detail panel from a filtered queue and check that it shows the selected ticket. Close it and verify that the queue still has the same filters and keyboard focus returns to the control that opened the panel.
 
 ## Final checklist
 

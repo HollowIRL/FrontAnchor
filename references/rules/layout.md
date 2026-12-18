@@ -12,6 +12,10 @@ Page structure, navigation, grids, main regions, panels, forms, flows, and actio
 
 Use primary and secondary tasks, reading order, frequency of use, and required content to choose regions and expansion behavior. Inspect structural relationships and proportions in available references. Validate with realistic content and states before refining decoration.
 
+### Section purpose
+
+For each content section you add or reorganize, ask what the visitor learns, decides, or does there. Give each section a distinct purpose supported by the actual content. Combine sections that repeat the same answer for the same audience and need.
+
 ## Mandatory rules
 
 - Preserve existing navigation, page patterns, and behavior within the scope defined by [priority.md](../workflow/priority.md).
