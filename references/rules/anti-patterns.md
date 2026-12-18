@@ -44,6 +44,8 @@ Use this index to review visual direction, implementation, and rendered results 
 
 Treat these signs as prompts for review under [priority.md](../workflow/priority.md). Judge the result by purpose, coherence, and evidence. Arbitrary counts and prescribed styles, including minimalism or editorial layouts, can turn the review itself into a formula.
 
+Apply this catalog to the proposed or delivered interface. During [research](../workflow/research.md#select-and-adapt-references), assess a source's relevance and retain observations that can inform the project.
+
 ## Validation
 
 Review dominant choices against the project, request, or observed references. Resolve warning signs in context. For cumulative motion, use [motion.md](motion.md).

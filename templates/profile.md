@@ -1,10 +1,6 @@
 # [Profile name] interfaces
 
-> Copy this template to a new file under `references/profiles/`. Replace the prompts and remove this note. Register the new profile in the classification catalog. Keep shared instructions in the rules and workflows that own them.
-
-## Scope
-
-[Use the catalog to define the primary task. Keep this section only for additional guidance on mixed or ambiguous areas.]
+> Copy this template to `references/profiles/`. Register it in the [classification catalog](../references/workflow/classification.md#select-by-the-primary-task) with one task sentence and a link to the guide. Start the guide with design guidance. Add one sentence on scope only if it clarifies a boundary that affects the design. Replace the prompts and remove this note. Keep shared instructions in their rules and workflows.
 
 ## Contextual priorities
 

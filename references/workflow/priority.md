@@ -24,6 +24,8 @@ If an explicit requirement conflicts with an essential constraint, seek a compat
 | 5 | [Universal design rules](../rules/) | Apply relevant procedures, defaults, warning signs, and checks. Essential constraints and mandatory procedures remain binding throughout. |
 | 6 | Internal aesthetic judgment | Fill remaining gaps with coherent, reversible choices. Mark significant ungrounded choices as provisional. |
 
+Use contextual defaults for choices that rely on internal judgment. A relevant observation can justify departing from a default when the adaptation fits the authorized scope, project identity, and user task. Essential constraints and mandatory requirements still apply.
+
 Classify each consequential decision as explicit, established, delegated, or unresolved. Treat uncertain facts, permissions, and business rules as unknown. Missing preferences are unresolved, not delegated: only an explicit statement delegates consequential expressive decisions. Use [consultation.md](consultation.md) when they could change the direction. A broad preference such as “make it modern” leaves existing conventions and scope in force. Evaluate [warning signs](../rules/anti-patterns.md) and defaults in context.
 
 ## Resolve and verify

@@ -21,6 +21,14 @@ When the trigger applies, you must perform the procedure below with available, a
 4. Record the task each observation helps address, its fit, and what to adapt or discard. Consolidate compatible principles into one direction that fits the project. Preserve explicit requirements and project identity.
 5. Summarize consulted sources, their influence, and material limitations. Keep the detailed record in the working context and persist it only when authorized and useful.
 
+## Select and adapt references
+
+Select sources by relevance and what you can verify. Do not discard a relevant source or useful observation solely because the source uses a flagged pattern or departs from a contextual default. Record useful aspects and limitations separately.
+
+When adapting a treatment, explain what you observed and why it serves this project's task or identity. Follow the [priority order](priority.md) and apply the [anti-patterns review](../rules/anti-patterns.md) to the proposed design. Preserve essential constraints and mandatory requirements.
+
+**Hypothetical example.** A festival site uses a purple gradient to distinguish its evening program. Some text over the gradient is hard to read. Study how color separates the programs and adapt that relationship to the target festival's identity. Check contrast on the resulting page.
+
 ## Evidence levels
 
 | Level | Access | Supports |

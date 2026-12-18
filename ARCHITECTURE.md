@@ -72,7 +72,7 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 
 | File | Responsibility | Status |
 | --- | --- | --- |
-| [research.md](references/workflow/research.md) | Require reference research when the trigger applies and define the evidence fallback. | Available draft |
+| [research.md](references/workflow/research.md) | Define the research trigger, source selection, adaptation, and evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
 | [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
 | [consultation.md](references/workflow/consultation.md) | Ask the user about personal preferences that could change the direction, and respect explicit delegation. | Available draft |
@@ -84,24 +84,24 @@ The research module distinguishes internal knowledge from evidence obtained thro
 
 ## Design profiles
 
-| File | Primary task | Status |
-| --- | --- | --- |
-| [commercial.md](references/profiles/commercial.md) | Evaluate an offer or take a commercial next step. | Available draft |
-| [operational.md](references/profiles/operational.md) | Manage recurring work, records, and queues. | Available draft |
-| [technical.md](references/profiles/technical.md) | Inspect, configure, calculate, model, or diagnose with specialized tools. | Available draft |
-| [institutional.md](references/profiles/institutional.md) | Find authoritative information or access an organization's services. | Available draft |
-| [ecommerce.md](references/profiles/ecommerce.md) | Discover, compare, select, and purchase products or services. | Available draft |
-| [editorial.md](references/profiles/editorial.md) | Read or discover authored content. | Available draft |
-| [portfolio.md](references/profiles/portfolio.md) | Evaluate a person's or team's work. | Available draft |
-| [documentation.md](references/profiles/documentation.md) | Learn a procedure, consult a reference, or troubleshoot. | Available draft |
-| [entertainment.md](references/profiles/entertainment.md) | Play, watch, listen, or discover content for enjoyment. | Available draft |
-| [community.md](references/profiles/community.md) | Participate in discussion, share work, or interact with members. | Available draft |
+Select by task using the [one-line classification catalog](references/workflow/classification.md#select-by-the-primary-task). Open the selected guide for design decisions such as retaining filters across record views in an operational tool.
 
-Profiles describe decisions specific to the primary task, such as retaining filters across record views in an operational tool. [Classification](references/workflow/classification.md) routes the task to relevant profiles and universal rules. [Priority](references/workflow/priority.md) governs constraints and conflicts, and [research](references/workflow/research.md) governs reference work. Keep shared instructions in those modules.
+| Guide | Status |
+| --- | --- |
+| [commercial.md](references/profiles/commercial.md) | Available draft |
+| [operational.md](references/profiles/operational.md) | Available draft |
+| [technical.md](references/profiles/technical.md) | Available draft |
+| [institutional.md](references/profiles/institutional.md) | Available draft |
+| [ecommerce.md](references/profiles/ecommerce.md) | Available draft |
+| [editorial.md](references/profiles/editorial.md) | Available draft |
+| [portfolio.md](references/profiles/portfolio.md) | Available draft |
+| [documentation.md](references/profiles/documentation.md) | Available draft |
+| [entertainment.md](references/profiles/entertainment.md) | Available draft |
+| [community.md](references/profiles/community.md) | Available draft |
 
 ## How the modules fit together
 
-Start with [SKILL.md](SKILL.md) and keep the relative paths between `commands/` and `references/` intact. The [classification catalog](references/workflow/classification.md#select-by-the-primary-task) governs profile selection, including local additions. The entry point illustrates how tasks within one product can use different profiles.
+Start with [SKILL.md](SKILL.md) and keep the relative paths between `commands/` and `references/` intact. The classification catalog covers built-in profiles and local additions.
 
 1. Read [priority](references/workflow/priority.md) and [classification](references/workflow/classification.md). Apply the priorities and [required routing](references/workflow/classification.md#required-routing) throughout.
 2. Inspect the request and project. Classify each affected area and load the applicable profiles and rules. For every new interface or redesign, load [anti-patterns](references/rules/anti-patterns.md) before choosing the direction.
@@ -138,7 +138,7 @@ Personal preferences are suitable for local copies or forks. Changes proposed fo
 
 1. Identify the primary user task and the design decisions that need guidance beyond the existing profiles.
 2. Copy [the template](templates/profile.md) into `references/profiles/` under a unique, lowercase filename. Separate contextual defaults from binding requirements. Include only checks triggered by a domain-specific change.
-3. Add a row in the [classification catalog](references/workflow/classification.md) linking to the new file and stating when to select it. Routing currently uses this catalog. Update the inventories in [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [AGENTS.md](AGENTS.md) in the same patch.
+3. Add one task sentence and a link to the guide in the [classification catalog](references/workflow/classification.md#select-by-the-primary-task). Update the inventories in [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [AGENTS.md](AGENTS.md) in the same patch.
 4. Walk through a task that fits the profile and one that fits a neighboring profile. For a mixed interface, identify the area to which the new guidance applies.
 
 ## Evaluation and current limitations

@@ -19,13 +19,7 @@ Make delegated design choices without requiring the user to specify a style. Whe
 
 ## 2. Load the applicable guidance
 
-Select profiles by task from the classification catalog, including local additions. Load only the profiles relevant to each area. Reuse established context for narrow edits. These hypothetical examples illustrate mixed products.
-
-| Product | Tasks and profiles |
-| --- | --- |
-| Studio site | [Assess past work](references/profiles/portfolio.md), [evaluate an offer](references/profiles/commercial.md), [buy a product](references/profiles/ecommerce.md) |
-| Service portal | [Find official requirements](references/profiles/institutional.md), [process applications](references/profiles/operational.md), [analyze measurements](references/profiles/technical.md) |
-| Learning platform | [Read articles](references/profiles/editorial.md), [follow a procedure](references/profiles/documentation.md), [watch a video](references/profiles/entertainment.md), [join a discussion](references/profiles/community.md) |
+Select each area's profile by its task using the [one-line catalog](references/workflow/classification.md#select-by-the-primary-task), including local additions. Open only the selected guides. Reuse established context for narrow edits.
 
 For **every new interface or redesign**, you must load [anti-patterns](references/rules/anti-patterns.md) before choosing a direction and apply it during the audit. Judge warning signs in context. For local corrections, consult only relevant signs.
 
@@ -50,6 +44,8 @@ Apply [accessibility](references/rules/accessibility.md) throughout. Load the ru
 Evaluate the [research trigger](references/workflow/research.md) independently of the profile. For a new interface or substantial redesign, research is mandatory when a significant visual or interaction decision remains open. For a local edit, limit research to significant gaps affecting it or explicit requests.
 
 Complete required or requested research **before** settling or implementing the affected choices. Inspect real references with authorized tools. Apply the evidence and reuse rules to supplied references too. Do not invent observations. If evidence is insufficient, follow the research fallback and mark unsupported choices provisional.
+
+Select references by relevance and evidence. Use the [adaptation guidance](references/workflow/research.md#select-and-adapt-references) to judge observed treatments in the target project.
 
 Before implementation, prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Use a short note for local corrections within established conventions. Keep the record in working context unless saving is authorized and useful.
 

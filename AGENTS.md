@@ -17,7 +17,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | Area | Available in this revision | Planned |
 | --- | --- | --- |
 | Universal rules and checks | [Rule inventory](ARCHITECTURE.md#universal-rules) for topic guidance and [anti-pattern catalog](references/rules/anti-patterns.md) for concrete review examples | — |
-| Contextual guidance | Ten [profiles](ARCHITECTURE.md#design-profiles) and the [profile template](templates/profile.md) | — |
+| Contextual guidance | [One-line catalog](references/workflow/classification.md#select-by-the-primary-task), ten [profile guides](ARCHITECTURE.md#design-profiles), and the [profile template](templates/profile.md) | — |
 | Decision procedures | Research, priority, classification, and consultation [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
 | User-invoked commands | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) under `commands/` | — |
 | Entry point and evaluation | [SKILL.md](SKILL.md) for task routing, [plugin manifest](.claude-plugin/plugin.json), [marketplace manifest](.claude-plugin/marketplace.json), and [evaluation cases](tests/README.md) | — |
@@ -38,6 +38,7 @@ Link available files and list planned paths as plain text or inline code. Base a
 - Preserve the distinction between essential constraints, mandatory procedures, contextual defaults, warnings, and justified exceptions in `priority.md`.
 - Do not weaken an instruction accidentally by changing its wording. When shortening a rule, preserve its trigger, force, exceptions, and any example needed to recognize a violation.
 - Keep applicable workflow steps mandatory. Preserve the [research trigger and fallback](references/workflow/research.md) in the instructions and documentation. Describe external evidence only at the level actually observed.
+- Preserve the distinction between [selecting sources and evaluating adaptations](references/workflow/research.md#select-and-adapt-references). Apply contextual review criteria to the proposed interface.
 - Keep user intent and existing project identity within the authorized scope. Do not turn an inferred preference into an explicit requirement or broaden a local edit into a redesign.
 - Preserve factual accuracy, required functionality, applicable accessibility requirements, privacy, security, and asset authorization. Changes to shared defaults must not silently bypass these constraints.
 - Treat recurring AI-associated patterns as diagnostic signals where the existing modules do so. A card, gradient, icon, or decorative marker may be appropriate for a specific context. Do not turn a warning into an absolute ban without an explicit, justified change.
