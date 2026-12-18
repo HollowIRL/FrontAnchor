@@ -29,7 +29,7 @@ Evaluate the [research trigger](references/workflow/research.md) independently o
 
 Complete required or requested research **before** settling or implementing the affected choices. Inspect real references with authorized tools. Apply the evidence and reuse rules to supplied references too. Do not invent observations. If evidence is insufficient, follow the research fallback and mark unsupported choices provisional.
 
-Select references by relevance and evidence. Use the [adaptation guidance](references/workflow/research.md#select-and-adapt-references) to judge observed treatments in the target project.
+List the open decisions that research can inform and use the [stop condition](references/workflow/research.md#when-to-stop) to close them as evidence supports the requested deliverable. Use the [adaptation guidance](references/workflow/research.md#select-and-adapt-references) to judge observed treatments in the target project.
 
 Before implementation, prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Use a short note for local corrections within established conventions. Keep the record in working context unless saving is authorized and useful.
 

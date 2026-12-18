@@ -9,7 +9,7 @@ It is for developers who can describe what an application should do but not how 
 Without specific direction, agents often return the same layouts, oversized headings, decorative gradients, nested cards, and generic marketing copy, whatever the application is for. FrontAnchor gives the agent a procedure instead of a house style:
 
 - **Classify the task.** The agent identifies what users need to do on each page and loads guidance for that kind of interface, such as an operational queue, a product landing page, or documentation.
-- **Research before deciding.** When a new interface or redesign leaves significant visual decisions open, the agent must inspect relevant real interfaces with the tools it has. It records what it actually observed, never presents memory as research, and explains how useful ideas fit the project.
+- **Research before deciding.** When a new interface or redesign leaves significant visual decisions open, the agent must inspect relevant real interfaces with the tools it has. It records what it actually observed, never presents memory as research, and closes the search once the requested decisions have evidence or a documented fallback.
 - **Respect the project and its author.** Explicit user choices and the existing identity come first. When an interface depends on personal taste the user has not shared, the agent asks a few plain-language questions instead of guessing, and it treats "bolder" as a reason to rethink the concept rather than to add effects. Accessibility, factual accuracy, and asset permissions stay binding throughout.
 - **Check the result.** The agent reviews its work against a catalog of recurring generic patterns, renders and inspects the interface when tools permit, and reports what it could not verify.
 

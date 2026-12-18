@@ -12,7 +12,7 @@ Start with the [classification](classification.md) for the area. Complete any re
 | Constraints | Explicit requirements, established conventions, and relevant rules or exceptions. Point to their sources. |
 | Preferences | Stated preferences, explicitly delegated decisions, and assumptions made where preferences remain unknown. See [consultation.md](consultation.md). |
 | Direction | Consequential choices about structure, identity, or interaction. Give a short reason and an observable result for each. For expressive choices, record the grounds they derive from under [expression.md](../rules/expression.md). |
-| Evidence | Research trigger outcome and the basis for each delegated choice. For consulted references, link the source or research record and identify the observation, evidence level, and influence. |
+| Evidence | Research trigger outcome and the basis for each delegated choice. Reuse the research record by linking to the observation, evidence level, and influence. Include those details here when they have no existing record. |
 | Open decisions | Mark provisional choices and what would resolve them. Identify blocked decisions and the work that depends on them. |
 
 Use [priority.md](priority.md) to resolve conflicts. Continue independent work while a decision is blocked. Apply the direction within scope and compare the result with the intended outcomes during the [interface audit](audit.md). Keep expected outcomes distinct from observed results.

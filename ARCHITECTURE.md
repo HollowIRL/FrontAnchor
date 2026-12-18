@@ -72,7 +72,7 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 
 | File | Responsibility | Status |
 | --- | --- | --- |
-| [research.md](references/workflow/research.md) | Define the research trigger, source selection, adaptation, and evidence fallback. | Available draft |
+| [research.md](references/workflow/research.md) | Define the trigger, source selection, adaptation, stop condition by decision, and evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
 | [classification.md](references/workflow/classification.md) | Select profiles by task and topic rules by the change and its effects. | Available draft |
 | [consultation.md](references/workflow/consultation.md) | Ask the user about personal preferences that could change the direction, and respect explicit delegation. | Available draft |
