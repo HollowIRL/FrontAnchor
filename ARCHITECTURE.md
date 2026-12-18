@@ -74,7 +74,7 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 | --- | --- | --- |
 | [research.md](references/workflow/research.md) | Define the research trigger, source selection, adaptation, and evidence fallback. | Available draft |
 | [priority.md](references/workflow/priority.md) | Resolve conflicting instructions while preserving essential constraints and the authorized scope of work. | Available draft |
-| [classification.md](references/workflow/classification.md) | Classify the primary task and require applicable routing and validation steps. | Available draft |
+| [classification.md](references/workflow/classification.md) | Select profiles by task and topic rules by the change and its effects. | Available draft |
 | [consultation.md](references/workflow/consultation.md) | Ask the user about personal preferences that could change the direction, and respect explicit delegation. | Available draft |
 | [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
 | [audit.md](references/workflow/audit.md) | Inspect the interface against expected outcomes, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
@@ -104,7 +104,7 @@ Select by task using the [one-line classification catalog](references/workflow/c
 Start with [SKILL.md](SKILL.md) and keep the relative paths between `commands/` and `references/` intact. The classification catalog covers built-in profiles and local additions.
 
 1. Read [priority](references/workflow/priority.md) and [classification](references/workflow/classification.md). Apply the priorities and [required routing](references/workflow/classification.md#required-routing) throughout.
-2. Inspect the request and project. Classify each affected area and load the applicable profiles and rules. For every new interface or redesign, load [anti-patterns](references/rules/anti-patterns.md) before choosing the direction.
+2. Inspect the request and project. Classify each affected area and load the selected profiles and [rules for the decisions in scope](references/workflow/classification.md#select-rules-by-what-changes). For every new interface or redesign, load [anti-patterns](references/rules/anti-patterns.md) before choosing the direction.
 3. Evaluate the research trigger. Complete required research for the affected decisions or follow its evidence fallback.
 4. Prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Keep local notes short.
 5. For a proposal alone, deliver the direction. Implement authorized changes or proceed directly to the audit for a review.

@@ -16,7 +16,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 
 | Area | Available in this revision | Planned |
 | --- | --- | --- |
-| Universal rules and checks | [Rule inventory](ARCHITECTURE.md#universal-rules) for topic guidance and [anti-pattern catalog](references/rules/anti-patterns.md) for concrete review examples | — |
+| Universal rules and checks | [Rule selector](references/workflow/classification.md#select-rules-by-what-changes), [topic inventory](ARCHITECTURE.md#universal-rules), and [anti-pattern catalog](references/rules/anti-patterns.md) | — |
 | Contextual guidance | [One-line catalog](references/workflow/classification.md#select-by-the-primary-task), ten [profile guides](ARCHITECTURE.md#design-profiles), and the [profile template](templates/profile.md) | — |
 | Decision procedures | Research, priority, classification, and consultation [workflows](ARCHITECTURE.md#workflow), [design brief](references/workflow/design-brief.md), and [interface audit with final checklist](references/workflow/audit.md) | — |
 | User-invoked commands | [`/anchor-brainstorm`](commands/anchor-brainstorm.md) under `commands/` | — |

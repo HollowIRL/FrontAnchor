@@ -21,23 +21,7 @@ Make delegated design choices without requiring the user to specify a style. Whe
 
 Select each area's profile by its task using the [one-line catalog](references/workflow/classification.md#select-by-the-primary-task), including local additions. Open only the selected guides. Reuse established context for narrow edits.
 
-For **every new interface or redesign**, you must load [anti-patterns](references/rules/anti-patterns.md) before choosing a direction and apply it during the audit. Judge warning signs in context. For local corrections, consult only relevant signs.
-
-Apply [accessibility](references/rules/accessibility.md) throughout. Load the rules for all affected decisions, including effects on surrounding content.
-
-| Decision | Required rule |
-| --- | --- |
-| Structure, navigation, hierarchy | [Layout](references/rules/layout.md) |
-| Grouping, alignment, density | [Spacing](references/rules/spacing.md) |
-| Reflow, zoom, input modes | [Responsive design](references/rules/responsive.md) |
-| Controls, containers, states | [Components](references/rules/components.md) |
-| Labels, messages, claims | [Copywriting](references/rules/copywriting.md) |
-| Fonts, type scale, legibility | [Typography](references/rules/typography.md) |
-| Palette, contrast, semantic roles | [Colors](references/rules/colors.md) |
-| Symbols, markers, icon-only actions | [Iconography](references/rules/iconography.md) |
-| Images, illustrations, asset permissions | [Imagery](references/rules/imagery.md) |
-| Animation, transitions, hover effects | [Motion](references/rules/motion.md) |
-| Identity, atmosphere, signature treatments | [Expression](references/rules/expression.md) |
+Use [rule selection](references/workflow/classification.md#select-rules-by-what-changes) to load the rules for the decisions in scope and their affected behavior. Open further rules when inspection or the audit reveals a relevant effect. Follow the required reading for new interfaces and redesigns.
 
 ## 3. Ground the direction
 

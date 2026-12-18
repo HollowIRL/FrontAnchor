@@ -8,6 +8,8 @@ Use the request, established behavior, and any [design brief or local note](desi
 
 Apply the [validation criteria](../rules/validation.md) across active profiles. Reuse evidence that still covers the same behavior and conditions. For every new interface or redesign, assess [anti-patterns](../rules/anti-patterns.md) in context. Where the work made consequential expressive decisions, apply the substitution, removal, and specificity diagnostics in [expression.md](../rules/expression.md#validation). For local corrections, limit review to the affected behavior and relevant regressions.
 
+If inspection reveals an additional effect of the change, consult the [rule for that effect](classification.md#select-rules-by-what-changes) and recheck it.
+
 ## Inspect and resolve
 
 1. When authorized tools permit, render and inspect the affected views at relevant sizes and states. Exercise the affected interactions through their outcomes. Compare observations with expectations.

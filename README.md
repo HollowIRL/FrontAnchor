@@ -76,7 +76,7 @@ flowchart TD
 
 - **Workflows:** [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [research](references/workflow/research.md), [consultation](references/workflow/consultation.md), [design brief](references/workflow/design-brief.md), and [interface audit](references/workflow/audit.md).
 - **Profiles:** ten design guides selected by the user's task. The [classification catalog](references/workflow/classification.md#select-by-the-primary-task) gives one line per profile and links to its guide.
-- **Rules:** fourteen topic modules, including [copywriting](references/rules/copywriting.md), [colors](references/rules/colors.md), [grounded expression](references/rules/expression.md), [accessibility](references/rules/accessibility.md), and the [anti-patterns catalog](references/rules/anti-patterns.md) required for every new interface or redesign.
+- **Rules:** fourteen topic modules. The [rule selector](references/workflow/classification.md#select-rules-by-what-changes) matches topics to decisions and their effects. Every new interface or redesign uses the [anti-patterns catalog](references/rules/anti-patterns.md).
 
 [ARCHITECTURE.md](ARCHITECTURE.md) has the full inventory, each module's responsibility, and how to customize a personal copy.
 
