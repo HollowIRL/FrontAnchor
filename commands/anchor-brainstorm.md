@@ -30,6 +30,8 @@ Use the standalone guidance for affected decisions when a linked module is unava
 
 By default, present one distinct proposal per level in descending order. Scale each level to the authorized area. Follow a requested intensity or count. For a centered treatment, focus on Refined or Subtle according to the requested scope.
 
+With FrontAnchor available, use the [comparison workflow](../references/workflow/comparison.md) to assess the proposals against the same relevant outcomes. Keep this command's level and count rules and stay within the scope of the proposal.
+
 | Level | Design departure |
 | --- | --- |
 | 05 Radical | Rethink the core concept or interaction model for the area. Show how the primary task would work and what a transition would require. |

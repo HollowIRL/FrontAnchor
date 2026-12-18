@@ -64,7 +64,7 @@ Carry out each applicable step as part of the task. Follow [priority.md](priorit
 
 1. Classify the affected area from the catalog. Load the selected guides and use [rule selection](#select-rules-by-what-changes). Treat profile priorities as contextual defaults unless a requirement is stated. If a selected guide is unavailable, use its task description and the available rules. Report the gap when it affects the result.
 2. Identify which decisions the request, supplied references, and existing project settle. Assess how much the identity depends on the user's personal preferences and follow [consultation.md](consultation.md) when its trigger applies. Evaluate the [research trigger](research.md) for consequential decisions that remain delegated. When it applies, carry out the research before deciding or implementing the affected design. Use the profile to focus the search and follow the research fallback if access or evidence is insufficient.
-3. Consolidate significant decisions in the [design brief](design-brief.md) as its scope requires. For local corrections, keep the short note described there. Revisit classification if the task, scope, or interpretation materially changes.
+3. Follow the [comparison workflow](comparison.md#when-comparison-is-required) when its trigger applies. Consolidate significant decisions in the [design brief](design-brief.md) as its scope requires. For local corrections, keep the short note described there. Revisit classification if the task, scope, or interpretation materially changes.
 4. Implement authorized changes. For interface changes and review requests, you must complete the [audit](audit.md) before delivery. Report material gaps, limits, and provisional decisions.
 
 ## Validation

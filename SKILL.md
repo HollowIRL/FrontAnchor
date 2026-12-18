@@ -31,6 +31,8 @@ Complete required or requested research **before** settling or implementing the 
 
 List the open decisions that research can inform and use the [stop condition](references/workflow/research.md#when-to-stop) to close them as evidence supports the requested deliverable. Use the [adaptation guidance](references/workflow/research.md#select-and-adapt-references) to judge observed treatments in the target project.
 
+Use [comparison](references/workflow/comparison.md) when alternatives are requested or viable options could materially change an open decision's outcome.
+
 Before implementation, prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Use a short note for local corrections within established conventions. Keep the record in working context unless saving is authorized and useful.
 
 ## 4. Act within scope
