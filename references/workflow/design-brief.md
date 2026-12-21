@@ -32,3 +32,7 @@ On resuming work, compare relevant entries with the current request, implementat
 ## Hypothetical example
 
 A support team needs to return from a ticket to its filtered queue. The operational profile applies. The existing list already stores filters in the URL, so reuse that convention for the return link. The expected result is the same filtered list after viewing a ticket. Scroll restoration remains open pending confirmation of router support.
+
+## Presenting a broad decision
+
+For a broad change, present short blocks for the problem and evidence, open decision, viable alternatives and consequences, and any choice still needed. Scale to the task: do not add approval gates or a full specification to a local correction. An explicit user choice prevails; distinguish proposed from approved and observed from expected. Resolve conflicts through priority.md.

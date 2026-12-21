@@ -18,3 +18,7 @@ Stop once the evidence supports a choice, shows a material trade-off for the use
 ## Hypothetical example
 
 A showcase changes the entire page when visitors select a business. Compare a selector that stays visible with one that collapses after selection. In the same narrow view, select a demo and switch to another. Check whether the active business remains identifiable and how visitors reach the next choice. If you only compared static sketches, describe the expected behavior and leave operation unverified.
+
+## Scalable comparison record
+
+For each direction, summarize what changes, what stays, its effect on the same task and state, supporting evidence, and trade-offs or unknowns. Present the decision and any choice needed in short blocks for broad changes; a local fix needs only a short note. Preserve explicit user choices. Exploration is not authorization to implement, and untested effects remain provisional.

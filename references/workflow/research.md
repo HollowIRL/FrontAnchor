@@ -63,3 +63,7 @@ For each consulted reference, record its name or identifier, URL or path, eviden
 - [ ] Was required research carried out before the affected choice or documented through the fallback?
 - [ ] Did each search address an open decision in scope, and was each point accounted for before stopping?
 - [ ] Do the recorded observations, decisions, and limitations match the evidence?
+
+## Optional reference index
+
+When a decision remains open, retrieve a few relevant entries from an authorized project-local index by task, state, and problem, then check their applicability and currency. Use the [index template](../../templates/reference-index.md) only when a reusable record is authorized. Record source, date, context, observed behavior, evidence level, relevance, and limits; a suggested direction is not an observation. An index does not replace required research, justify copying, prescribe a style by sector, or override project conventions. If no suitable entry is available, follow the normal research or fallback above.
