@@ -25,6 +25,8 @@ Use [rule selection](references/workflow/classification.md#select-rules-by-what-
 
 ## 3. Ground the direction
 
+Follow the [project design guide procedure](references/workflow/design-brief.md#project-design-guide) when work affects visual identity or a shared interface convention.
+
 Evaluate the [research trigger](references/workflow/research.md) independently of the profile. For a new interface or substantial redesign, research is mandatory when a significant visual or interaction decision remains open. For a local edit, limit research to significant gaps affecting it or explicit requests.
 
 Complete required or requested research **before** settling or implementing the affected choices. Inspect real references with authorized tools. Apply the evidence and reuse rules to supplied references too. Do not invent observations. If evidence is insufficient, follow the research fallback and mark unsupported choices provisional.

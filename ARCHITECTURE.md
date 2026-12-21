@@ -26,6 +26,7 @@ The tables in this document are the file-level inventory for the current revisio
 | [AGENTS.md](AGENTS.md) | Repository maintenance instructions and per-patch checks. |
 | [Universal rules notes](docs/universal-rules-notes.md) | Historical notes for the original rules. |
 | [Profile template](templates/profile.md) | Starting point for authoring a profile in a personal copy. |
+| [DESIGN.md template](templates/DESIGN.md) | Record approved visual and interface conventions in a target project. |
 | [Static icon](assets/logos/StaticIcon.png) | Project branding. |
 | [CircleIcon.png](assets/logos/CircleIcon.png) | Circular branding variant. |
 | [TransparentIcon.png](assets/logos/TransparentIcon.png) | Icon with a transparent background. |
@@ -77,7 +78,7 @@ The [entry point](SKILL.md) directs the agent to the workflows, applicable rules
 | [classification.md](references/workflow/classification.md) | Select profiles by task and topic rules by the change and its effects. | Available draft |
 | [consultation.md](references/workflow/consultation.md) | Ask the user about personal preferences that could change the direction, and respect explicit delegation. | Available draft |
 | [comparison.md](references/workflow/comparison.md) | Compare viable design alternatives under shared conditions, then record the choice, trade-off, or evidence gap. | Available draft |
-| [design-brief.md](references/workflow/design-brief.md) | Consolidate classification, evidence, decisions, and expected outcomes for implementation and review. | Available draft |
+| [design-brief.md](references/workflow/design-brief.md) | Reuse project design guides and record task-specific decisions, evidence, and expected outcomes. | Available draft |
 | [audit.md](references/workflow/audit.md) | Check expected task outcomes and relevant return paths, recheck fixes, and close the shared validation pass with the [final checklist](references/workflow/audit.md#final-checklist). | Available draft |
 | [SKILL.md](SKILL.md) | Route each request from scope and priorities through profile and rule selection, research, comparison, the design brief, and verification as applicable. | Available draft |
 
@@ -106,7 +107,7 @@ Start with [SKILL.md](SKILL.md) and keep the relative paths between `commands/` 
 
 1. Read [priority](references/workflow/priority.md) and [classification](references/workflow/classification.md). Apply the priorities and [required routing](references/workflow/classification.md#required-routing) throughout.
 2. Inspect the request and project. Classify each affected area and load the selected profiles and [rules for the decisions in scope](references/workflow/classification.md#select-rules-by-what-changes). For every new interface or redesign, load [anti-patterns](references/rules/anti-patterns.md) before choosing the direction.
-3. Evaluate the research trigger. Complete required research for the affected decisions or follow its evidence fallback.
+3. Consult the relevant [project design guidance](references/workflow/design-brief.md#project-design-guide) when applicable. Evaluate the research trigger and complete required research for the affected decisions or follow its evidence fallback.
 4. Apply the [comparison workflow](references/workflow/comparison.md) when alternatives are requested or competing approaches could materially change an open outcome. Prepare or update the [design brief](references/workflow/design-brief.md) for new interfaces, substantial redesigns, and changes to shared conventions. Keep local notes short.
 5. For a proposal alone, deliver the direction. Implement authorized changes or proceed directly to the audit for a review.
 6. Run the [interface audit](references/workflow/audit.md) using the [shared criteria](references/rules/validation.md). Correct and recheck issues within scope or provide recommendations for review-only requests. Report material findings and verification limits.

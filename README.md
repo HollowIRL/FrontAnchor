@@ -35,7 +35,11 @@ The skill then loads for interface work. Describe what you need, for example a b
 
 ### Other agents
 
-Copy the repository and point the agent at [SKILL.md](SKILL.md). Keep `commands/` and `references/` beside it, because the entry point links to them by relative path.
+Copy the repository and point the agent at [SKILL.md](SKILL.md). Keep `commands/`, `references/`, and `templates/` beside it so the relative links work.
+
+### Reuse your project's design conventions
+
+FrontAnchor consults the relevant parts of your project's `DESIGN.md` or equivalent before researching changes to visual identity or shared interface conventions. Use the [DESIGN.md template](templates/DESIGN.md) to record approved conventions for future tasks. The [design brief](references/workflow/design-brief.md) captures the decisions and evidence for the current task.
 
 ### Explore design alternatives
 

@@ -2,6 +2,12 @@
 
 For a new interface, substantial redesign, or change that sets a shared design convention, prepare or update a brief before implementing the affected decisions. For a local correction within established conventions, a short note on the affected behavior and rules suffices. For an audit, use the existing direction to assess the work and label proposed changes as recommendations.
 
+## Project design guide
+
+When work affects visual identity or a shared interface convention, consult the relevant sections of the target project's `DESIGN.md` or equivalent before evaluating the research trigger. Check the tokens, styles, or components that govern the affected area. If the guide is absent, use conventions supported by the implementation. If the guide and implementation differ, check the project's designated source of truth, apply [priority.md](priority.md), and report material unresolved conflicts. Treat third-party guides that the project has yet to adopt as [research references](research.md).
+
+When authorized to record an approved shared convention, update the existing guide. If the project needs a new guide and its creation is in scope, use the [DESIGN.md template](../../templates/DESIGN.md) and follow the project's documentation conventions. Record the convention once with its scope and links to the relevant implementation. Keep task-specific research and provisional choices in the brief or local note.
+
 ## Build one record
 
 Start with the [classification](classification.md) for the area. Complete any required [research](research.md) or its fallback before settling the direction. Reuse existing records and omit irrelevant fields. Record shared decisions once and add only the differences for each area.
@@ -9,7 +15,7 @@ Start with the [classification](classification.md) for the area. Complete any re
 | Field | What to retain |
 | --- | --- |
 | Scope | Affected area, audience, primary task, outcome, and applicable profiles. Flag tentative classifications. |
-| Constraints | Explicit requirements, established conventions, and relevant rules or exceptions. Point to their sources. |
+| Constraints | Explicit requirements, established conventions, and relevant rules or exceptions. Point to their sources, including applicable project guide sections. |
 | Preferences | Stated preferences, explicitly delegated decisions, and assumptions made where preferences remain unknown. See [consultation.md](consultation.md). |
 | Direction | Consequential choices about structure, identity, or interaction. Give a short reason and an observable result for each. For expressive choices, record the grounds they derive from under [expression.md](../rules/expression.md). |
 | Evidence | Research trigger outcome and the basis for each delegated choice. Reuse the research record by linking to the observation, evidence level, and influence. Include those details here when they have no existing record. |
