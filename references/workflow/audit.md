@@ -26,3 +26,13 @@ Complete this once per audit across all active profiles.
 - [ ] Does the evidence show which outcomes passed, failed, or remain unverified?
 - [ ] Did you recheck fixes and disclose any blocked retests?
 - [ ] Does the summary cover material findings, remaining risks, provisional decisions, and checks that could not be performed?
+
+## Evidence, coverage, and findings
+
+For the affected task, choose a small coverage matrix of relevant states and conditions: initial, loading, empty, error, success, keyboard/focus, narrow viewport, and return path where applicable. A local correction needs only affected behavior and plausible regressions. Record what was actually exercised, viewport and tools, observed outcome, and any blocked or inapplicable checks. Mark blocked checks unverified; do not infer interaction from a static image. Capture interaction, screenshot, or console evidence only when available and authorized; avoid sensitive data and do not install or transmit tools or data by default.
+
+For each material finding, give the area and state, reproduction steps, observed evidence, user impact, contextual severity, confidence, recommendation, and status: confirmed (observed), suspected (reasoned but not reproduced), or unverified (a required check could not be performed). Distinguish facts from hypotheses and order by impact on access and task completion before cosmetic concerns. Severity is not a score for visual taste: an invisible focus indicator in an exercised dialog can block keyboard navigation; a dense card layout may instead be a hypothesis about hierarchy to discuss.
+
+A review-only critique makes no edits: report what works, observed obstacles to the primary task, and opportunities with trade-offs. An audit emphasizes behavior and applicable criteria; refinement changes only authorized scope. Do not silently turn a critique or proposal into implementation.
+
+Optional deterministic checks can flag verifiable signals, such as a control without an accessible name in the inspected state. Report location, rule, evidence, and limitations for human review. Passing is not proof of accessibility; a flag is not automatically a defect. Pills, gradients, and other visual conventions are not failures by themselves. Measure false positives before making any rule blocking.

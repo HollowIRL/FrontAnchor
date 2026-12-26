@@ -1,6 +1,6 @@
 ---
 name: frontanchor
-description: Design, implement, redesign, or audit web interfaces using project conventions, task-specific guidance, and real references. Use for websites, application screens, user flows, components, targeted UI fixes, and the /anchor-brainstorm design exploration command. Apply to the interface portion of mixed requests, including requests that describe only functionality.
+description: Design, implement, redesign, or audit web interfaces using project conventions, task-specific guidance, and real references. Use for websites, application screens, user flows, components, targeted UI fixes, and the /anchor-brainstorm design exploration command. Apply to the interface portion of mixed requests, including requests that describe only functionality. Do not apply to purely backend or non-interface work.
 metadata:
   icon: assets/logos/StaticIcon.png
 ---

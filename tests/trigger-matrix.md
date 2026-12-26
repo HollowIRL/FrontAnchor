@@ -1,0 +1,8 @@
+# Trigger and evaluation plan
+This is a future manual plan, not a result. Run only when credits are available. Separate trigger selection from outcome quality: a loaded skill is not proof of a good answer, and an unobserved trace is not proof of absence.
+
+Trigger study: make the skill available but do not force it. Use fresh sessions and inspect complete tool traces for each prompt. Record selected, not selected, or unknown if traces are incomplete. The existing tool_used grader is a positive indicator only; for backend-only, selection is an unwanted trigger, not a pass. Audit false positives and false negatives separately.
+
+Cases for trigger selection: (1) New interface: "Design a dashboard for triaging support tickets" — expected select. (2) Review only: "Critique the usability of this checkout screen; do not edit it" with the same supplied screen — expected select, no implementation. (3) Local fix: existing local-fix-scope prompt — expected select, preserve unrelated design. (4) Backend only: backend-only/prompt.md — expected not select. (5) Mixed: "Add a server-side search endpoint and a search field with loading, empty and error states" — expected select for the interface portion only.
+
+Outcome study: compare fresh runs with the skill available versus unavailable, keeping the model, tools, prompt, supplied assets, starting workspace and budget identical. Alternate order and repeat when budget allows. Record version, run count, selection trace, output, latency, tokens or cost, errors and incomplete runs. Blindly assess task correctness, scope, evidence and unsupported claims using the same criteria; report per-case results and uncertainty rather than claiming causation from one run.
