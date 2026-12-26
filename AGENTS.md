@@ -17,6 +17,7 @@ Follow the host's instructions, the contributor's authorized request, and any ap
 | Area | Available in this revision | Planned |
 | --- | --- | --- |
 | Universal rules and checks | [Rule selector](references/workflow/classification.md#select-rules-by-what-changes), [topic inventory](ARCHITECTURE.md#universal-rules), and [anti-pattern catalog](references/rules/anti-patterns.md). Section purpose belongs in [layout](references/rules/layout.md#section-purpose). Copied or exported text belongs in [copywriting](references/rules/copywriting.md#validation). | — |
+| Task behavior | [States and recovery](references/rules/states.md) and [continuity between views](references/rules/flows.md) | — |
 | Contextual guidance | [One-line catalog](references/workflow/classification.md#select-by-the-primary-task), ten [profile guides](ARCHITECTURE.md#design-profiles), and the [profile template](templates/profile.md) | — |
 | Target project design conventions | [Guide reuse and updates](references/workflow/design-brief.md#project-design-guide) and the [DESIGN.md template](templates/DESIGN.md) | — |
 | Decision procedures | [Research and its stop condition](references/workflow/research.md#when-to-stop), priority, classification, and consultation [workflows](ARCHITECTURE.md#workflow), [design comparison](references/workflow/comparison.md), [design brief](references/workflow/design-brief.md), and [interface audit](references/workflow/audit.md) for task outcomes, return paths, and the final checklist | — |

@@ -45,7 +45,9 @@ Apply accessibility constraints throughout. Read [accessibility.md](../rules/acc
 | Decision affected | Read |
 | --- | --- |
 | Text, labels, messages, or claims | [Copywriting](../rules/copywriting.md) |
-| Control behavior, link destinations, containers, or states | [Components](../rules/components.md) |
+| Control behavior or appearance, link destinations, or containers | [Components](../rules/components.md) |
+| Consequential state transitions, outcome feedback, or recovery actions | [States](../rules/states.md) |
+| Paths between views or steps, return behavior, or context carried between them | [Flows](../rules/flows.md) |
 | Structure, navigation, or hierarchy | [Layout](../rules/layout.md) |
 | Grouping, alignment, or density | [Spacing](../rules/spacing.md) |
 | Wrapping, overflow, reflow, zoom, or behavior across sizes and input modes | [Responsive design](../rules/responsive.md) |

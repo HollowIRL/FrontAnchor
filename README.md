@@ -81,7 +81,7 @@ flowchart TD
 
 - **Workflows:** [decision priorities](references/workflow/priority.md), [classification](references/workflow/classification.md), [research](references/workflow/research.md), [consultation](references/workflow/consultation.md), [design comparison](references/workflow/comparison.md), [design brief](references/workflow/design-brief.md), and [interface audit](references/workflow/audit.md).
 - **Profiles:** ten design guides selected by the user's task. The [classification catalog](references/workflow/classification.md#select-by-the-primary-task) gives one line per profile and links to its guide.
-- **Rules:** fourteen topic modules, including [section purpose](references/rules/layout.md#section-purpose) and [copywriting checks for copied or exported text](references/rules/copywriting.md#validation). The [rule selector](references/workflow/classification.md#select-rules-by-what-changes) matches topics to decisions and their effects. Every new interface or redesign uses the [anti-patterns catalog](references/rules/anti-patterns.md).
+- **Rules:** sixteen topic modules, including [section purpose](references/rules/layout.md#section-purpose), [copied or exported text](references/rules/copywriting.md#validation), [state recovery](references/rules/states.md), and [continuity between views](references/rules/flows.md). The [rule selector](references/workflow/classification.md#select-rules-by-what-changes) matches topics to decisions and their effects. Every new interface or redesign uses the [anti-patterns catalog](references/rules/anti-patterns.md).
 
 [ARCHITECTURE.md](ARCHITECTURE.md) has the full inventory, each module's responsibility, and how to customize a personal copy.
 

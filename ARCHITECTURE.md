@@ -55,6 +55,8 @@ The files in `references/rules/` cover individual aspects of interface design. E
 | [typography.md](references/rules/typography.md) | Typeface selection, text scales, weights, and hierarchy. |
 | [layout.md](references/rules/layout.md) | Composition, section purpose, relationships between elements, and when to label a sequence. |
 | [components.md](references/rules/components.md) | Component selection, grouping, equivalent styles, and accurate link destinations. |
+| [states.md](references/rules/states.md) | Define and verify consequential state transitions, outcome feedback, and recovery. |
+| [flows.md](references/rules/flows.md) | Preserve task continuity across views and steps, including return paths and shared context. |
 | [spacing.md](references/rules/spacing.md) | Alignment, proximity, and information density. |
 | [imagery.md](references/rules/imagery.md) | Purposeful and authorized visual assets. |
 | [iconography.md](references/rules/iconography.md) | Recognizable icons, visual economy, and removal of redundant cues where appropriate. |
